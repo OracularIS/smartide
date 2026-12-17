@@ -3,6 +3,7 @@ title: Uninstall the agent
 summary: Remove the local agent from your computer, and choose whether to keep or remove its files.
 section: how-to
 order: 84
+group: agent
 keywords: uninstall, remove, delete, purge, clean up, files, data, for everyone, administrator
 agent: true
 ---

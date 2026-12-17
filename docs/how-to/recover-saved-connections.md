@@ -3,6 +3,7 @@ title: Recover saved connections that cannot be read
 summary: What to do when MOCA Client says your saved connections could not be loaded or read.
 section: how-to
 order: 20
+group: connections
 keywords: connections missing, could not be read, could not be loaded, start over, lost connections, recover
 ---
 

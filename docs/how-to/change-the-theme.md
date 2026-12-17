@@ -3,6 +3,7 @@ title: Change the theme
 summary: Switch MOCA Client between light and dark, or follow your computer's setting.
 section: how-to
 order: 64
+group: account
 keywords: theme, dark mode, light mode, colours, colors, appearance
 ---
 

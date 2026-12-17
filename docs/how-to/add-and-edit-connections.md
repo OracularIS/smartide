@@ -3,6 +3,7 @@ title: Add and edit connections
 summary: Save the MOCA servers you work with as connections, and change, connect or delete them.
 section: how-to
 order: 10
+group: connections
 keywords: connection, server, url, add, new, edit, delete, reconnect, username, password, validate
 ---
 

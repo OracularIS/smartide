@@ -3,6 +3,7 @@ title: Filter, sort and read results
 summary: Find rows in your results, sort them, resize columns and select rows.
 section: how-to
 order: 60
+group: queries
 keywords: results, grid, filter, search, sort, column, width, resize, select, rows, null
 ---
 

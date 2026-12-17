@@ -3,6 +3,7 @@ title: Choose a connection mode
 summary: "Pick how MOCA Client reaches your MOCA server: directly, or through the local agent on your computer."
 section: how-to
 order: 40
+group: connections
 keywords: connection mode, direct, local agent, settings, switch mode
 ---
 

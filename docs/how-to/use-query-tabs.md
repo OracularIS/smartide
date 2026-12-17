@@ -3,6 +3,7 @@ title: Use query tabs
 summary: Work on several queries side by side, each in its own tab with its own results.
 section: how-to
 order: 63
+group: queries
 keywords: tabs, new tab, close tab, several queries, multiple
 ---
 

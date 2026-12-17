@@ -3,6 +3,7 @@ title: Run several agents
 summary: Run more than one local agent on your computer at the same time, each with its own address, and choose which one MOCA Client uses.
 section: how-to
 order: 82
+group: agent
 keywords: several agents, more than one, second agent, instance, port, 4701, address, choose
 agent: true
 ---

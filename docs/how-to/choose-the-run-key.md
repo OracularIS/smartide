@@ -3,6 +3,7 @@ title: Choose the run key
 summary: Choose whether Enter or Cmd+Enter (Ctrl+Enter on Windows) runs your query.
 section: how-to
 order: 51
+group: queries
 keywords: run key, enter, ctrl+enter, cmd+enter, new line, editor settings
 ---
 

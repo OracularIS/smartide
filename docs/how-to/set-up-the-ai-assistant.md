@@ -3,6 +3,7 @@ title: Set up the AI assistant
 summary: Choose an AI provider and model and enter your API key, so you can use the AI assistant.
 section: how-to
 order: 90
+group: queries
 keywords: ai, assistant, openai, anthropic, openrouter, api key, model, provider, settings
 ---
 

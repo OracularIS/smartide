@@ -3,6 +3,7 @@ title: Run a query
 summary: Run everything in the editor or just a selection, and comment lines in and out.
 section: how-to
 order: 50
+group: queries
 keywords: run, execute, query, selection, command, comment, uncomment, enter, f1, command palette
 ---
 

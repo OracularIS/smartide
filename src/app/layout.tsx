@@ -4,9 +4,10 @@ import { Provider } from '@/components/provider';
 import { guide } from '@/lib/guide-config';
 import './global.css';
 
-// Inter, self-hosted from the npm package: no font service at build or view time.
+// Inter, self-hosted from the npm package: no font service at build or view time. The opsz file
+// carries both the weight and the optical-size axes, so large headings use Inter's display cut.
 const inter = localFont({
-  src: '../../node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2',
+  src: '../../node_modules/@fontsource-variable/inter/files/inter-latin-opsz-normal.woff2',
   weight: '100 900',
   variable: '--font-inter',
   display: 'swap',

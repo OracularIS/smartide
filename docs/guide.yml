@@ -10,7 +10,7 @@ colors:
   light: "#007244"
   dark: "#00aa6f"
 
-# Optional: an SVG in this folder to show instead of the Oracular mark, e.g. images/logo.svg.
+# Optional: an SVG in this folder to show instead of the default mark, e.g. images/logo.svg.
 # logo: images/logo.svg
 
 # Folders whose numbered lists are shown as steps (task pages).
@@ -22,13 +22,39 @@ extraKeys: [agent]
 # Optional: words that must never appear in a page (any case, as the start of a word); the build
 # fails on one. For example: bannedTerms: [beta, internal]
 
-# The sidebar's sections, in order. A page names its section in its front matter.
+# The home page: a picture of the product (a PNG in this folder; name.dark.png beside it is shown
+# in dark mode) and up to four pages to start with, in order.
+hero: images/query-results.png
+start: [tutorials/sign-in-and-choose-a-tenant, tutorials/first-connection-and-query, how-to/install-the-agent]
+
+# The sidebar's sections, in order. A page names its section in its front matter. A section may
+# have groups: each of its pages then names one as `group`. `icon` is one of: rocket, plug, play,
+# server, monitor, user, book, lightbulb, code, shield, download, settings.
 sections:
   - id: tutorials
     label: Get started
+    icon: rocket
   - id: how-to
     label: How to
+    groups:
+      - id: connections
+        label: Connections
+        icon: plug
+      - id: queries
+        label: Queries and results
+        icon: play
+      - id: agent
+        label: The agent
+        icon: server
+      - id: desktop
+        label: Desktop app
+        icon: monitor
+      - id: account
+        label: Account
+        icon: user
   - id: reference
     label: Reference
+    icon: book
   - id: concepts
     label: Concepts
+    icon: lightbulb

@@ -3,6 +3,7 @@ title: Switch tenant and sign out
 summary: Change the tenant you work in, or sign out of MOCA Client.
 section: how-to
 order: 70
+group: account
 keywords: tenant, switch, change tenant, sign out, log out, logout, account
 ---
 

@@ -3,6 +3,7 @@ title: Uninstall the desktop app
 summary: Remove the desktop app from your computer, and the data it keeps if you want that gone too.
 section: how-to
 order: 101
+group: desktop
 keywords: desktop, uninstall, remove, delete, saved data, clean up, silent, purge, trash, all users, everyone
 ---
 

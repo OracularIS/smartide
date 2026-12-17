@@ -3,6 +3,7 @@ title: Let other computers use an agent
 summary: For administrators - start a local agent that people on other computers can use, over a secure connection with your organization's certificate.
 section: how-to
 order: 86
+group: agent
 keywords: administrator, admin, network, other computers, server, shared agent, company, everyone, add-agent, change-agent, certificate, tls-cert, tls-key, allow-client, firewall
 agent: true
 ---

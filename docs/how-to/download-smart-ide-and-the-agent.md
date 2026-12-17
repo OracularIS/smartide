@@ -3,6 +3,7 @@ title: Download the desktop app and the agent
 summary: Get the newest desktop app, Smart IDE, and the newest local agent from Settings, and install them for yourself or for everyone on a computer.
 section: how-to
 order: 76
+group: desktop
 keywords: download, downloads, desktop, smart ide, agent, local agent, install, newest, latest, version, setup, zip, installer package, all users, everyone, administrator
 ---
 

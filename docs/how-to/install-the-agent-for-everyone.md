@@ -3,6 +3,7 @@ title: Install the agent for everyone on a computer
 summary: For administrators - install the local agent once for every person who uses a Windows or Mac computer, add agents that run for everyone, and control updates.
 section: how-to
 order: 85
+group: agent
 keywords: administrator, admin, all users, everyone, shared computer, install-central, uninstall-central, add-agent, remove-agent, list-agents, service, start with the computer, program files, deployment, silent, updates off
 agent: true
 ---

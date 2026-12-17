@@ -3,6 +3,7 @@ title: Copy and download results
 summary: Copy rows to paste into Excel, or download your results as a CSV or Excel file.
 section: how-to
 order: 61
+group: queries
 keywords: copy, paste, excel, csv, download, export, xlsx, clipboard, save
 ---
 

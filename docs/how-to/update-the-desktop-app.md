@@ -3,6 +3,7 @@ title: Update the desktop app
 summary: How the desktop app updates itself, and what to do if your saved data cannot be opened.
 section: how-to
 order: 100
+group: desktop
 keywords: desktop, update, new version, restart, restart now, check for updates, saved data, keychain, start over
 ---
 

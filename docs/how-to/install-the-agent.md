@@ -3,6 +3,7 @@ title: Install the agent
 summary: Download the local agent and install it for yourself, with no administrator rights, and keep it up to date.
 section: how-to
 order: 78
+group: agent
 keywords: local agent, download, get, install, set up, first start, update, updates, terminal, command prompt, zip, double-click, textedit, gatekeeper, smartscreen, intel mac
 agent: true
 ---

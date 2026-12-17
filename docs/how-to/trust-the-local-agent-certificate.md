@@ -3,6 +3,7 @@ title: Trust the local agent's certificate
 summary: In Safari, let your browser connect securely to the local agent, once, after you start it the first time.
 section: how-to
 order: 81
+group: agent
 keywords: certificate, https, not secure, privacy error, ssl, tls, local agent, safari
 agent: true
 ---

@@ -5,7 +5,4 @@ section: tutorials
 order: 0
 ---
 
-Open MOCA Client in your browser, or start Smart IDE, the desktop app. This guide covers both.
-
-> [!TIP]
-> New here? Start with [Sign in and choose a tenant](tutorials/sign-in-and-choose-a-tenant.md), then [Your first connection and query](tutorials/first-connection-and-query.md).
+Open MOCA Client in your browser, or start Smart IDE, the desktop app. This guide covers both: sign in, connect to your MOCA servers, run queries and read their results, and set up the agent.

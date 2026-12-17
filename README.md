@@ -1,7 +1,7 @@
 # Smart IDE Docs
 
 The user guide for Smart IDE and MOCA Client, published at
-**https://oracularis.github.io/smartide/**. It is one of Oracular's product guides, all listed
+**https://oracularis.github.io/smartide/**. It is one of the Smart IS product guides, all listed
 at https://oracularis.github.io/.
 
 The pages are plain GitHub Markdown in [`docs/`](docs). GitHub's own preview of a page shows
@@ -59,6 +59,8 @@ keywords: run, execute, query, selection
 - `section`: which sidebar section the page is in, one of the `id`s in `guide.yml`.
 - `order`: its place in that section, smallest first. Leave gaps (10, 20, 30) so pages can be
   added between.
+- `group`: in a section that has groups in `guide.yml`, which one the page is under (its `id`).
+  Every page of such a section names one; a page of any other section has none.
 - `keywords` (optional): more words search should find the page by.
 
 Then write the page with `##` and `###` headings. The parts below are all ordinary GitHub
@@ -128,9 +130,15 @@ What to do...
 Leave a blank line after `<summary>` and before `</details>`. These two are the only HTML a page
 may use.
 
-### Cards
+### The home page
 
-The home page shows a card for each sidebar section, linking to its first page. Nothing to write.
+The home page is built from `guide.yml` and `docs/index.md`:
+
+- a hero: the guide's name, its `description`, a **Get started** button and, when `hero` names a
+  picture, that picture (with its `.dark.png` in dark mode);
+- the text of `docs/index.md`, a short introduction;
+- **Start here**: the pages listed in `start`, numbered, each with its summary;
+- **Browse the guide**: a card for each group and section, with its icon and its first pages.
 
 ### Links
 
@@ -184,8 +192,10 @@ topic a released product uses; point it somewhere else instead.
 | `name` | The product name in the header and browser tab |
 | `description` | What the guide covers, for search engines and link previews |
 | `colors.light`, `colors.dark` | The accent colour (links, current page, buttons) in each theme, as `#rrggbb`. The build refuses a colour with less than 4.5:1 contrast (WCAG AA) |
-| `logo` | Optional: an SVG file in `docs/` shown in the header instead of the Oracular mark. It must be a plain drawing - shapes, paths, gradients - and the build refuses anything else, such as scripts, animation, links or embedded content |
-| `sections` | The sidebar's sections, in order: an `id` (a page's `section`) and a `label` |
+| `logo` | Optional: an SVG file in `docs/` shown in the header, after "Smart IS /", instead of the default mark. It must be a plain drawing - shapes, paths, gradients - and the build refuses anything else, such as scripts, animation, links or embedded content |
+| `sections` | The sidebar's sections, in order: an `id` (a page's `section`), a `label`, an optional `icon` and optional `groups`. Each group has an `id` (a page's `group`), a `label` and an optional `icon`, and opens in the sidebar to its pages |
+| `hero` | Optional: a PNG in `docs/`, the picture on the home page; a `.dark.png` beside it is shown in dark mode |
+| `start` | Optional: up to four pages for the home page's **Start here**, by their path in `docs/` without `.md` |
 | `stepsIn` | Folders whose numbered lists are shown as steps |
 | `extraKeys` | Front matter keys allowed beyond the standard ones |
 | `bannedTerms` | Optional: words that must never appear on a page; the build fails on one |
@@ -198,6 +208,8 @@ The build fails, and the live site stays as it was, when:
 - an image is missing or has no alt text;
 - a page has HTML other than `<details>`/`<summary>`, or a word from `bannedTerms`;
 - front matter is missing a field, has an unknown one, is too long, or names a section that is not in `guide.yml`;
+- a page of a section with groups names no group, or one the section does not have;
+- `hero` is not a PNG in `docs/`, or `start` names a page that does not exist;
 - a `topics.json` entry is not a plain page path, or points to a page or heading that does not exist;
 - an accent colour fails WCAG AA contrast;
 - the logo is not a plain SVG drawing in `docs/`.
@@ -211,7 +223,8 @@ The build fails, and the live site stays as it was, when:
    page in each section's folder. `topics.json` is optional.
 4. In the repository's **Settings > Pages**, set **Source** to **GitHub Actions**.
 5. Push to `main`. When the workflow is green, the guide is live.
-6. Add a card for it to the home page, in the `OracularIS/oracularis.github.io` repository.
+6. Add it to `guides.json` in the `OracularIS/oracularis.github.io` repository, with its logo,
+   so the home page of all guides shows its card.
 
 ## For theme maintainers
 

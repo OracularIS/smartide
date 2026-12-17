@@ -3,6 +3,7 @@ title: Upload data for the AI assistant
 summary: Give the AI assistant your MOCA server's commands, tables and APIs, so its answers fit your system.
 section: how-to
 order: 92
+group: queries
 keywords: ai, sources, upload, data, dataset, mcmd, commands, tables, apis, ingestion, delete
 ---
 

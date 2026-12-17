@@ -3,6 +3,7 @@ title: Run the local agent
 summary: Start the installed local agent, choose it in MOCA Client, and stop it.
 section: how-to
 order: 80
+group: agent
 keywords: local agent, start, run, choose, pick, stop, terminal, command prompt, firewall, vpn
 agent: true
 ---

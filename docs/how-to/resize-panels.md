@@ -3,6 +3,7 @@ title: Resize and hide panels
 summary: Give the editor, the results or the sidebar more room.
 section: how-to
 order: 62
+group: queries
 keywords: resize, panel, layout, sidebar, split, bigger, smaller, hide, pin
 ---
 
