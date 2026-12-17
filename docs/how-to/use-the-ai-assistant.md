@@ -3,7 +3,7 @@ title: Use the AI assistant
 summary: Ask the AI assistant to write or explain MOCA commands, and put its answer in the editor.
 section: how-to
 order: 91
-group: queries
+group: assistant
 keywords: ai, assistant, chat, ask, generate, moca command, api, curl, insert, copy, valid, invalid
 ---
 

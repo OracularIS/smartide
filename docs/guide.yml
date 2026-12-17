@@ -29,7 +29,8 @@ start: [tutorials/sign-in-and-choose-a-tenant, tutorials/first-connection-and-qu
 
 # The sidebar's sections, in order. A page names its section in its front matter. A section may
 # have groups: each of its pages then names one as `group`. `icon` is one of: rocket, plug, play,
-# server, monitor, user, book, lightbulb, code, shield, download, settings.
+# server, monitor, user, book, lightbulb, code, shield, download, settings,
+# sparkles.
 sections:
   - id: tutorials
     label: Get started
@@ -43,6 +44,9 @@ sections:
       - id: queries
         label: Queries and results
         icon: play
+      - id: assistant
+        label: AI assistant
+        icon: sparkles
       - id: agent
         label: The agent
         icon: server
