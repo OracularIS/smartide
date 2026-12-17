@@ -10,8 +10,9 @@ colors:
   light: "#0f766e"
   dark: "#2dd4bf"
 
-# Optional: an SVG in this folder to show instead of the default mark, e.g. images/logo.svg.
-# logo: images/logo.svg
+# The product's logo, in its own colours (the same file as its card on the guides home page). It is
+# not the accent: without it the header shows the default mark in the accent colour.
+logo: images/logo.svg
 
 # Folders whose numbered lists are shown as steps (task pages).
 stepsIn: [tutorials, how-to]
