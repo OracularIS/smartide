@@ -184,7 +184,7 @@ topic a released product uses; point it somewhere else instead.
 | `name` | The product name in the header and browser tab |
 | `description` | What the guide covers, for search engines and link previews |
 | `colors.light`, `colors.dark` | The accent colour (links, current page, buttons) in each theme, as `#rrggbb`. The build refuses a colour with less than 4.5:1 contrast (WCAG AA) |
-| `logo` | Optional: an SVG in `docs/` shown in the header instead of the Oracular mark |
+| `logo` | Optional: an SVG file in `docs/` shown in the header instead of the Oracular mark. It must be a plain drawing - shapes, paths, gradients - and the build refuses anything else, such as scripts, animation, links or embedded content |
 | `sections` | The sidebar's sections, in order: an `id` (a page's `section`) and a `label` |
 | `stepsIn` | Folders whose numbered lists are shown as steps |
 | `extraKeys` | Front matter keys allowed beyond the standard ones |
@@ -199,7 +199,8 @@ The build fails, and the live site stays as it was, when:
 - a page has HTML other than `<details>`/`<summary>`, or a word from `bannedTerms`;
 - front matter is missing a field, has an unknown one, is too long, or names a section that is not in `guide.yml`;
 - a `topics.json` entry is not a plain page path, or points to a page or heading that does not exist;
-- an accent colour fails WCAG AA contrast.
+- an accent colour fails WCAG AA contrast;
+- the logo is not a plain SVG drawing in `docs/`.
 
 ## A new guide in 15 minutes
 

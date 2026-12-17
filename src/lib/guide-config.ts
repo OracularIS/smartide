@@ -1,7 +1,8 @@
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, lstatSync, readFileSync, realpathSync } from 'node:fs';
 import path from 'node:path';
 import { parse } from 'yaml';
 import { z } from 'zod';
+import { logoProblems } from './svg-logo';
 
 /** The authors' folder: pages, images, guide.yml and topics.json. */
 export const docsDir = path.resolve(process.cwd(), 'docs');
@@ -60,14 +61,25 @@ for (const theme of ['light', 'dark'] as const) {
   }
 }
 
-/** The logo file (guide.yml `logo`), served as /logo.svg and shown with <img>, or null for the Oracular mark. */
+/**
+ * The logo file (guide.yml `logo`), served as /logo.svg and shown with <img>, or null for the
+ * Oracular mark. It must be a real file inside docs/ (no symlink) and a plain drawing (svg-logo.ts).
+ */
 export const logoFile: string | null = (() => {
   if (!guide.logo) return null;
-  const file = path.resolve(docsDir, guide.logo);
-  if (!file.startsWith(docsDir + path.sep) || !existsSync(file)) {
-    throw new Error(`docs/guide.yml: logo ${guide.logo} is not a file in docs/`);
+  const where = `docs/guide.yml: logo ${guide.logo}`;
+  const given = path.resolve(docsDir, guide.logo);
+  if (!existsSync(given)) throw new Error(`${where} does not exist`);
+  if (lstatSync(given).isSymbolicLink()) throw new Error(`${where} is a symbolic link; use the file itself`);
+  const real = realpathSync(given);
+  if (!real.startsWith(realpathSync(docsDir) + path.sep) || !lstatSync(real).isFile()) {
+    throw new Error(`${where} is not a file in docs/`);
   }
-  return file;
+  const problems = logoProblems(readFileSync(real, 'utf8'));
+  if (problems.length) {
+    throw new Error(`${where} must be a plain drawing. Not allowed: ${problems.slice(0, 5).join('; ')}`);
+  }
+  return real;
 })();
 
 /** Front matter: the same fields in every guide, plus the extra keys guide.yml declares. */
