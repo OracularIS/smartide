@@ -7,8 +7,8 @@ description: How to sign in, connect to your MOCA servers and run queries with S
 # The accent colour: links, the current page, buttons. Hex. The build checks that each one has
 # at least 4.5:1 contrast (WCAG AA) on its background.
 colors:
-  light: "#007244"
-  dark: "#00aa6f"
+  light: "#0f766e"
+  dark: "#2dd4bf"
 
 # Optional: an SVG in this folder to show instead of the default mark, e.g. images/logo.svg.
 # logo: images/logo.svg

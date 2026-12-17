@@ -51,8 +51,8 @@ export const guide: GuideConfig = load();
 const mdx = readdirSync(docsDir, { recursive: true, encoding: 'utf8' }).filter((f) => /\.mdx$/i.test(f));
 if (mdx.length) throw new Error(`docs/: pages are .md files; rename or remove ${mdx.join(', ')}`);
 
-/** What the accent meets: the page backgrounds (dark: page, card, dialog) and the button text on it. */
-const BACKGROUNDS = { light: ['#fcfcfc', '#ffffff'], dark: ['#111312', '#161917', '#181b19', '#04140d'] };
+/** What the accent meets, in each theme: the page, the panels and cards, a hovered row, and the text on an accent button. */
+const BACKGROUNDS = { light: ['#ffffff', '#fafafa', '#f4f4f5', '#fafafa'], dark: ['#09090b', '#141416', '#18181b', '#09090b'] };
 
 function luminance(colour: string): number {
   const [r, g, b] = [1, 3, 5].map((i) => {

@@ -2,27 +2,35 @@
 @import 'fumadocs-ui/css/neutral.css';
 @import 'fumadocs-ui/css/preset.css';
 
-/* The Smart IS theme: neutral greys, an off-white page framed by hairlines, one accent.
-   The accent comes from docs/guide.yml `colors` (app/layout.tsx), so a guide changes it there. */
+/* The Smart IS theme, the same as the guides home page (oracularis.github.io): zinc neutrals,
+   near-black ink, hairline borders and one accent. The accent comes from docs/guide.yml `colors`
+   (app/layout.tsx); guide-config.ts checks it for AA contrast on these backgrounds. Contrast
+   (WCAG 2): the foreground and muted text pass AA on the background and cards in both themes. */
 @theme {
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
-  --color-fd-background: #fcfcfc;
-  --color-fd-foreground: oklch(0.2 0.006 286);
-  --color-fd-muted-foreground: oklch(0.48 0.01 286);
-  --color-fd-card: #fff;
-  --color-fd-popover: #fff;
-  --color-fd-border: oklch(0.925 0.004 286);
-  --color-fd-primary-foreground: #fff;
+  --color-fd-background: #ffffff;
+  --color-fd-foreground: #09090b;
+  --color-fd-muted-foreground: #52525b; /* 7.7:1 on the background */
+  --color-fd-card: #ffffff;
+  --color-fd-popover: #ffffff;
+  --color-fd-secondary: #fafafa;
+  --color-fd-muted: #f4f4f5;
+  --color-fd-accent: #f4f4f5;
+  --color-fd-border: #e4e4e7;
+  --color-fd-primary-foreground: #fafafa;
 }
 
 .dark {
-  --color-fd-background: #111312;
-  --color-fd-foreground: oklch(0.95 0.003 286);
-  --color-fd-muted-foreground: oklch(0.7 0.008 286);
-  --color-fd-card: #161917;
-  --color-fd-popover: #181b19;
-  --color-fd-border: rgb(255 255 255 / 0.09);
-  --color-fd-primary-foreground: #04140d;
+  --color-fd-background: #09090b;
+  --color-fd-foreground: #fafafa;
+  --color-fd-muted-foreground: #a1a1aa; /* 7.8:1 on the background */
+  --color-fd-card: #141416;
+  --color-fd-popover: #141416;
+  --color-fd-secondary: #111113;
+  --color-fd-muted: #18181b;
+  --color-fd-accent: #1c1c20;
+  --color-fd-border: #232327;
+  --color-fd-primary-foreground: #09090b;
 }
 
 html {
