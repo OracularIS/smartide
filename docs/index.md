@@ -9,7 +9,7 @@ Open MOCA Client in your browser, or start Smart IDE, the desktop app. This guid
 
 ## What's new in version 2.5.46623
 
-Released 17 December 2026. Agent version 2.2.46599. Every release, newest first, is under [Release notes](release-notes/2-5-46623.md).
+Released 17 December 2026. Agent version 2.2.46620. Every release, newest first, is under [Release notes](release-notes/2-5-46623.md).
 
 ### MOCA Client
 
@@ -35,4 +35,4 @@ Released 17 December 2026. Agent version 2.2.46599. Every release, newest first,
 - An agent that other computers use now reaches a MOCA server on its own computer by the server's usual name, with no extra setting.
 - People on other computers reach a MOCA server through the agent only by an address that ends in `/service`, such as `http://wms.example.com:7010/service`.
 - Fixed: the agent refuses a MOCA server address that has a user name or password in it, with the same clear message as MOCA Client, and sends nothing to it.
-- Smart IDE installed for everyone installs a waiting update within seconds of everyone closing it, or of someone opening it while nobody else is using it.
+- The computer's updater for Smart IDE installed for everyone installs a waiting update within seconds of everyone closing Smart IDE, or of someone opening it while nobody else is using it.
