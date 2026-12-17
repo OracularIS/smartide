@@ -1,0 +1,24 @@
+---
+title: Use query tabs
+summary: Work on several queries side by side, each in its own tab with its own results.
+section: how-to
+order: 63
+keywords: tabs, new tab, close tab, several queries, multiple
+---
+
+## Open and close tabs
+
+1. Choose **+** (**Add new tab**) next to the tabs to open a new one.
+2. Choose a tab to go to it.
+3. Choose **X** on a tab to close it. The **X** shows when more than one tab is open. There is no warning, so copy anything you want to keep first.
+
+## What a tab keeps
+
+Each tab has its own query, results, filter, sort and column widths. A tab is named after the first 15 characters of the last query you ran in it.
+
+The tab shows a spinner while its query runs, a green check when it worked, and a red mark when it failed. A tab with text that has not been run yet shows a dot.
+
+> [!WARNING]
+> Tabs are not saved. When you reload the page or close MOCA Client, the tabs and their queries are gone. Keep queries you need somewhere else.
+
+When there are more tabs than fit, use the arrows at either end to scroll through them.

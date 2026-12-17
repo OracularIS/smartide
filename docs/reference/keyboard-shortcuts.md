@@ -1,0 +1,52 @@
+---
+title: Keyboard shortcuts
+summary: The keys that run queries and edit text in the query editor.
+section: reference
+order: 30
+keywords: keys, keyboard, shortcut, run, enter, comment, command palette
+---
+
+These are the query editor's own commands, with the keys that run them on this computer. The same commands are in the editor's right-click menu.
+
+| Command | Keys |
+|---------|------|
+| **Execute Selection**, when **Run query with** is **Enter** | **Enter**, or **F5** |
+| **Execute Selection**, when **Run query with** is **Cmd+Enter** or **Ctrl+Enter** | **Cmd+Enter** or **Ctrl+Enter**, or **F5** |
+| **Execute Query**, when **Run query with** is **Enter** | **Enter**, or **F5** |
+| **Execute Query**, when **Run query with** is **Cmd+Enter** or **Ctrl+Enter** | **Cmd+Enter** or **Ctrl+Enter**, or **F5** |
+| **Toggle Comment** | **Cmd+/** or **Ctrl+/**, or **Shift+Option+A** or **Shift+Alt+A** |
+| **Toggle AI Assistant** | **Cmd+Shift+A** or **Ctrl+Shift+A** |
+
+Which key runs a query is up to you: open **Settings**, choose **Editor**, and pick **Run query with**. With text selected, only the selection runs.
+
+Below, **Cmd** is for macOS and **Ctrl** for Windows.
+
+## More keys in the editor
+
+The editor also has the keys most code editors have, for example:
+
+| Keys | Does |
+|------|------|
+| **F1** | Opens the **Command Palette**, which lists every editor command with its keys |
+| **Cmd+F** or **Ctrl+F** | Find in the query |
+| **Cmd+Z** or **Ctrl+Z** | Undo |
+| **Shift+Enter** | A new line, when **Enter** runs the query |
+
+## In the results
+
+| Keys | Does |
+|------|------|
+| **Up**, **Down**, **Page Up**, **Page Down** | Move between rows |
+| **Left**, **Right** | Move between cells |
+| **Home**, **End** | First or last column; with **Cmd** or **Ctrl**, first or last row |
+| **Shift+Up**, **Shift+Down** | Make the selection longer or shorter |
+| **Shift+Space** | Select the row |
+| **Shift+click** | Select a range of rows |
+| **Cmd+click** or **Ctrl+click** | Add a row to the selection, or take it out |
+| **Cmd+A** or **Ctrl+A** | Select all rows |
+| **Cmd+C** or **Ctrl+C** | Copy the selected rows |
+| **Esc** | Clear the selection, or the filter box when it has the focus |
+| **Shift+F10** or the **Menu** key | Open the right-click menu |
+| **Enter** or **Space** on a column header | Sort by the column; **Shift+Enter** adds it to the sort |
+| **Alt+Left**, **Alt+Right** on a column header (**Option** on macOS) | Make the column narrower or wider |
+| **Alt+Enter** on a column header | Fit the column to its values |

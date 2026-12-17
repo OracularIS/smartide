@@ -1,0 +1,20 @@
+{
+  "connections": "how-to/add-and-edit-connections",
+  "connection-server-url": "how-to/add-and-edit-connections#add-a-connection",
+  "connection-mode": "concepts/connection-modes",
+  "local-agent-download": "how-to/install-the-agent#get-the-agent",
+  "downloads": "how-to/download-smart-ide-and-the-agent",
+  "desktop-for-everyone": "how-to/install-the-desktop-app-for-everyone",
+  "agent-for-everyone": "how-to/install-the-agent-for-everyone",
+  "local-agent-choose": "how-to/run-the-local-agent#choose-the-agent-in-moca-client",
+  "local-agent-trust": "how-to/trust-the-local-agent-certificate#trust-the-certificate",
+  "local-agent-unreachable": "reference/local-agent-problems#moca-client-cannot-reach-the-agent",
+  "error-cannot-reach-server": "reference/error-messages#cannot-reach-the-moca-server",
+  "error-sign-in": "reference/error-messages#invalid-username-or-password",
+  "error-not-moca": "reference/error-messages#the-server-did-not-answer-like-a-moca-server",
+  "error-address": "reference/error-messages#the-address-is-not-valid",
+  "error-moca": "reference/error-messages#moca-errors",
+  "error-query": "reference/error-messages#the-query-could-not-run",
+  "error-session": "reference/error-messages#your-session-and-tenant",
+  "error-messages": "reference/error-messages"
+}

@@ -1,0 +1,82 @@
+---
+title: Let other computers use an agent
+summary: For administrators - start a local agent that people on other computers can use, over a secure connection with your organization's certificate.
+section: how-to
+order: 86
+keywords: administrator, admin, network, other computers, server, shared agent, company, everyone, add-agent, change-agent, certificate, tls-cert, tls-key, allow-client, firewall
+agent: true
+---
+
+A local agent normally serves only the computer it runs on. An administrator can start one that people on other computers use too, for example on a server close to the MOCA servers. The agent then accepts connections from the network, always over a secure (HTTPS) connection with your organization's certificate.
+
+There are two ways:
+
+- Add it as one of the agents for everyone on the computer, so it starts with the computer, even when no one is signed in, and every MOCA Client user in your company who can reach the computer can use it. See [Add an agent for everyone that other computers use](#add-an-agent-for-everyone-that-other-computers-use).
+- Start it yourself from an agent installed for yourself. It runs while you keep it running. See [Start the agent for other computers](#start-the-agent-for-other-computers).
+
+## What you need
+
+- A certificate for the computer the agent runs on, issued by your organization, with the names people will type to reach it, such as `agent-host.example.com`, and its private key. Both are files in PEM format. The certificate file holds the computer's certificate first, then any intermediate certificates.
+- The private key file readable only by the account that starts the agent. On a Mac or Linux, run `chmod 600 <key file>`. On Windows, make sure groups such as **Users** or **Everyone** cannot read it.
+- Your organization's certificate authority trusted on each person's computer, so their browser trusts the agent's certificate. Most organizations already do this for their own websites.
+
+## Allow the agent through the firewall
+
+The agent never changes the firewall: allow its port yourself. Do this before you start the agent for other computers the first time. On Windows, a program that first accepts connections on a public network can be blocked without any question, and a block wins over an allow added later.
+
+- On Windows, in **Command Prompt** with **Run as administrator**: `netsh advfirewall firewall add rule name="Smart IDE Agent 4700" dir=in action=allow protocol=TCP localport=4700`. Use the agent's port, and one rule for each agent. If the agent was started first, open **Windows Defender Firewall with Advanced Security**, **Inbound Rules**, and delete the **Block** rules for **Smart IDE Agent**.
+- On a Mac, open **System Settings**, **Network**, **Firewall**, **Options**, and allow incoming connections for the agent. A new version of the agent may ask again after it updates itself.
+
+## Start the agent for other computers
+
+1. Open a terminal on the computer the agent runs on (on Windows, **Command Prompt**, not PowerShell).
+2. Start the agent with `--network`, the certificate and its key, giving the full path of each file:
+
+   ```
+   "<agent program>" --network --tls-cert "<certificate file>" --tls-key "<key file>"
+   ```
+
+3. To let only some computers connect, add `--allow-client` with their addresses or ranges, separated by commas, for example `--allow-client 10.1.0.0/16,10.2.3.4`. The computer the agent runs on can always use it. Without `--allow-client`, any computer that can reach the agent may use it through MOCA Client. The agent refuses requests that do not come from MOCA Client, which stops web pages of other sites, but a program on another computer can pretend to be MOCA Client: `--allow-client` is the way to limit which computers may connect.
+4. To let people on other computers reach only your MOCA servers, add `--allow-moca-host` with their names, separated by commas, for example `--allow-moca-host wms.example.com,wms-test.example.com:4500`. Whether or not you add it, people on other computers can never use the agent to reach the computer it runs on.
+5. Check that the dashboard shows **Network** with the addresses other computers use, such as `https://agent-host.example.com:4700`, and the certificate under **TLS**. With a wildcard certificate, such as one for `*.example.com`, the agent shows the computer's own name when it is in that domain, such as `https://agent-host.example.com:4700`. If the computer has only a short name, the agent adds the domain to it and says that people can use that address only if your DNS has the name. If the computer's name is in another domain, the agent shows no name for the wildcard and says so: people use the name your DNS gives the computer in the certificate's domain. If the certificate cannot be used, the agent does not start and says why. See [If something goes wrong](#if-something-goes-wrong).
+
+## Add an agent for everyone that other computers use
+
+First install the agent for everyone on the computer. See [Install the agent for everyone on a computer](install-the-agent-for-everyone.md). Then, in a terminal opened as an administrator:
+
+1. Add the agent with `--network`, the certificate and its key, giving the full path of each file:
+   - On Windows: `"C:\Program Files\Smart IDE Agent\Smart IDE Agent.exe" --add-agent 1 --network --tls-cert "<certificate file>" --tls-key "<key file>"`
+   - On a Mac: `sudo "/Library/Application Support/Smart IDE Agent/Smart IDE Agent" --add-agent 1 --network --tls-cert "<certificate file>" --tls-key "<key file>"`
+2. Add `--allow-client` and `--allow-moca-host` at the end if you want them, as in [Start the agent for other computers](#start-the-agent-for-other-computers).
+3. Check that it says **Added agent 1**, **on the network**, and the names and end date of the certificate.
+4. Allow the agent's port through the firewall, as in [Allow the agent through the firewall](#allow-the-agent-through-the-firewall). On Windows nothing asks: other computers cannot reach the agent until you add the rule.
+
+The agent keeps its own copy of the certificate and key, which only it and administrators can read, so you can delete or move the files you gave. The files must not be reached through a shortcut or link, such as `/tmp` on a Mac: give the folder where they really are.
+
+- To give the agent a renewed certificate: `--change-agent 1 --network --tls-cert "<certificate file>" --tls-key "<key file>"`. The agent starts again with it at once.
+- To change its other options and keep its certificate: `--change-agent 1 --network` and the options it should have.
+- To let only this computer use it again: `--change-agent 1` without `--network`. Its copy of the certificate is removed.
+- `--list-agents` shows **yes** under **NETWORK** for an agent other computers can use.
+
+## What each person does
+
+Each person adds the agent in MOCA Client by its address, such as `https://agent-host.example.com:4700`, and chooses it. See [Run the local agent](run-the-local-agent.md#choose-the-agent-in-moca-client). Their MOCA user name and password travel to the agent over the secure connection, and the agent keeps none of them.
+
+## If something goes wrong
+
+- The agent says **--network needs the organization's certificate**: add `--tls-cert` and `--tls-key`.
+- The agent says **--network serves HTTPS only**: leave out `--no-tls`.
+- The agent says the certificate **expired**, **is not valid until** a date, or **names no host name or address**: ask for a new certificate with the names people use.
+- The agent says the private key is **readable by others**: make it readable only by the account that starts the agent, or by you when you add an agent for everyone, as in [What you need](#what-you-need).
+- Adding an agent for everyone says a file is **a symbolic link** or **reached through a link**: give the path of the folder where the file really is.
+- Changing an agent for everyone says it **has no copy of the organization's certificate**: add `--tls-cert` and `--tls-key`.
+- The agent says the certificate and key **cannot be used together**: the key belongs to another certificate. Use the pair that was issued together.
+- Signing in or a query from another computer ends with **The local agent does not reach** the server **for other computers**, followed by the reason:
+  - **it is not one of the MOCA servers the agent is allowed to reach**: the server is not in `--allow-moca-host`. Add it to the list if it should be reachable.
+  - **that MOCA server runs on the agent's own computer**: a MOCA server on the agent's own computer cannot be reached through the agent from other computers, by its name or by any of its addresses. Run the agent on another computer, or connect to that server with **Direct**.
+  - **its address is one the agent never reaches for other computers**: the server's name leads to an address that is never allowed, such as a cloud provider's internal address. Check the URL.
+  - **its URL is not an http or https address**: correct the URL in the connection.
+
+  An agent started with `--headless`, or added for everyone, also writes the full reason in its log, with the address it found for the server. With the dashboard, the full reason is not kept. See [Local agent files and logs](../reference/local-agent-files-and-logs.md).
+- Autocomplete from another computer says it **needs your MOCA user name and password**: the connection must have them saved, since the agent signs in to the MOCA server before it shares autocomplete data with another computer.
+- People cannot reach the agent: check that the firewall allows its port, that their computer's address is in `--allow-client` if you gave it (the agent writes **Refused a connection from** and the address), and that they typed one of the names on the certificate.

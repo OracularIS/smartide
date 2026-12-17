@@ -1,0 +1,115 @@
+@import 'tailwindcss';
+@import 'fumadocs-ui/css/neutral.css';
+@import 'fumadocs-ui/css/preset.css';
+
+/* The Oracular theme: Mintlify's look - neutral greys, white page, one accent.
+   The accent comes from docs/guide.yml `colors` (app/layout.tsx), so a guide changes it there. */
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --color-fd-background: #fff;
+  --color-fd-foreground: oklch(0.21 0.006 286);
+  --color-fd-muted-foreground: oklch(0.45 0.01 286);
+  --color-fd-card: #fff;
+  --color-fd-popover: #fff;
+  --color-fd-border: oklch(0.92 0.004 286);
+  --color-fd-primary-foreground: #fff;
+}
+
+.dark {
+  --color-fd-background: #0b0d0c;
+  --color-fd-foreground: oklch(0.93 0.004 286);
+  --color-fd-muted-foreground: oklch(0.72 0.01 286);
+  --color-fd-card: #101312;
+  --color-fd-popover: #121514;
+  --color-fd-border: rgb(255 255 255 / 0.08);
+  --color-fd-primary-foreground: #04140d;
+}
+
+html {
+  scrollbar-gutter: stable;
+  scroll-padding-top: 5rem; /* the sticky header never hides a linked heading (WCAG 2.4.11) */
+}
+
+html > body[data-scroll-locked] {
+  margin-right: 0px !important;
+  --removed-body-scroll-bar-size: 0px !important;
+}
+
+/* Text column: 16/1.75 body, as Mintlify. */
+.prose {
+  font-size: 1rem;
+  line-height: 1.75;
+  letter-spacing: -0.0125rem;
+}
+.prose :where(a):not(:where(.not-prose *, h1 *, h2 *, h3 *, h4 *, h5 *, h6 *)) {
+  color: var(--color-fd-primary);
+  text-decoration-color: color-mix(in oklab, var(--color-fd-primary) 40%, transparent);
+}
+
+.guide-eyebrow {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-fd-primary);
+  margin-bottom: -0.25rem;
+}
+
+/* Screenshot frame. */
+.guide-frame {
+  display: block;
+  margin: 1.5rem 0;
+  padding: 0.5rem;
+  border: 1px solid var(--color-fd-border);
+  border-radius: 1rem;
+  background: var(--color-fd-secondary);
+}
+.guide-frame img {
+  margin: 0 !important;
+  border-radius: 0.6rem;
+}
+
+/* Theme-matched screenshots: x.png in light, x.dark.png in dark. */
+.guide-dark {
+  display: none;
+}
+.dark .guide-light {
+  display: none;
+}
+.dark .guide-dark {
+  display: inline;
+}
+
+/* A linked section is highlighted briefly on arrival. */
+:target {
+  animation: guide-target 2s ease-out;
+}
+@keyframes guide-target {
+  from {
+    background: color-mix(in oklab, var(--color-fd-primary) 18%, transparent);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :target {
+    animation: none;
+  }
+}
+
+.guide-button,
+.guide-button-primary {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 0.75rem;
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  border: 1px solid var(--color-fd-border);
+}
+.guide-button-primary {
+  background: var(--color-fd-primary);
+  color: var(--color-fd-primary-foreground);
+  border-color: transparent;
+}
+
+.guide-logo svg {
+  width: 24px;
+  height: 24px;
+}

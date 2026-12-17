@@ -1,0 +1,34 @@
+# The guide's settings. Pages are the .md files beside this file; this file changes rarely.
+
+# The product, as the header, the browser tab and search engines show it.
+name: Smart IDE
+description: How to sign in, connect to your MOCA servers and run queries with Smart IDE and MOCA Client.
+
+# The accent colour: links, the current page, buttons. Hex. The build checks that each one has
+# at least 4.5:1 contrast (WCAG AA) on its background.
+colors:
+  light: "#007244"
+  dark: "#00aa6f"
+
+# Optional: an SVG in this folder to show instead of the Oracular mark, e.g. images/logo.svg.
+# logo: images/logo.svg
+
+# Folders whose numbered lists are shown as steps (task pages).
+stepsIn: [tutorials, how-to]
+
+# Front matter keys allowed beyond title, summary, section, order, keywords and aliases.
+extraKeys: [agent]
+
+# Optional: words that must never appear in a page (any case, as the start of a word); the build
+# fails on one. For example: bannedTerms: [beta, internal]
+
+# The sidebar's sections, in order. A page names its section in its front matter.
+sections:
+  - id: tutorials
+    label: Get started
+  - id: how-to
+    label: How to
+  - id: reference
+    label: Reference
+  - id: concepts
+    label: Concepts
