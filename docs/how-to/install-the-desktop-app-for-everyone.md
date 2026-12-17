@@ -36,9 +36,9 @@ Smart IDE is then in the computer's **Applications** folder, for everyone on the
 
 ## Keep it up to date
 
-Smart IDE installed for everyone updates itself. When a new version comes out, the computer installs it once nobody on the computer has Smart IDE open. If Smart IDE stays open, it installs it once every open copy has been left unused for 4 hours: each person sees a 10-minute warning, with **Restart Now**, that any typing or mouse use puts off; Smart IDE then closes, updates and opens again for each of them. Text in open query tabs is lost when it restarts; connections and settings are kept. It checks for a new version when the computer starts and every few hours. Nobody needs administrator rights for this, and the people who use Smart IDE are not asked anything.
+Smart IDE installed for everyone updates itself. When a new version comes out, the computer installs it once nobody on the computer has Smart IDE open, or as someone opens Smart IDE while nobody else has it open: they see **Updating Smart IDE...**, and Smart IDE opens again on the new version. If Smart IDE stays open, it installs it once every open copy has been left unused for 4 hours: each person sees a 10-minute warning, with **Restart Now**, that any typing or mouse use puts off; Smart IDE then closes, updates and opens again for each of them. Text in open query tabs is lost when it restarts; connections and settings are kept. It checks for a new version when the computer starts and every few hours. Nobody needs administrator rights for this, and the people who use Smart IDE are not asked anything.
 
-When someone chooses **Check for Updates...**, it says **Smart IDE is installed for all users of this computer.**, that updates install automatically once no one has Smart IDE open or every open copy has been left unused for 4 hours, and which version it is.
+When someone chooses **Check for Updates...**, it says **Smart IDE is installed for all users of this computer.**, that updates install automatically when Smart IDE opens while no one else has it open, once everyone has closed it, or once every open copy has been left unused for 4 hours, and which version it is.
 
 On Windows you can see the updates in **Task Scheduler**: the install adds the task **Smart IDE Desktop Updater**. Leave it in place: it is how the computer gets new versions.
 

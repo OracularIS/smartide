@@ -14,7 +14,7 @@ A connection is a MOCA server with the user name and password you sign in to it 
 1. Choose the connection picker at the top of the window (**Select connection...** when none is chosen).
 2. Choose **+** (**Add connection**), or **Add your first connection** when you have none. The **New Connection** panel opens.
 3. In **Connection Name**, type a name you will recognise, for example `Example DC - Test`.
-4. In **MOCA Server URL**, type the full address of the MOCA server, with `http://` or `https://`, the port if it has one, and the service path, for example `https://wms.example.com/service`.
+4. In **MOCA Server URL**, type the full address of the MOCA server, with `http://` or `https://`, the port if it has one, and the service path, for example `https://wms.example.com/service`. Leave the user name and password out of it: they go in their own fields, and MOCA Client takes them out of the address. If it cannot tell where they end, it hides the address instead: type it again without them.
 5. Type your MOCA **Username** and **Password**.
 6. Choose the arrow next to **Save** (**More save options**).
 7. Choose **Validate and Save**. MOCA Client signs in to the server first, and saves the connection only when that works.
@@ -33,6 +33,8 @@ If a connection shows as disconnected, choose its **Connect** button (the circul
 1. Choose the connection picker at the top of the window.
 2. Choose **Edit** next to the connection.
 3. Change what you need, then choose **Save**, or **Validate and Save** to check it.
+
+A connection marked **Sign-in details in the address: edit and save this connection** was saved with a user name or password in its address. Edit it and choose **Save**: the address is saved without them. Check that its **Username** and **Password** fields hold them.
 
 ## Delete a connection
 

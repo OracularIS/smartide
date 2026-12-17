@@ -6,7 +6,7 @@ order: 30
 keywords: keys, keyboard, shortcut, run, enter, comment, command palette
 ---
 
-These are the query editor's own commands, with the keys that run them on this computer. The same commands are in the editor's right-click menu.
+These are the query editor's own commands and the keys that run them. The same commands are in the editor's right-click menu. On this page, **Cmd** and **Option** are for macOS, **Ctrl** and **Alt** for Windows.
 
 | Command | Keys |
 |---------|------|
@@ -18,8 +18,6 @@ These are the query editor's own commands, with the keys that run them on this c
 | **Toggle AI Assistant** | **Cmd+Shift+A** or **Ctrl+Shift+A** |
 
 Which key runs a query is up to you: open **Settings**, choose **Editor**, and pick **Run query with**. With text selected, only the selection runs.
-
-Below, **Cmd** is for macOS and **Ctrl** for Windows.
 
 ## More keys in the editor
 

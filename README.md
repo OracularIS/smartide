@@ -4,13 +4,10 @@ The user guide for Smart IDE and MOCA Client, published at
 **https://oracularis.github.io/smartide/**. It is one of the Smart IS product guides, all listed
 at https://oracularis.github.io/.
 
-The pages are plain GitHub Markdown in [`docs/`](docs). GitHub's own preview of a page shows
-what readers will see, and every push to `main` publishes the site.
-
-> [!IMPORTANT]
-> This guide's pages are produced from the Smart IDE product source with each release, so a
-> change made here directly is replaced by the next release. Send corrections to the Smart IDE
-> team. Everything below describes how the site works, for anyone making a guide like it.
+This repository is where the guide is written: edit a page here and it is published. The pages are
+plain GitHub Markdown in [`docs/`](docs). GitHub's own preview of a page shows what readers will
+see, and every push to `main` publishes the site. The site itself comes from the Smart IS guide
+template, `OracularIS/docstemplate`.
 
 ## What is where
 
@@ -19,8 +16,9 @@ what readers will see, and every push to `main` publishes the site.
 | `docs/*/*.md` | The pages, one folder per sidebar section | Authors |
 | `docs/index.md` | The home page | Authors |
 | `docs/images/` | Screenshots and pictures | Authors |
+| `docs/release-notes/` | One page per release of MOCA Client, Smart IDE and the agent | Authors, after each release |
 | `docs/guide.yml` | The guide's name, colours, logo and sidebar sections | Authors, rarely |
-| `docs/topics.json` | Stable links for the product's Help: `/go/<topic>/` | Authors, rarely |
+| `docs/topics.json`, `src/app/go/` | The old `/go/<topic>/` addresses, for app versions up to 2.5 ([below](#the-old-go-addresses)) | Nobody: removed later |
 | `src/` | The site: layout, theme, search and the build checks | Theme maintainers only |
 | `next.config.mjs`, `source.config.ts`, `package.json` and the other files at the top | How the site is built | Theme maintainers only |
 | `.github/workflows/nextjs.yml` | GitHub's own Next.js Pages workflow, with Node 22 | Nobody |
@@ -62,6 +60,8 @@ keywords: run, execute, query, selection
 - `group`: in a section that has groups in `guide.yml`, which one the page is under (its `id`).
   Every page of such a section names one; a page of any other section has none.
 - `keywords` (optional): more words search should find the page by.
+- `since` (optional): the product version the page's feature first came in, in quotes, such as
+  `since: "2.5"`. It is shown as a **Since 2.5** badge under the summary.
 
 Then write the page with `##` and `###` headings. The parts below are all ordinary GitHub
 Markdown, so GitHub previews them too.
@@ -130,6 +130,19 @@ What to do...
 Leave a blank line after `<summary>` and before `</details>`. These two are the only HTML a page
 may use.
 
+### Since badges
+
+To mark a part of a page that came in a later version, write `*Since 2.5*`: an emphasis whose
+whole text is "Since" and a version number. It is shown as a small badge, in a paragraph or at the
+end of a heading. GitHub's preview shows it in italics.
+
+```markdown
+## Remove a user *Since 2.5*
+```
+
+A heading keeps the anchor GitHub gives it, badge included: link to the one above as
+`#remove-a-user-since-25`. Other emphasis is left as it is.
+
 ### The home page
 
 The home page is built from `guide.yml` and `docs/index.md`:
@@ -169,21 +182,39 @@ publish runs.
 Push to `main`, or commit on GitHub. The **Deploy Next.js site to Pages** workflow under
 **Actions** builds the site and publishes it. A failed build changes nothing on the live site.
 
-## Help links: `topics.json`
+## Links from Smart IDE
 
-A product's **Help** and **?** buttons link to `https://oracularis.github.io/<guide>/go/<topic>/`,
-never to a page directly, so pages can be renamed without breaking older versions of the product.
-`docs/topics.json` says where each topic goes:
+**Help**, the **?** buttons and **What to try** in MOCA Client and Smart IDE open a page and heading
+here directly: `https://oracularis.github.io/smartide/<section>/<page>/#<heading>`. The list of
+those links, and the check that they still work, belong to the product, not to this repository.
 
-```json
-{
-  "connection-server-url": "how-to/add-and-edit-connections#add-a-connection"
-}
-```
+So a page or heading that a released version links to keeps its file name and its heading text.
+Change the words around it freely. To move or rename one, add the new page first, ask the Smart IDE
+team to link to it, and remove the old one only once no version in use links to it. When in doubt,
+ask them before renaming a page or a heading.
 
-A target is a page's path in `docs/` without `.md`, optionally with `#heading`, in lower case.
-The build fails on any other form, and if a topic points to a page or heading that does not exist. Never remove a
-topic a released product uses; point it somewhere else instead.
+### The old /go/ addresses
+
+> [!IMPORTANT]
+> MOCA Client and Smart IDE up to version 2.5 open `/go/<topic>/` addresses instead, made by
+> `src/app/go/` from `docs/topics.json`. They are temporary: **remove both once the app version
+> that links to pages directly is in production** - the Smart IDE team says when. Until then keep
+> them as they are and add nothing to `topics.json`; the build checks that each topic still points
+> to a page and heading that exist.
+
+## Release notes
+
+`docs/release-notes/` has one page per production release of MOCA Client, Smart IDE and the agent,
+newest first, and the home page shows the newest release's notes as **What's new**. After each
+release:
+
+1. Add `docs/release-notes/<version with - for .>.md`, for example `2-5-46623.md`, with
+   `section: release-notes` and `order:` minus the last part of the version (`-46623`), so the newest
+   comes first.
+2. Replace the **What's new** part of `docs/index.md` with the new release's notes and a link to
+   its page.
+3. Keep to the guide's writing rules: plain words, what changed and why it matters to the reader,
+   nothing internal.
 
 ## `guide.yml`
 
@@ -199,6 +230,8 @@ topic a released product uses; point it somewhere else instead.
 | `stepsIn` | Folders whose numbered lists are shown as steps |
 | `extraKeys` | Front matter keys allowed beyond the standard ones |
 | `bannedTerms` | Optional: words that must never appear on a page; the build fails on one |
+| `versions` | Optional: the guide's major versions, newest first, each an `id` (`"2"`) and a `label` (`"2.x"`). The first is at the guide's address; the others under `v/<id>/`. The version selector shows only when there are two or more |
+| `languages` | Optional: the guide's languages, each an `id` (`fr`) and a `label` (`Français`). The first is at the guide's address; the others under `<id>/`. The language selector shows only when there are two or more |
 
 ## What the build checks
 
@@ -210,22 +243,105 @@ The build fails, and the live site stays as it was, when:
 - `docs/` holds an `.mdx` file: pages are `.md`;
 - front matter is missing a field, has an unknown one, is too long, or names a section that is not in `guide.yml`;
 - a page of a section with groups names no group, or one the section does not have;
-- `hero` is not a PNG in `docs/`, or `start` names a page that does not exist;
 - a `topics.json` entry is not a plain page path, or points to a page or heading that does not exist;
+- `hero` is not a PNG in `docs/`, or `start` names a page that does not exist;
 - an accent colour fails WCAG AA contrast;
-- the logo is not a plain SVG drawing in `docs/`.
+- the logo is not a plain SVG drawing in `docs/`;
+- `since` is not a version number in quotes;
+- `versions` or `languages` lists an id twice, or a language id is one the site already uses
+  (`v`, `api`, `go`, `images` or a section's id);
+- `GUIDE_VERSION` or `GUIDE_LANGUAGE` is not in `guide.yml`, or is the first of its list.
 
-## A new guide in 15 minutes
+## Versions and languages
 
-1. Create a **public** repository in the OracularIS organisation, named as the guide's address
-   should be: `oracularis.github.io/<repository>/`.
-2. Copy every file of this repository into it except the contents of `docs/`.
-3. In `docs/`, write `guide.yml` (name, description, colours, sections), `index.md` and a first
-   page in each section's folder. `topics.json` is optional.
-4. In the repository's **Settings > Pages**, set **Source** to **GitHub Actions**.
-5. Push to `main`. When the workflow is green, the guide is live.
-6. Add it to `guides.json` in the `OracularIS/oracularis.github.io` repository, with its logo,
-   so the home page of all guides shows its card.
+A guide starts with one version in one language. When a product has a new major version and
+readers still use the old one, or the guide is translated, each is its own build of the site,
+served under the guide's address. Nothing is copied in the repository.
+
+### Addresses
+
+| Build | Address |
+|-------|---------|
+| The current version, first language | `oracularis.github.io/<guide>/<section>/<page>/`, as today |
+| An older version | `oracularis.github.io/<guide>/v/<id>/<section>/<page>/` |
+| Another language | `oracularis.github.io/<guide>/<id>/<section>/<page>/` |
+| An older version in another language | `oracularis.github.io/<guide>/<language>/v/<version>/<section>/<page>/` |
+
+The current version never moves, so links from the product keep working.
+
+### Which build this is
+
+Two settings, read when the site is built, say which version and language a build is. Unset, it is
+the first of each in `guide.yml`, at the guide's address.
+
+| Setting | Example | Builds |
+|---------|---------|--------|
+| `GUIDE_VERSION` | `GUIDE_VERSION=1` | Version `1` of `versions`, under `v/1/` |
+| `GUIDE_LANGUAGE` | `GUIDE_LANGUAGE=fr` | Language `fr` of `languages`, under `fr/` |
+
+Each must be an id from `guide.yml` other than the first. The version and language selectors, at
+the top of the sidebar, open the same page in the other build; a page that does not exist there
+opens the not-found page, which offers search.
+
+### Keep an older major version
+
+Do this when version 3 is released and the guide for 2.x should stay online.
+
+1. Tag the last commit of the 2.x guide, for example `guide-2.x`, and push the tag. The tag must
+   include this versions support.
+2. On `main`, add the new version first in `guide.yml`:
+
+   ```yaml
+   versions:
+     - id: "3"
+       label: "3.x"
+     - id: "2"
+       label: "2.x"
+   ```
+
+3. In `.github/workflows/nextjs.yml`, after **Build with Next.js** and before **Upload artifact**,
+   build the tag a second time and put it in `out/v/2/`:
+
+   ```yaml
+         - name: Checkout version 2
+           uses: actions/checkout@v4
+           with: { ref: guide-2.x, path: versions/2 }
+         - name: Setup Pages for version 2
+           uses: actions/configure-pages@v5
+           with: { static_site_generator: next, generator_config_file: versions/2/next.config.mjs }
+         - name: Build version 2
+           working-directory: versions/2
+           env: { NEXT_TELEMETRY_DISABLED: "1", GUIDE_VERSION: "2" }
+           run: |
+             yq -i '.versions = load("../../docs/guide.yml").versions' docs/guide.yml
+             npm ci
+             npx --no-install next build
+             mkdir -p ../../out/v
+             mv out ../../out/v/2
+   ```
+
+   The second **Setup Pages** gives the tag's build the guide's address, and `GUIDE_VERSION` puts
+   it under `v/2/`. The `yq` line gives it `main`'s list of versions, so its selector also offers
+   the newer ones.
+4. Push. The upload holds both builds: 3.x at the guide's address, 2.x under `v/2/`.
+
+If 2.x pages will still change, use a branch, such as `guide-2.x`, instead of a tag: `ref:` takes
+either, and each publish builds the branch as it is then.
+
+### Add a language
+
+Not built yet: the site reads its pages from `docs/` only. When a guide is translated:
+
+1. Add the language to `languages` in `guide.yml`, after the first.
+2. Its pages go in their own folder beside `docs/`, named for the language, such as `docs-fr/`,
+   with the same folders and file names as `docs/` and its own `guide.yml` for the translated
+   name and labels. Front matter and the build checks are the same.
+3. A third build in the workflow, like the version build above with `GUIDE_LANGUAGE: fr` and the
+   site reading `docs-fr/`, puts it in `out/fr/`.
+
+## A new guide
+
+New guides start from the template repository, `OracularIS/docstemplate`, which explains how.
 
 ## For theme maintainers
 
@@ -233,6 +349,8 @@ The build fails, and the live site stays as it was, when:
   MDX plugin applied after it. GitHub's **Setup Pages** step edits that object to add the
   guide's address; it cannot find it inside `export default withMDX(config)`, and every publish
   would fail.
+- `GUIDE_VERSION` and `GUIDE_LANGUAGE` are applied in `next.config.mjs` after that object, by
+  adding `/<language>/v/<version>` to the base path GitHub set, as the MDX plugin is.
 - `.github/workflows/nextjs.yml` is GitHub's Next.js starter workflow unchanged, except
   `node-version: "22"` and `NEXT_TELEMETRY_DISABLED` on the build step.
 - Everything is free: public repository, GitHub Pages and Actions. Fonts are part of the site,

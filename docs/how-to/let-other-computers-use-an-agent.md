@@ -4,7 +4,7 @@ summary: For administrators - start a local agent that people on other computers
 section: how-to
 order: 86
 group: agent
-keywords: administrator, admin, network, other computers, server, shared agent, company, everyone, add-agent, change-agent, certificate, tls-cert, tls-key, allow-client, firewall
+keywords: administrator, admin, network, other computers, server, shared agent, company, everyone, add-agent, change-agent, certificate, tls-cert, tls-key, allow-client, allow-moca-host, MOCA server, same computer, firewall
 agent: true
 ---
 
@@ -38,8 +38,27 @@ The agent never changes the firewall: allow its port yourself. Do this before yo
    ```
 
 3. To let only some computers connect, add `--allow-client` with their addresses or ranges, separated by commas, for example `--allow-client 10.1.0.0/16,10.2.3.4`. The computer the agent runs on can always use it. Without `--allow-client`, any computer that can reach the agent may use it through MOCA Client. The agent refuses requests that do not come from MOCA Client, which stops web pages of other sites, but a program on another computer can pretend to be MOCA Client: `--allow-client` is the way to limit which computers may connect.
-4. To let people on other computers reach only your MOCA servers, add `--allow-moca-host` with their names, separated by commas, for example `--allow-moca-host wms.example.com,wms-test.example.com:4500`. Whether or not you add it, people on other computers can never use the agent to reach the computer it runs on.
-5. Check that the dashboard shows **Network** with the addresses other computers use, such as `https://agent-host.example.com:4700`, and the certificate under **TLS**. With a wildcard certificate, such as one for `*.example.com`, the agent shows the computer's own name when it is in that domain, such as `https://agent-host.example.com:4700`. If the computer has only a short name, the agent adds the domain to it and says that people can use that address only if your DNS has the name. If the computer's name is in another domain, the agent shows no name for the wildcard and says so: people use the name your DNS gives the computer in the certificate's domain. If the certificate cannot be used, the agent does not start and says why. See [If something goes wrong](#if-something-goes-wrong).
+4. To let people on other computers reach only your MOCA servers, add `--allow-moca-host` with their names, separated by commas, for example `--allow-moca-host wms.example.com,wms-test.example.com:4500`. List each name people use: a short name and a full name are separate, for example `wms01:7010,wms01.example.com:7010`. Without `--allow-moca-host`, people reach any MOCA server, including one on the agent's own computer. See [A MOCA server on the agent's own computer](#a-moca-server-on-the-agents-own-computer).
+5. Check that the dashboard shows **Network** with the addresses other computers use, such as `https://agent-host.example.com:4700`, the certificate under **TLS**, and under **MOCA** the servers people on other computers can reach. With a wildcard certificate, such as one for `*.example.com`, the agent shows the computer's own name when it is in that domain, such as `https://agent-host.example.com:4700`. If the computer has only a short name, the agent adds the domain to it and says that people can use that address only if your DNS has the name. If the computer's name is in another domain, the agent shows no name for the wildcard and says so: people use the name your DNS gives the computer in the certificate's domain. If the certificate cannot be used, the agent does not start and says why. See [If something goes wrong](#if-something-goes-wrong).
+
+## A MOCA server on the agent's own computer
+
+You can install the agent on the MOCA server itself, so that people on other computers get autocomplete and query statistics for that server through it. Nothing extra is needed: people use the server's usual name in MOCA Client.
+
+For example, with the agent on a computer named `wms01`, both of these work:
+
+- `http://wms01:7010/service`
+- `http://wms01.example.com:7010/service`
+
+The agent still never reaches, for people on other computers:
+
+- `localhost`, `127.0.0.1`, or any name that leads only to them. Some computers list their own name as `127.0.0.1` or `127.0.1.1` in their hosts file (`/etc/hosts` on Linux and Mac, `C:\Windows\System32\drivers\etc\hosts` on Windows). Remove that line, or the agent refuses the name.
+- The ports agents use: 4700 to 4719, the agent's `--port`, and the port of each agent added for everyone on the computer.
+- Any address that does not end in `/service`, or that has a `?` and more after it.
+
+If the agent cannot read the agents added for everyone on the computer, it does not reach a server on its own computer until it can. See [If something goes wrong](#if-something-goes-wrong).
+
+**Keep in mind:** people who can connect to the agent can send MOCA requests to any program on the agent's computer that accepts connections from the network, even one its own firewall would block for them. On a shared network, use `--allow-client` to choose which computers may connect, and `--allow-moca-host` to name your MOCA servers.
 
 ## Add an agent for everyone that other computers use
 
@@ -74,8 +93,10 @@ Each person adds the agent in MOCA Client by its address, such as `https://agent
 - The agent says the certificate and key **cannot be used together**: the key belongs to another certificate. Use the pair that was issued together.
 - Signing in or a query from another computer ends with **The local agent does not reach** the server **for other computers**, followed by the reason:
   - **it is not one of the MOCA servers the agent is allowed to reach**: the server is not in `--allow-moca-host`. Add it to the list if it should be reachable.
-  - **that MOCA server runs on the agent's own computer**: a MOCA server on the agent's own computer cannot be reached through the agent from other computers, by its name or by any of its addresses. Run the agent on another computer, or connect to that server with **Direct**.
+  - **the URL names the agent's own computer in a way only that computer can use**: the connection uses `localhost`, `127.0.0.1`, a name that leads only to them, or a port agents use. Use the server's network name and its own port, such as `http://wms01:7010/service`. See [A MOCA server on the agent's own computer](#a-moca-server-on-the-agents-own-computer). Otherwise connect to that server with **Direct**.
+  - **the agent cannot read which ports the agents added for everyone on that computer use**: the server runs on the agent's own computer, and the agent does not reach it while it cannot read the agents added for everyone on that computer, since one of them could be listening on that port. If the server is listed in `--allow-moca-host` and the agent already could not read them when it started, the **MOCA** line on the dashboard says why; otherwise the dashboard does not show it. Run `--list-agents` on that computer, and correct or remove an agent it cannot read.
   - **its address is one the agent never reaches for other computers**: the server's name leads to an address that is never allowed, such as a cloud provider's internal address. Check the URL.
+  - **other computers reach only a MOCA server's address**: the URL does not end in `/service`, or has a `?` and more after it. Correct the URL in the connection, such as `http://wms.example.com:4500/service`.
   - **its URL is not an http or https address**: correct the URL in the connection.
 
   An agent started with `--headless`, or added for everyone, also writes the full reason in its log, with the address it found for the server. With the dashboard, the full reason is not kept. See [Local agent files and logs](../reference/local-agent-files-and-logs.md).

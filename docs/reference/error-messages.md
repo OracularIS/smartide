@@ -37,7 +37,7 @@ You see these when you connect, choose **Validate and Save**, or run a query. In
 | Message | What to do |
 |---------|------------|
 | **MOCA server URL is required** | Type the server's address. |
-| **Enter a full URL including** `http://` **or** `https://` **and the service path**, followed by an example | Type the whole address, for example `https://wms.example.com/service`. |
+| **The MOCA server address is not a valid http or https URL. Check the connection's URL.** | Type the whole address, for example `https://wms.example.com/service`. Put the user name and password in their own fields, never in the address: MOCA Client takes them out of it and sends nothing to an address that has them. |
 | **URL must be 255 characters or less** | Check the address: it is too long. |
 | **Please provide a connection name** or **Please provide a MOCA server URL** | Fill in the field. |
 | **Missing required fields:** followed by the fields | The connection has no user name or password. Choose **Edit**, add them, and choose **Validate and Save**. |

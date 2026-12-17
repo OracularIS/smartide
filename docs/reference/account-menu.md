@@ -18,7 +18,7 @@ Your name, **Tenant:** with the tenant you work in, and **Version:** with MOCA C
 
 | Item | Does |
 |------|------|
-| **Help** | Opens this guide |
+| **Help** | Opens this guide in a new tab |
 | **What's new** | Opens the release notes in **Settings**, **About** |
 | **Switch tenant** | Changes your tenant; only when your account has more than one. See [Switch tenant and sign out](../how-to/switch-tenant-and-sign-out.md) |
 | **Sign out** | Signs you out |
@@ -29,4 +29,6 @@ After MOCA Client is updated, a dot shows on your initials and next to **What's 
 
 ## Help
 
-**Help** opens the guide over your work, so your queries and results stay as they are. Search with **Search help**, or pick a page in the list. The **?** buttons next to some settings, and **What to try** under some messages, open the part of the guide about them.
+**Help** opens this guide in a new tab of your web browser, so your queries and results stay as they are. In Smart IDE, the desktop app, it opens in your web browser too.
+
+Search the guide, or pick a page from its list. The **?** buttons next to some settings, and **What to try** under some messages, open the guide at the part about them.
