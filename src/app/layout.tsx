@@ -1,7 +1,7 @@
 import localFont from 'next/font/local';
 import type { Metadata } from 'next';
 import { Provider } from '@/components/provider';
-import { guide } from '@/lib/guide-config';
+import { guide, thisBuild } from '@/lib/guide-config';
 import './global.css';
 
 // Inter, self-hosted from the npm package: no font service at build or view time. The opsz file
@@ -23,7 +23,7 @@ const accent = `html:root{--color-fd-primary:${guide.colors.light};--color-fd-ri
 
 export default function Layout({ children }: LayoutProps<'/'>) {
   return (
-    <html lang="en" className={inter.variable} suppressHydrationWarning>
+    <html lang={thisBuild.language?.id ?? 'en'} className={inter.variable} suppressHydrationWarning>
       <head>
         <style>{accent}</style>
       </head>

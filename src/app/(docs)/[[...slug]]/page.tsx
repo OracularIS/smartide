@@ -154,6 +154,7 @@ export default async function Page(props: { params: Promise<{ slug?: string[] }>
       <p className="guide-eyebrow">{eyebrow(page)}</p>
       <DocsTitle>{page.data.title}</DocsTitle>
       <DocsDescription className="mb-2">{page.data.description}</DocsDescription>
+      {page.data.since && <p className="guide-since guide-since-page">Since {page.data.since}</p>}
       <DocsBody>
         <MDX components={getMDXComponents({ a: createRelativeLink(source, page) })} />
       </DocsBody>

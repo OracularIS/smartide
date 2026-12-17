@@ -6,6 +6,7 @@
  *   <!-- tabs --> then sibling ### headings                       -> <Tabs> (remembered per reader)
  *   <details><summary>..</summary> .. </details>                  -> <Accordions>/<Accordion>
  *   ![alt](images/x.png), with images/x.dark.png if present        -> framed, theme-matched image
+ *   *Since 2.5* (an emphasis that is only "Since <version>")       -> a "Since 2.5" badge
  *
  * It is also the build check: a broken link or anchor, a missing image, an image without alt text
  * or any other HTML fails the build with the file and line.
@@ -290,6 +291,26 @@ function darkImages(tree: Root, file: VFile) {
   }
 }
 
+/** An emphasis whose whole text is "Since <version>", anywhere: GitHub shows it in italics. */
+const SINCE = /^Since \d+(\.\d+)*$/;
+
+/** `*Since 2.5*` becomes a badge. The text stays the same, so a heading's anchor is the one GitHub gives. */
+function sinceBadges(tree: Root) {
+  walk(tree, (node) => {
+    if (!('children' in node)) return;
+    const kids = node.children as Nodes[];
+    kids.forEach((c, i) => {
+      if (c.type !== 'emphasis' || !SINCE.test(text(c).trim())) return;
+      kids[i] = {
+        type: 'mdxJsxTextElement',
+        name: 'span',
+        attributes: attrs({ className: 'guide-since' }),
+        children: [{ type: 'text', value: text(c).trim() }],
+      } as MdxJsxTextElement;
+    });
+  });
+}
+
 export function remarkGuide() {
   return (tree: Root, file: VFile) => {
     check(tree, file);
@@ -298,5 +319,6 @@ export function remarkGuide() {
     details(tree, file);
     tabs(tree, file);
     darkImages(tree, file);
+    sinceBadges(tree);
   };
 }
