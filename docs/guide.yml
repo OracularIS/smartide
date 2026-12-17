@@ -62,3 +62,6 @@ sections:
   - id: concepts
     label: Concepts
     icon: lightbulb
+  - id: release-notes
+    label: Release notes
+    icon: sparkles
