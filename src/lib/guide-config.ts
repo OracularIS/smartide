@@ -1,4 +1,4 @@
-import { existsSync, lstatSync, readFileSync, realpathSync } from 'node:fs';
+import { existsSync, lstatSync, readdirSync, readFileSync, realpathSync } from 'node:fs';
 import path from 'node:path';
 import { parse } from 'yaml';
 import { z } from 'zod';
@@ -40,6 +40,10 @@ function load(): GuideConfig {
 }
 
 export const guide: GuideConfig = load();
+
+// Pages are Markdown (.md). MDX could run code at build time and in the reader's browser.
+const mdx = readdirSync(docsDir, { recursive: true, encoding: 'utf8' }).filter((f) => /\.mdx$/i.test(f));
+if (mdx.length) throw new Error(`docs/: pages are .md files; rename or remove ${mdx.join(', ')}`);
 
 /** What the accent meets: the page backgrounds (dark: page, card, dialog) and the button text on it. */
 const BACKGROUNDS = { light: ['#fcfcfc', '#ffffff'], dark: ['#111312', '#161917', '#181b19', '#04140d'] };

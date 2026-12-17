@@ -5,9 +5,11 @@ import { createElement } from 'react';
 import { Icon } from '@/components/icons';
 import { frontmatterSchema, guide } from './guide-config';
 
+// Markdown only: an .mdx file could hold JSX, imports and expressions, which the build check
+// (remark-guide.ts) refuses; it is never loaded, and guide-config.ts fails the build on one.
 const docs = defineDocs({
   dir: 'docs',
-  docs: { schema: frontmatterSchema },
+  docs: { schema: frontmatterSchema, files: ['**/*.md'] },
 });
 
 export const source = loader(docs.toFumadocsSource(), { baseUrl: '/' });

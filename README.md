@@ -205,8 +205,9 @@ topic a released product uses; point it somewhere else instead.
 The build fails, and the live site stays as it was, when:
 
 - a link points to a page, heading, tab or accordion that does not exist;
-- an image is missing or has no alt text;
-- a page has HTML other than `<details>`/`<summary>`, or a word from `bannedTerms`;
+- an image or a linked file is missing, is a symbolic link or lies outside `docs/`, or an image has no alt text;
+- a page has HTML other than `<details>` and `<summary>Title</summary>`, uses MDX (JSX, `import`/`export` or `{...}` expressions), or a word from `bannedTerms`;
+- `docs/` holds an `.mdx` file: pages are `.md`;
 - front matter is missing a field, has an unknown one, is too long, or names a section that is not in `guide.yml`;
 - a page of a section with groups names no group, or one the section does not have;
 - `hero` is not a PNG in `docs/`, or `start` names a page that does not exist;

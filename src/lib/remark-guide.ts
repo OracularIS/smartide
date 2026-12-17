@@ -10,7 +10,7 @@
  * It is also the build check: a broken link or anchor, a missing image, an image without alt text
  * or any other HTML fails the build with the file and line.
  */
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, lstatSync, readFileSync, realpathSync } from 'node:fs';
 import path from 'node:path';
 import GithubSlugger from 'github-slugger';
 import type { Blockquote, Heading, Html, List, Nodes, Parent, Root, RootContent } from 'mdast';
@@ -185,6 +185,28 @@ function tabs(tree: Root, file: VFile) {
   tree.children = out;
 }
 
+/**
+ * A file a page links to or shows, inside docs/: the real path, or null when it is missing, a
+ * symbolic link, or outside docs/ once links are followed - a link could otherwise publish a file
+ * from anywhere on the build machine.
+ */
+export function fileInDocs(abs: string): string | null {
+  if (!existsSync(abs) || lstatSync(abs).isSymbolicLink()) return null;
+  const real = realpathSync(abs);
+  return real.startsWith(realpathSync(docsDir) + path.sep) && lstatSync(real).isFile() ? real : null;
+}
+
+/** Only these HTML blocks: a comment on its own, <details> (with its <summary>), </details>, <summary>Title</summary>. */
+export const ALLOWED_HTML = [
+  /^<!--(?:(?!-->)[\s\S])*-->$/,
+  /^<details>(?:\s*<summary>[^<>]*<\/summary>)?$/,
+  /^<\/details>$/,
+  /^<summary>[^<>]*<\/summary>$/,
+];
+
+/** MDX's own syntax - JSX, import/export and {expressions} - which a guide page never uses. */
+const MDX_NODES = new Set(['mdxJsxFlowElement', 'mdxJsxTextElement', 'mdxjsEsm', 'mdxFlowExpression', 'mdxTextExpression']);
+
 function walk(node: Nodes, visit: (n: Nodes) => void) {
   visit(node);
   if ('children' in node) for (const c of node.children as Nodes[]) walk(c, visit);
@@ -208,8 +230,12 @@ function check(tree: Root, file: VFile) {
       return;
     }
     const abs = path.resolve(path.dirname(here), decodeURI(target));
-    if (!abs.startsWith(docsDir + path.sep) || !existsSync(abs)) {
-      return report(`Broken ${isImage ? 'image' : 'link'} "${url}": ${path.relative(docsDir, abs)} does not exist.`, node);
+    if (!fileInDocs(abs)) {
+      return report(`Broken ${isImage ? 'image' : 'link'} "${url}": ${path.relative(docsDir, abs)} is not a file in docs/ (a symbolic link is not allowed).`, node);
+    }
+    if (isImage) {
+      const dark = abs.replace(/(\.[a-z]+)$/i, '.dark$1');
+      if (existsSync(dark) && !fileInDocs(dark)) report(`Image "${url}": ${path.relative(docsDir, dark)} is not a file in docs/ (a symbolic link is not allowed).`, node);
     }
     if (hash && abs.endsWith('.md') && !anchorsOf(abs).has(hash)) {
       report(`Broken link "${url}": ${path.relative(docsDir, abs)} has no heading "${hash}".`, node);
@@ -226,9 +252,10 @@ function check(tree: Root, file: VFile) {
       checkUrl(node.url, node, true);
     }
     const html = node.type === 'html' ? node.value.trim() : '';
-    if (html && !/^<!--[\s\S]*-->$|^<details>|^<\/details>$|^<summary>/.test(html)) {
-      report(`HTML is not allowed here: ${html.slice(0, 40)}. Only <details>/<summary> are.`, node);
+    if (html && !ALLOWED_HTML.some((re) => re.test(html))) {
+      report(`HTML is not allowed here: ${html.slice(0, 40)}. Only <details> and <summary>Title</summary> are.`, node);
     }
+    if (MDX_NODES.has(node.type)) report(`MDX (${node.type}) is not allowed: pages are plain Markdown.`, node);
   });
   const raw = readFileSync(here, 'utf8').split('\n');
   for (const term of guide.bannedTerms) {
@@ -252,7 +279,7 @@ function darkImages(tree: Root, file: VFile) {
   for (const { parent, img } of found) {
     if (/^https?:/.test(img.url)) continue;
     const dark = img.url.replace(/(\.[a-z]+)$/i, '.dark$1');
-    if (!existsSync(path.resolve(path.dirname(file.path), dark))) continue;
+    if (!fileInDocs(path.resolve(path.dirname(file.path), decodeURI(dark)))) continue;
     const span = (cls: string, child: Nodes): MdxJsxTextElement => ({
       type: 'mdxJsxTextElement',
       name: 'span',
