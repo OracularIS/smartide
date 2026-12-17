@@ -1,4 +1,4 @@
-import { guide, logoSvg } from '@/lib/guide-config';
+import { guide, logoFile } from '@/lib/guide-config';
 
 /** The Oracular mark: two interlocking rounded squares, drawn inline (no external asset). */
 function Mark() {
@@ -14,8 +14,10 @@ function Mark() {
 export function Brand() {
   return (
     <span className="flex items-center gap-2 font-semibold whitespace-nowrap">
-      {logoSvg ? (
-        <span className="guide-logo" aria-hidden="true" dangerouslySetInnerHTML={{ __html: logoSvg }} />
+      {logoFile ? (
+        // An <img>, never inlined: nothing in the file can run. app/logo.svg/route.ts serves it.
+        // eslint-disable-next-line @next/next/no-img-element
+        <img src={`${process.env.GUIDE_BASE_PATH ?? ''}/logo.svg`} alt="" width={24} height={24} className="shrink-0" />
       ) : (
         <Mark />
       )}

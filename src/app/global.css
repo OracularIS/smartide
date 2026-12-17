@@ -108,8 +108,3 @@ html > body[data-scroll-locked] {
   color: var(--color-fd-primary-foreground);
   border-color: transparent;
 }
-
-.guide-logo svg {
-  width: 24px;
-  height: 24px;
-}

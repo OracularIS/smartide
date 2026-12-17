@@ -60,18 +60,14 @@ for (const theme of ['light', 'dark'] as const) {
   }
 }
 
-/** The logo's SVG markup, inlined in the header, or null for the Oracular mark. */
-export const logoSvg: string | null = (() => {
+/** The logo file (guide.yml `logo`), served as /logo.svg and shown with <img>, or null for the Oracular mark. */
+export const logoFile: string | null = (() => {
   if (!guide.logo) return null;
   const file = path.resolve(docsDir, guide.logo);
   if (!file.startsWith(docsDir + path.sep) || !existsSync(file)) {
     throw new Error(`docs/guide.yml: logo ${guide.logo} is not a file in docs/`);
   }
-  const svg = readFileSync(file, 'utf8');
-  if (!/^\s*(<\?xml[^>]*>\s*)?<svg[\s>]/.test(svg) || /<script|\son[a-z]+=/i.test(svg)) {
-    throw new Error(`docs/guide.yml: logo ${guide.logo} must be a plain SVG (no scripts or event handlers)`);
-  }
-  return svg.replace(/^\s*<\?xml[^>]*>\s*/, '');
+  return file;
 })();
 
 /** Front matter: the same fields in every guide, plus the extra keys guide.yml declares. */

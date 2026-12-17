@@ -173,7 +173,8 @@ never to a page directly, so pages can be renamed without breaking older version
 }
 ```
 
-The build fails if a topic points to a page or heading that does not exist. Never remove a
+A target is a page's path in `docs/` without `.md`, optionally with `#heading`, in lower case.
+The build fails on any other form, and if a topic points to a page or heading that does not exist. Never remove a
 topic a released product uses; point it somewhere else instead.
 
 ## `guide.yml`
@@ -197,7 +198,7 @@ The build fails, and the live site stays as it was, when:
 - an image is missing or has no alt text;
 - a page has HTML other than `<details>`/`<summary>`, or a word from `bannedTerms`;
 - front matter is missing a field, has an unknown one, is too long, or names a section that is not in `guide.yml`;
-- a `topics.json` entry points to a page or heading that does not exist;
+- a `topics.json` entry is not a plain page path, or points to a page or heading that does not exist;
 - an accent colour fails WCAG AA contrast.
 
 ## A new guide in 15 minutes
