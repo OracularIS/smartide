@@ -1,13 +1,13 @@
 ---
 title: Install the desktop app for everyone on a computer
-summary: For administrators - install Smart IDE once for every person who uses a Windows computer or a Mac, how it keeps itself up to date, and how to remove it.
+summary: How an administrator installs Smart IDE once for every person who uses a Windows computer or a Mac, how it keeps itself up to date, and how to remove it.
 section: how-to
 order: 102
 group: desktop
 keywords: desktop, smart ide, administrator, admin, all users, everyone, shared computer, program files, applications, installer package, pkg, deployment, silent, allusers, updates, automatic updates, noautoupdate, task scheduler, uninstall
 ---
 
-An administrator can install the desktop app, **Smart IDE**, once for everyone who uses a Windows computer or a Mac. The program is then kept where only administrators can change it - `C:\Program Files\Smart IDE` on Windows, the computer's **Applications** folder on a Mac - and every person can open it. Each person's connections, settings and passwords stay their own: nobody else on the computer sees them.
+An administrator can install the desktop app, **Smart IDE**, once for everyone who uses a Windows computer or a Mac. The program is then kept where only administrators can change it (`C:\Program Files\Smart IDE` on Windows, the computer's **Applications** folder on a Mac), and every person can open it. Each person's connections, settings and passwords stay their own: nobody else on the computer sees them.
 
 Installing and removing need administrator rights; using the app does not, and new versions install themselves. People can still install Smart IDE for themselves instead, without administrator rights: see [Download the desktop app and the agent](download-smart-ide-and-the-agent.md#install-smart-ide-for-yourself).
 

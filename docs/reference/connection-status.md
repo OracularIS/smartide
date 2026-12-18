@@ -22,10 +22,10 @@ Choose it to see the mode and to open **Connection settings**. On a narrow windo
 
 ## The connection, at the top
 
-The connection picker shows the selected connection's name. In its list, an icon shows each connection's status - a signal icon when connected, a spinner while connecting, a crossed-out signal when disconnected - with **MOCA** and its address under the name.
+The connection picker shows the selected connection's name. In its list, an icon shows each connection's status: a signal icon when connected, a spinner while connecting, and a crossed-out signal when disconnected. **MOCA** and its address appear under the name.
 
 ## The status bar, at the bottom
 
 | Left | Right |
 |------|-------|
-| **Ready**, **Running query...**, or the number of rows the last query returned and how long it took - or the query's error | The selected connection's name, with a coloured dot for its status (point at it to see the status in words). Not shown on a narrow window |
+| **Ready**, **Running query...**, or the number of rows the last query returned and how long it took, or the query's error | The selected connection's name, with a coloured dot for its status (point at it to see the status in words). Not shown on a narrow window |

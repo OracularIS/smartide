@@ -22,7 +22,7 @@ Under **Assistant Data**, **Tables**, **Commands** and **APIs** show how many it
 ## Delete uploaded data
 
 1. In **Sources**, choose **Delete source data**.
-2. Choose what to delete - **Tables**, **Commands** or **APIs** - or nothing, to delete everything for this connection.
+2. Choose what to delete: **Tables**, **Commands** or **APIs**. Choose nothing to delete everything for this connection.
 3. Choose **Delete Selected** or **Delete All**. This cannot be undone.
 
 ## If something goes wrong

@@ -32,8 +32,8 @@ Authors only ever touch `docs/`.
    images and links.
 3. Choose **Commit changes**. The site is updated about two minutes later.
 
-If something on the page is broken - a link to a page or heading that does not exist, a missing
-image - the build stops, the live site stays as it was, and GitHub e-mails you the reason with the
+If something on the page is broken, such as a link to a page or heading that does not exist or a
+missing image, the build stops, the live site stays as it was, and GitHub e-mails you the reason with the
 file and line. Fix it and commit again.
 
 ## Write a page
@@ -198,7 +198,7 @@ ask them before renaming a page or a heading.
 > [!IMPORTANT]
 > MOCA Client and Smart IDE up to version 2.5 open `/go/<topic>/` addresses instead, made by
 > `src/app/go/` from `docs/topics.json`. They are temporary: **remove both once the app version
-> that links to pages directly is in production** - the Smart IDE team says when. Until then keep
+> that links to pages directly is in production**. The Smart IDE team says when. Until then keep
 > them as they are and add nothing to `topics.json`; the build checks that each topic still points
 > to a page and heading that exist.
 
@@ -226,7 +226,7 @@ release:
 | `name` | The product name in the header and browser tab |
 | `description` | What the guide covers, for search engines and link previews |
 | `colors.light`, `colors.dark` | The accent colour (links, current page, buttons) in each theme, as `#rrggbb`. The build refuses a colour with less than 4.5:1 contrast (WCAG AA) |
-| `logo` | Optional: the product's own logo, an SVG file in `docs/` shown in its own colours in the header, after "Smart IS /", instead of the default mark in the accent colour. It must be a plain drawing - shapes, paths, gradients - and the build refuses anything else, such as scripts, animation, links or embedded content |
+| `logo` | Optional: the product's own logo, an SVG file in `docs/` shown in its own colours in the header, after "Smart IS /", instead of the default mark in the accent colour. It must be a plain drawing (shapes, paths, gradients), and the build refuses anything else, such as scripts, animation, links or embedded content |
 | `sections` | The sidebar's sections, in order: an `id` (a page's `section`), a `label`, an optional `icon` and optional `groups`. Each group has an `id` (a page's `group`), a `label` and an optional `icon`, and opens in the sidebar to its pages |
 | `hero` | Optional: a PNG in `docs/`, the picture on the home page; a `.dark.png` beside it is shown in dark mode |
 | `start` | Optional: up to four pages for the home page's **Start here**, by their path in `docs/` without `.md` |

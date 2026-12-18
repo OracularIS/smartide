@@ -20,7 +20,7 @@ Agent version 1.7.43996.
 - Long scripts run in every connection mode, and a script that is too long gets a clear message.
 - Fixed: MOCA Client could fail to load; it now recovers by itself.
 - Fixed: choosing a tenant could sign you out, and an expired session could send you round a sign-in loop.
-- AI assistant: three providers - OpenAI, Anthropic and OpenRouter - with current model lists; a saved provider or model that is no longer offered is replaced, with a notice.
+- AI assistant: three providers (OpenAI, Anthropic and OpenRouter) with current model lists; a saved provider or model that is no longer offered is replaced, with a notice.
 - AI assistant: your API key is checked only when you change it, and its status is shown and announced to screen readers.
 - Security hardening of the web app.
 
@@ -137,7 +137,7 @@ Agent version 1.7.41005.
 - The AI assistant shows what it is doing while it works, such as "Finding commands" or "Checking syntax".
 - AI assistant: pick the model from a list for each provider, with eleven providers to choose from (OpenAI, Anthropic, Google, xAI, Mistral, Groq, DeepSeek, Together AI, Fireworks AI, Perplexity and OpenRouter).
 - Your AI provider API key is stored encrypted in your browser.
-- New Local Agent connection mode: run the agent on your own computer - the fastest way to reach a MOCA server on your network.
+- New Local Agent connection mode: run the agent on your own computer. It is the fastest way to reach a MOCA server on your network.
 - One Connection Mode screen in Settings to choose how you connect, replacing the separate agent screens; the header shows the active mode.
 - Query results load much faster, especially large results.
 - Results stream in: rows are shown as they arrive from MOCA instead of after the whole reply.

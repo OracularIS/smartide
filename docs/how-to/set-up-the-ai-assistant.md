@@ -21,7 +21,7 @@ Your settings are saved as you go: **Changes are saved automatically**.
 
 ## Require a data source
 
-**Require a data source before chat** is off at first: you can chat right away. Turn it on to make the assistant use the data you upload for a connection - commands, tables and APIs - and to wait until that data is ready. See [Upload data for the AI assistant](upload-assistant-data.md).
+**Require a data source before chat** is off at first: you can chat right away. Turn it on to make the assistant use the data you upload for a connection (commands, tables and APIs) and to wait until that data is ready. See [Upload data for the AI assistant](upload-assistant-data.md).
 
 ## Where your key is kept
 

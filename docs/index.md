@@ -1,6 +1,6 @@
 ---
 title: Smart IDE
-summary: The web and desktop IDE for MOCA - query editor, connections, autocomplete and the AI assistant.
+summary: The web and desktop IDE for MOCA, with a query editor, connections, autocomplete and the AI assistant.
 section: tutorials
 order: 0
 ---

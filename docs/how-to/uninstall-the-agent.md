@@ -8,7 +8,7 @@ keywords: uninstall, remove, delete, purge, clean up, files, data, for everyone,
 agent: true
 ---
 
-Removing the agent takes away the program. Its files - log, statistics, certificate and autocomplete data - are kept, in case you install it again, unless you ask for them to be removed too.
+Removing the agent takes away the program. Its files (log, statistics, certificate and autocomplete data) are kept in case you install it again, unless you ask for them to be removed too.
 
 ## Uninstall an agent you installed for yourself
 
@@ -24,7 +24,7 @@ This removes the agent program, the `Smart IDE Agent` folder.
 
 ### Uninstall with a command
 
-The same removal, without any questions - for scripts, or if you prefer a terminal. Open a terminal (on Windows, **Command Prompt**, not PowerShell) and type:
+You can do the same removal without any questions, for scripts or if you prefer a terminal. Open a terminal (on Windows, **Command Prompt**, not PowerShell) and type:
 
 - On a Mac: `"$HOME/Applications/Smart IDE Agent/Smart IDE Agent" --uninstall`
 - On Windows: `"%LOCALAPPDATA%\Programs\Smart IDE Agent\Smart IDE Agent.exe" --uninstall`

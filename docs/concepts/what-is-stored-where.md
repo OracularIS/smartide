@@ -27,7 +27,7 @@ The desktop app keeps the same data in its own folder on your computer, and prot
 
 ## With the local agent
 
-The local agent keeps its log, statistics, certificate and autocomplete data on your computer, in your own folders - an agent an administrator added for everyone keeps them in a folder of the computer that only administrators can open - and sends none of it anywhere. See [Local agent files and logs](../reference/local-agent-files-and-logs.md) and [The agent and how it is installed](agent-and-install-types.md).
+The local agent keeps its log, statistics, certificate and autocomplete data on your computer, in your own folders, and sends none of it anywhere. An agent an administrator added for everyone keeps them in a folder of the computer that only administrators can open. See [Local agent files and logs](../reference/local-agent-files-and-logs.md) and [The agent and how it is installed](agent-and-install-types.md).
 
 ## In MOCA Client's online service
 
