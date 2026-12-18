@@ -1,6 +1,6 @@
 ---
 title: Install the agent for everyone on a computer
-summary: How an administrator installs the local agent once for every person who uses a Windows or Mac computer, adds agents that run for everyone, and controls updates.
+summary: "For administrators: install the local agent once for every person who uses a Windows or Mac computer, add agents that run for everyone, and control updates."
 section: how-to
 order: 85
 group: agent

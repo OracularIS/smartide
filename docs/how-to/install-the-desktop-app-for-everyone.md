@@ -1,6 +1,6 @@
 ---
 title: Install the desktop app for everyone on a computer
-summary: How an administrator installs Smart IDE once for every person who uses a Windows computer or a Mac, how it keeps itself up to date, and how to remove it.
+summary: "For administrators: install Smart IDE once for every person who uses a Windows computer or a Mac. Covers how it keeps itself up to date and how to remove it."
 section: how-to
 order: 102
 group: desktop

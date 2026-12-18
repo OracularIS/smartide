@@ -1,6 +1,6 @@
 ---
 title: Let other computers use an agent
-summary: How an administrator starts a local agent that people on other computers can use, over a secure connection with your organization's certificate.
+summary: "For administrators: start a local agent that people on other computers can use, over a secure connection with your organization's certificate."
 section: how-to
 order: 86
 group: agent
