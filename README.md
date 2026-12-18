@@ -18,7 +18,6 @@ template, `OracularIS/docstemplate`.
 | `docs/images/` | Screenshots and pictures | Authors |
 | `docs/release-notes/` | One page per release of MOCA Client, Smart IDE and the agent | Authors, after each release |
 | `docs/guide.yml` | The guide's name, colours, logo and sidebar sections | Authors, rarely |
-| `docs/topics.json`, `src/app/go/` | The old `/go/<topic>/` addresses, for app versions up to 2.5 ([below](#the-old-go-addresses)) | Nobody: removed later |
 | `src/` | The site: layout, theme, search and the build checks | Theme maintainers only |
 | `next.config.mjs`, `source.config.ts`, `package.json` and the other files at the top | How the site is built | Theme maintainers only |
 | `.github/workflows/nextjs.yml` | GitHub's own Next.js Pages workflow, with Node 22 | Nobody |
@@ -193,15 +192,6 @@ Change the words around it freely. To move or rename one, add the new page first
 team to link to it, and remove the old one only once no version in use links to it. When in doubt,
 ask them before renaming a page or a heading.
 
-### The old /go/ addresses
-
-> [!IMPORTANT]
-> MOCA Client and Smart IDE up to version 2.5 open `/go/<topic>/` addresses instead, made by
-> `src/app/go/` from `docs/topics.json`. They are temporary: **remove both once the app version
-> that links to pages directly is in production**. The Smart IDE team says when. Until then keep
-> them as they are and add nothing to `topics.json`; the build checks that each topic still points
-> to a page and heading that exist.
-
 ## Release notes
 
 `docs/release-notes/` has one page per production release of MOCA Client, Smart IDE and the agent,
@@ -246,7 +236,6 @@ The build fails, and the live site stays as it was, when:
 - `docs/` holds an `.mdx` file: pages are `.md`;
 - front matter is missing a field, has an unknown one, is too long, or names a section that is not in `guide.yml`;
 - a page of a section with groups names no group, or one the section does not have;
-- a `topics.json` entry is not a plain page path, or points to a page or heading that does not exist;
 - `hero` is not a PNG in `docs/`, or `start` names a page that does not exist;
 - an accent colour fails WCAG AA contrast;
 - the logo is not a plain SVG drawing in `docs/`;

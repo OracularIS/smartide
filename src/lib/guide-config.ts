@@ -5,7 +5,7 @@ import { z } from 'zod';
 import { ICON_NAMES } from './icon-names';
 import { logoProblems } from './svg-logo';
 
-/** The authors' folder: pages, images, guide.yml and topics.json (the old /go/ pages). */
+/** The authors' folder: pages, images and guide.yml. */
 export const docsDir = path.resolve(process.cwd(), 'docs');
 
 const hex = z.string().regex(/^#[0-9a-fA-F]{6}$/, 'a colour as #rrggbb');
