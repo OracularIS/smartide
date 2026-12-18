@@ -9,7 +9,7 @@ Open MOCA Client in your browser, or start Smart IDE, the desktop app. This guid
 
 ## What's new in version 2.5.46623
 
-Released 17 December 2026. Agent version 2.2.46620. Every release, newest first, is under [Release notes](release-notes/2-5-46623.md).
+Released 17 December 2026. Agent version 2.2.46620. Desktop app version 1.2.46627. Every release, newest first, is under [Release notes](release-notes/2-5-46623.md).
 
 ### MOCA Client
 
