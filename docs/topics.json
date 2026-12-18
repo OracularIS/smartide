@@ -1,6 +1,7 @@
 {
   "connections": "how-to/add-and-edit-connections",
   "connection-server-url": "how-to/add-and-edit-connections#add-a-connection",
+  "connection-critical-server": "how-to/run-safely-on-a-critical-server",
   "connection-mode": "concepts/connection-modes",
   "local-agent-download": "how-to/install-the-agent#get-the-agent",
   "downloads": "how-to/download-smart-ide-and-the-agent",
