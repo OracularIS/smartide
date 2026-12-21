@@ -13,7 +13,8 @@ keywords: tenant, switch, change tenant, sign out, log out, logout, account
 
 1. Choose your initials at the top right of the window to open the account menu.
 2. Choose **Switch tenant**.
-3. On the **Select tenant** page, choose the tenant and choose **Continue**.
+3. The **Select tenant** page lists your tenants under **Organizations** and **Personal**, each in alphabetical order. Your personal tenant shows as your email address. The tenant you work in now is already chosen.
+4. Choose the tenant and choose **Continue**.
 
 Smart IDE opens again in that tenant, with that tenant's data for the AI assistant.
 

@@ -14,9 +14,25 @@ Your MOCA user name and password are separate: you enter them for each connectio
 
 ## Tenants
 
-A tenant is the organization you work for in Smart IDE. If you work for more than one, you choose one when you sign in, and you can switch with **Switch tenant** in the account menu.
+A tenant is the organization you work for in Smart IDE. Each organization you belong to is a tenant, and you also have a personal tenant of your own, shown as your email address. Smart IDE picks your tenant when you sign in, and you can switch with **Switch tenant** in the account menu.
 
 Each tenant has its own data for the AI assistant. Your saved connections and your settings are yours, the same in every tenant. Each tenant also remembers the connection you last used in it: when no connection is selected, such as in a new browser, Smart IDE selects that one if you have a connection with the same name.
+
+## Which tenant Smart IDE picks
+
+When you sign in, Smart IDE picks the first of these that you have, without asking:
+
+1. The tenant you used last.
+2. Your default organization.
+3. Your personal tenant, if you belong to no organization.
+
+Your default organization is:
+
+1. Your only organization, if you belong to one.
+2. Otherwise, the organization for your email domain. If several are, the first in alphabetical order.
+3. Otherwise, the first of your organizations in alphabetical order.
+
+The desktop app keeps your tenant until you sign out. When you sign in to it again, it starts in your default organization.
 
 ## When your sign-in ends
 

@@ -1,6 +1,6 @@
 ---
 title: Sign in and choose a tenant
-summary: Sign in to Smart IDE for the first time with your organization account and pick the tenant you work in.
+summary: Sign in to Smart IDE for the first time with your organization account, and see which tenant you work in.
 section: tutorials
 order: 10
 keywords: sign in, login, log in, tenant, organization, single sign-on, sso, first time, browser, waiting for your browser, copy address
@@ -13,9 +13,9 @@ Smart IDE uses your organization account: the one you use for other work applica
 1. Open Smart IDE in your browser, or start the Smart IDE desktop app.
 2. The **Smart IDE** sign-in page appears and takes you to your organization's sign-in page by itself. If it does not, choose **Sign In**.
 3. Sign in with your organization account.
-4. If your account belongs to more than one tenant, the **Select tenant** page appears. Choose your tenant in the list and choose **Continue**. With only one tenant, Smart IDE picks it for you.
+4. Smart IDE picks your tenant for you: the one you used last, or else your default organization. See [Which tenant Smart IDE picks](../concepts/tenants-and-sign-in.md#which-tenant-smart-ide-picks).
 
-The editor opens. Your name and tenant show in the account menu, at the top right.
+The editor opens. Your name and tenant show in the account menu, at the top right. To work in another tenant, choose **Switch tenant** in the account menu: see [Switch tenant and sign out](../how-to/switch-tenant-and-sign-out.md).
 
 ## Sign in to the desktop app
 
@@ -23,7 +23,7 @@ The desktop app signs you in in your default web browser, like other desktop app
 
 1. Start the desktop app. Your organization's sign-in page opens in your web browser, and Smart IDE shows **Waiting for your browser…**.
 2. Sign in in the browser. The browser tab then says **You can close this tab and return to Smart IDE.**
-3. Smart IDE comes to the front, signed in. If your account belongs to more than one tenant, choose it on the **Select tenant** page.
+3. Smart IDE comes to the front, signed in, in your default organization. Until you sign out, the desktop app keeps the tenant you work in. See [Which tenant Smart IDE picks](../concepts/tenants-and-sign-in.md#which-tenant-smart-ide-picks).
 
 While Smart IDE waits, **Try again** opens the sign-in in your browser again, and **Cancel** stops waiting.
 
