@@ -14,6 +14,7 @@ keywords: data, retention, how long, 30 days, deleted, expire, privacy, kept, sa
 | Your AI provider and model, and **Require a data source before chat** | Your account, with a copy in this browser | Until you change them |
 | Your sign-in to Smart IDE | This browser | Up to 30 days; removed when you sign out |
 | Editor settings, theme, and which release notes you have seen | Your account, with a copy in this browser | Until you change them |
+| The connection you selected | This browser | Until you select another or delete it |
 | The connection you last used in each tenant, by its name | Your account | Until you choose another |
 | Connection mode and the local agent you chose | This browser | Until you change them |
 | Which tenant you chose | This browser | Until you sign out |

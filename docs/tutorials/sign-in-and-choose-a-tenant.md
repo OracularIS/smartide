@@ -37,7 +37,7 @@ Smart IDE shows **Your web browser could not be opened** and the sign-in address
 Smart IDE keeps waiting and continues by itself when you have signed in. If no browser window appeared after you started Smart IDE, the same address is under **No browser window? Copy the sign-in address**.
 
 > [!NOTE]
-> A tenant is the organization you work for in Smart IDE. Each tenant has its own data for the AI assistant and remembers the connection you last used in it. See [Tenants and single sign-on](../concepts/tenants-and-sign-in.md).
+> A tenant is the organization you work for in Smart IDE. Each tenant has its own data for the AI assistant. See [Tenants and single sign-on](../concepts/tenants-and-sign-in.md).
 
 ## What to do next
 

@@ -16,7 +16,7 @@ Your MOCA user name and password are separate: you enter them for each connectio
 
 A tenant is the organization you work for in Smart IDE. If you work for more than one, you choose one when you sign in, and you can switch with **Switch tenant** in the account menu.
 
-Each tenant has its own data for the AI assistant, and remembers the connection you last used in it. Your saved connections and your settings are yours, the same in every tenant.
+Each tenant has its own data for the AI assistant. Your saved connections and your settings are yours, the same in every tenant. Each tenant also remembers the connection you last used in it: when no connection is selected, such as in a new browser, Smart IDE selects that one if you have a connection with the same name.
 
 ## When your sign-in ends
 
