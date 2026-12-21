@@ -13,7 +13,7 @@ Chrome, Edge and Firefox reach the local agent on your computer without a certif
 ## Trust the certificate
 
 1. Start the local agent. See [Run the local agent](run-the-local-agent.md).
-2. In the browser you use for MOCA Client, open the agent's page: under **Set up the agent on this computer**, choose **Open the agent's page**, or go to `https://localhost:4700/health` in a new tab. If the agent's dashboard shows another address under **Listening**, such as `https://localhost:4701`, use that address followed by `/health`.
+2. In the browser you use for Smart IDE, open the agent's page: under **Set up the agent on this computer**, choose **Open the agent's page**, or go to `https://localhost:4700/health` in a new tab. If the agent's dashboard shows another address under **Listening**, such as `https://localhost:4701`, use that address followed by `/health`.
 
    > **Note:** The browser warns that the connection is not private. This is expected: the certificate is the agent's own.
 
@@ -23,7 +23,7 @@ Chrome, Edge and Firefox reach the local agent on your computer without a certif
    - Firefox: choose **Advanced**, then **Accept the Risk and Continue**.
    - Safari: choose **Show Details**, then **visit this website**, and confirm. Safari may ask for your Mac password.
 4. Check that the page shows a line starting with `{"status":"healthy"`. The browser now trusts the agent.
-5. Go back to MOCA Client, open **Settings** and choose **Connection Mode**.
+5. Go back to Smart IDE, open **Settings** and choose **Connection Mode**.
 6. Choose **Local Agent**, then **Check again**, or **Refresh** if you already see a list of agents. Your agent shows in the list under **Agents**, with its version.
 
 ## When you need to do it again

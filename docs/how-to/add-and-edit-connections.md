@@ -14,17 +14,17 @@ A connection is a MOCA server with the user name and password you sign in to it 
 1. Choose the connection picker at the top of the window (**Select connection...** when none is chosen).
 2. Choose **+** (**Add connection**), or **Add your first connection** when you have none. The **New Connection** panel opens.
 3. In **Connection Name**, type a name you will recognise, for example `Example DC - Test`.
-4. In **MOCA Server URL**, type the full address of the MOCA server, with `http://` or `https://`, the port if it has one, and the service path, for example `https://wms.example.com/service`. Leave the user name and password out of it: they go in their own fields, and MOCA Client takes them out of the address. If it cannot tell where they end, it hides the address instead: type it again without them.
+4. In **MOCA Server URL**, type the full address of the MOCA server, with `http://` or `https://`, the port if it has one, and the service path, for example `https://wms.example.com/service`. Leave the user name and password out of it: they go in their own fields, and Smart IDE takes them out of the address. If it cannot tell where they end, it hides the address instead: type it again without them.
 5. Type your MOCA **Username** and **Password**.
 6. Choose the arrow next to **Save** (**More save options**).
-7. Choose **Validate and Save**. MOCA Client signs in to the server first, and saves the connection only when that works.
+7. Choose **Validate and Save**. Smart IDE signs in to the server first, and saves the connection only when that works.
 
 To save without signing in first, choose **Save** instead. You can connect later.
 
 ## Connect
 
 1. Choose the connection picker at the top of the window.
-2. Choose the connection. MOCA Client signs in to it, and its status shows **Connecting**, then **Connected**.
+2. Choose the connection. Smart IDE signs in to it, and its status shows **Connecting**, then **Connected**.
 
 If a connection shows as disconnected, choose its **Connect** button (the circular arrow) in the list.
 
@@ -46,7 +46,7 @@ You can also delete a connection from **Edit Connection**, under **Danger Zone**
 
 ## Where connections are kept
 
-Your connections are saved in this browser, for you only, and the passwords are encrypted. If you do not open MOCA Client in this browser for 30 days, your saved connections are removed. See [What is stored where](../concepts/what-is-stored-where.md).
+Your connections are saved in this browser, for you only, and the passwords are encrypted. If you do not open Smart IDE in this browser for 30 days, your saved connections are removed. See [What is stored where](../concepts/what-is-stored-where.md).
 
 ## If something goes wrong
 

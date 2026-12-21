@@ -1,13 +1,13 @@
 ---
 title: Download the desktop app and the agent
-summary: Get the newest desktop app, Smart IDE, and the newest local agent from Settings, and install them for yourself or for everyone on a computer.
+summary: Get the newest Smart IDE desktop app and the newest local agent from Settings, and install them for yourself or for everyone on a computer.
 section: how-to
 order: 76
 group: desktop
 keywords: download, downloads, desktop, smart ide, agent, local agent, install, newest, latest, version, setup, zip, installer package, all users, everyone, administrator
 ---
 
-In **Settings**, **Downloads** you find the newest **Desktop App** (Smart IDE) and the newest **Agent**, with their version numbers when they can be shown. MOCA Client shows the downloads for the computer you are using; if it cannot tell which computer that is, it shows them all.
+In **Settings**, **Downloads** you find the newest **Desktop App** and the newest **Agent**, with their version numbers when they can be shown. Smart IDE shows the downloads for the computer you are using; if it cannot tell which computer that is, it shows them all.
 
 ## Download them
 
@@ -16,7 +16,7 @@ In **Settings**, **Downloads** you find the newest **Desktop App** (Smart IDE) a
 
 The files for other computers are under **Downloads for other computers**. For installing on a computer for everyone who uses it, open **Install for everyone on a computer**.
 
-Smart IDE and the agent run on Windows and on Macs with Apple silicon (M1 or later). On a Mac with an Intel processor, use the web app in **Direct** mode, which works when your MOCA server can be reached from the internet: see [Direct or Local agent](../concepts/connection-modes.md). If your server can be reached only from your company network, use a Windows computer or a Mac with Apple silicon.
+The desktop app and the agent run on Windows and on Macs with Apple silicon (M1 or later). On a Mac with an Intel processor, use the web app in **Direct** mode, which works when your MOCA server can be reached from the internet: see [Direct or Local agent](../concepts/connection-modes.md). If your server can be reached only from your company network, use a Windows computer or a Mac with Apple silicon.
 
 ## Install Smart IDE for yourself
 

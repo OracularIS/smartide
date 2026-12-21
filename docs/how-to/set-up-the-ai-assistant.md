@@ -14,7 +14,7 @@ The AI assistant uses your own account with an AI provider. You need an API key 
 1. Open **Settings** (the gear button at the bottom left) and choose **AI Assistant**.
 2. In **AI Provider**, choose **OpenAI**, **Anthropic** or **OpenRouter**. OpenRouter gives access to OpenAI and Anthropic models with one key.
 3. In **API Key**, paste your key from that provider.
-4. Click outside the field. MOCA Client checks the key and shows **API key verified.** when it works.
+4. Click outside the field. Smart IDE checks the key and shows **API key verified.** when it works.
 5. In **Model**, choose the model to use.
 
 Your settings are saved as you go: **Changes are saved automatically**.
@@ -23,14 +23,16 @@ Your settings are saved as you go: **Changes are saved automatically**.
 
 **Require a data source before chat** is off at first: you can chat right away. Turn it on to make the assistant use the data you upload for a connection (commands, tables and APIs) and to wait until that data is ready. See [Upload data for the AI assistant](upload-assistant-data.md).
 
-## Where your key is kept
+## Where your settings are kept
 
-Your API key is encrypted and kept in this browser, for you only. It is removed after 30 days without use, or when you choose **Clear Settings**. It is sent to your AI provider with each question, through MOCA Client's online service, and never stored there.
+Your API key is encrypted and kept in this browser, for you only. It is removed after 30 days without use, or when you choose **Clear Settings**. It is sent to your AI provider with each question, through Smart IDE's online service, and never stored there.
+
+Your provider, model and **Require a data source before chat** are saved to your account, so they are the same in every browser you sign in to. In another browser, enter your API key again. The desktop app keeps them on your computer.
 
 ## Start again
 
 1. Choose **Clear Settings** at the bottom of **AI Assistant**.
-2. Choose **Clear settings** to confirm. Your provider, model and key are deleted from this browser.
+2. Choose **Clear settings** to confirm. Your key is deleted from this browser. Your provider and model stay saved to your account, so they are chosen for you when you enter a key again.
 
 ## If something goes wrong
 

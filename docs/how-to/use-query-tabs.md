@@ -20,6 +20,6 @@ Each tab has its own query, results, filter, sort and column widths. A tab is na
 The tab shows a spinner while its query runs, a green check when it worked, and a red mark when it failed. A tab with text that has not been run yet shows a dot.
 
 > [!WARNING]
-> Tabs are not saved. When you reload the page or close MOCA Client, the tabs and their queries are gone. Keep queries you need somewhere else.
+> Tabs are not saved. When you reload the page or close Smart IDE, the tabs and their queries are gone. Keep queries you need somewhere else.
 
 When there are more tabs than fit, use the arrows at either end to scroll through them.

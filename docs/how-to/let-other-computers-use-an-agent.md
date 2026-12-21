@@ -12,7 +12,7 @@ A local agent normally serves only the computer it runs on. An administrator can
 
 There are two ways:
 
-- Add it as one of the agents for everyone on the computer, so it starts with the computer, even when no one is signed in, and every MOCA Client user in your company who can reach the computer can use it. See [Add an agent for everyone that other computers use](#add-an-agent-for-everyone-that-other-computers-use).
+- Add it as one of the agents for everyone on the computer, so it starts with the computer, even when no one is signed in, and every Smart IDE user in your company who can reach the computer can use it. See [Add an agent for everyone that other computers use](#add-an-agent-for-everyone-that-other-computers-use).
 - Start it yourself from an agent installed for yourself. It runs while you keep it running. See [Start the agent for other computers](#start-the-agent-for-other-computers).
 
 ## What you need
@@ -37,13 +37,13 @@ The agent never changes the firewall: allow its port yourself. Do this before yo
    "<agent program>" --network --tls-cert "<certificate file>" --tls-key "<key file>"
    ```
 
-3. To let only some computers connect, add `--allow-client` with their addresses or ranges, separated by commas, for example `--allow-client 10.1.0.0/16,10.2.3.4`. The computer the agent runs on can always use it. Without `--allow-client`, any computer that can reach the agent may use it through MOCA Client. The agent refuses requests that do not come from MOCA Client, which stops web pages of other sites, but a program on another computer can pretend to be MOCA Client: `--allow-client` is the way to limit which computers may connect.
+3. To let only some computers connect, add `--allow-client` with their addresses or ranges, separated by commas, for example `--allow-client 10.1.0.0/16,10.2.3.4`. The computer the agent runs on can always use it. Without `--allow-client`, any computer that can reach the agent may use it through Smart IDE. The agent refuses requests that do not come from Smart IDE, which stops web pages of other sites, but a program on another computer can pretend to be Smart IDE: `--allow-client` is the way to limit which computers may connect.
 4. To let people on other computers reach only your MOCA servers, add `--allow-moca-host` with their names, separated by commas, for example `--allow-moca-host wms.example.com,wms-test.example.com:4500`. List each name people use: a short name and a full name are separate, for example `wms01:7010,wms01.example.com:7010`. Without `--allow-moca-host`, people reach any MOCA server, including one on the agent's own computer. See [A MOCA server on the agent's own computer](#a-moca-server-on-the-agents-own-computer).
 5. Check that the dashboard shows **Network** with the addresses other computers use, such as `https://agent-host.example.com:4700`, the certificate under **TLS**, and under **MOCA** the servers people on other computers can reach. With a wildcard certificate, such as one for `*.example.com`, the agent shows the computer's own name when it is in that domain, such as `https://agent-host.example.com:4700`. If the computer has only a short name, the agent adds the domain to it and says that people can use that address only if your DNS has the name. If the computer's name is in another domain, the agent shows no name for the wildcard and says so: people use the name your DNS gives the computer in the certificate's domain. If the certificate cannot be used, the agent does not start and says why. See [If something goes wrong](#if-something-goes-wrong).
 
 ## A MOCA server on the agent's own computer
 
-You can install the agent on the MOCA server itself, so that people on other computers get autocomplete and query statistics for that server through it. Nothing extra is needed: people use the server's usual name in MOCA Client.
+You can install the agent on the MOCA server itself, so that people on other computers get autocomplete and query statistics for that server through it. Nothing extra is needed: people use the server's usual name in Smart IDE.
 
 For example, with the agent on a computer named `wms01`, both of these work:
 
@@ -80,7 +80,7 @@ The agent keeps its own copy of the certificate and key, which only it and admin
 
 ## What each person does
 
-Each person adds the agent in MOCA Client by its address, such as `https://agent-host.example.com:4700`, and chooses it. See [Run the local agent](run-the-local-agent.md#choose-the-agent-in-moca-client). Their MOCA user name and password travel to the agent over the secure connection, and the agent keeps none of them.
+Each person adds the agent in Smart IDE by its address, such as `https://agent-host.example.com:4700`, and chooses it. See [Run the local agent](run-the-local-agent.md#choose-the-agent-in-moca-client). Their MOCA user name and password travel to the agent over the secure connection, and the agent keeps none of them.
 
 ## If something goes wrong
 

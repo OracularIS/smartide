@@ -1,6 +1,6 @@
 ---
 title: Run the local agent
-summary: Start the installed local agent, choose it in MOCA Client, and stop it.
+summary: Start the installed local agent, choose it in Smart IDE, and stop it.
 section: how-to
 order: 80
 group: agent
@@ -26,16 +26,16 @@ Keep the terminal open while you work. The agent stops when you close it. To run
 
 ## Choose the agent in MOCA Client
 
-1. In MOCA Client, open **Settings** and choose **Connection Mode**.
-2. Choose **Local Agent**. Under **Agents**, MOCA Client lists the agents running on your computer, with each agent's name, address and version. If yours is not there yet, choose **Refresh**, or **Check again** if MOCA Client shows **Set up the agent on this computer**. The first time, your browser asks whether MOCA Client may access apps and services on this device: choose **Allow**.
-3. The first time, when only one agent answers, MOCA Client chooses it for you. With more than one, choose your agent in the list. MOCA Client keeps your choice from then on, even if that agent stops answering. The one you chose is highlighted.
+1. In Smart IDE, open **Settings** and choose **Connection Mode**.
+2. Choose **Local Agent**. Under **Agents**, Smart IDE lists the agents running on your computer, with each agent's name, address and version. If yours is not there yet, choose **Refresh**, or **Check again** if Smart IDE shows **Set up the agent on this computer**. The first time, your browser asks whether Smart IDE may access apps and services on this device: choose **Allow**.
+3. The first time, when only one agent answers, Smart IDE chooses it for you. With more than one, choose your agent in the list. Smart IDE keeps your choice from then on, even if that agent stops answering. The one you chose is highlighted.
 
 If the agent is not in the list, type its address under **Connect to an agent by its address** and choose **Add**:
 
 - An agent on your computer started on a port outside 4700 to 4719: its address with `localhost`, such as `https://localhost:4720`.
 - An agent on another computer, set up by your administrator: the address they give you, such as `https://agent-host.example.com:4700`. It must start with `https://`, so your MOCA password travels over a secure connection. See [Let other computers use an agent](let-other-computers-use-an-agent.md).
 
-Only add addresses your administrator gives you: MOCA Client sends your MOCA user name and password to the agent you choose. MOCA Client keeps it in the list for you and chooses it. To take it off the list, choose the bin button next to it.
+Only add addresses your administrator gives you: Smart IDE sends your MOCA user name and password to the agent you choose. Smart IDE keeps it in the list for you and chooses it. To take it off the list, choose the bin button next to it.
 
 Your queries now go through the agent. The connection status at the top of the window shows **Local Agent**.
 
@@ -50,5 +50,5 @@ To remove the agent from your computer, see [Uninstall the agent](uninstall-the-
 
 ## If something goes wrong
 
-- Your agent is not in the list, or MOCA Client says **The agent you chose is not answering**: check that the agent is still running, and that you allowed MOCA Client to access apps and services on this device when your browser asked. In Safari, check that you trusted its certificate. See [Local agent problems](../reference/local-agent-problems.md#moca-client-cannot-reach-the-agent).
+- Your agent is not in the list, or Smart IDE says **The agent you chose is not answering**: check that the agent is still running, and that you allowed Smart IDE to access apps and services on this device when your browser asked. In Safari, check that you trusted its certificate. See [Local agent problems](../reference/local-agent-problems.md#moca-client-cannot-reach-the-agent).
 - For other problems, see [Local agent problems](../reference/local-agent-problems.md).

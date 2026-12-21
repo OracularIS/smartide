@@ -12,7 +12,7 @@ Choose your initials at the top right of the window to open the account menu.
 
 ## At the top
 
-Your name, **Tenant:** with the tenant you work in, and **Version:** with MOCA Client's version.
+Your name, **Tenant:** with the tenant you work in, and **Version:** with Smart IDE's version.
 
 ## Items
 
@@ -25,10 +25,10 @@ Your name, **Tenant:** with the tenant you work in, and **Version:** with MOCA C
 
 ## What's new
 
-After MOCA Client is updated, a dot shows on your initials and next to **What's new**, until you have opened the release notes. The release notes say what changed in each version; this guide describes the version you use.
+After Smart IDE is updated, a dot shows on your initials and next to **What's new**, until you have opened the release notes. The release notes say what changed in each version; this guide describes the version you use.
 
 ## Help
 
-**Help** opens this guide in a new tab of your web browser, so your queries and results stay as they are. In Smart IDE, the desktop app, it opens in your web browser too.
+**Help** opens this guide in a new tab of your web browser, so your queries and results stay as they are. In the desktop app, it opens in your web browser too.
 
 Search the guide, or pick a page from its list. The **?** buttons next to some settings, and **What to try** under some messages, open the guide at the part about them.

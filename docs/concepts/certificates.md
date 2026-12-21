@@ -1,6 +1,6 @@
 ---
 title: Certificates and company networks
-summary: What to do when your company's network checks secure connections, and how certificates affect MOCA Client.
+summary: What to do when your company's network checks secure connections, and how certificates affect Smart IDE.
 section: concepts
 order: 50
 keywords: certificate, proxy, company network, https, ssl, tls, untrusted, root certificate, it department
@@ -10,7 +10,7 @@ Many companies check secure (HTTPS) connections on their network with a proxy, w
 
 ## In the browser
 
-Your browser uses the certificates your computer trusts. If MOCA Client opens without a warning, nothing more is needed.
+Your browser uses the certificates your computer trusts. If Smart IDE opens without a warning, nothing more is needed.
 
 With the local agent, Chrome, Edge and Firefox need no certificate: they reach the agent on your computer without one. Safari must trust the agent's own certificate once. See [Trust the local agent's certificate](../how-to/trust-the-local-agent-certificate.md).
 

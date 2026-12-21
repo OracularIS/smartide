@@ -15,8 +15,8 @@ keywords: run key, enter, ctrl+enter, cmd+enter, new line, editor settings
    - **Cmd+Enter** on a Mac, or **Ctrl+Enter** on Windows: that key runs the query; **Enter** starts a new line.
 3. Close **Settings**. The change applies at once.
 
-The setting is saved for you in this browser. **F5** runs the query too, whichever key you choose, and the **Run** button shows the keys that work. With text selected, only the selection runs.
+The setting is saved to your account, so it is the same in every browser you sign in to. The desktop app keeps it on your computer. **F5** runs the query too, whichever key you choose, and the **Run** button shows the keys that work. With text selected, only the selection runs.
 
 ## If something goes wrong
 
-- **Editor settings not saved** appears: your browser did not allow the setting to be stored. It works until you reload the page.
+- **Editor settings not saved in this browser** appears: your browser did not allow the setting to be stored. It is still saved to your account. In the desktop app, it works until you reload or close the app.

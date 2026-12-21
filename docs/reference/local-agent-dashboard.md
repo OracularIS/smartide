@@ -15,7 +15,7 @@ The badge at the top shows **STARTING**, then **LISTENING** once the agent is re
 
 | Line | Shows |
 |------|-------|
-| **Listening** | The address MOCA Client uses, for example `https://localhost:4700 (127.0.0.1:4700)`. 127.0.0.1 is your own computer, the same as localhost. When another program already used the agent's usual port, it ends with, for example, `port 4700 is taken`. If you gave a port with `--port` that another program uses, it shows **not yet - waiting for port** and the port, until that port is free |
+| **Listening** | The address Smart IDE uses, for example `https://localhost:4700 (127.0.0.1:4700)`. 127.0.0.1 is your own computer, the same as localhost. When another program already used the agent's usual port, it ends with, for example, `port 4700 is taken`. If you gave a port with `--port` that another program uses, it shows **not yet - waiting for port** and the port, until that port is free |
 | **TLS** | **on (self-signed certificate)**, or **off** when started with `--no-tls` |
 | **Origins** | Which web addresses may use the agent: **MOCA Client's own**, and any you added with `--allow-origin` |
 | **Status** | **Starting**, **Listening** or **Stopped** |

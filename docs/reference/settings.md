@@ -16,7 +16,7 @@ Shows your sign-in: **SSO Session** says **Signed in** and your tenant. Choose *
 
 ## Connection Mode
 
-Chooses how MOCA Client reaches your MOCA servers: **Direct** or **Local Agent**. See [Choose a connection mode](../how-to/choose-a-connection-mode.md).
+Chooses how Smart IDE reaches your MOCA servers: **Direct** or **Local Agent**. See [Choose a connection mode](../how-to/choose-a-connection-mode.md).
 
 For **Local Agent**, until an agent is running it shows **Set up the agent on this computer**: the steps to download and start the agent and let your browser reach it, then **Check again**. See [Install the agent](../how-to/install-the-agent.md). Once an agent answers, **Agents** lists the agents running on your computer and those you added under **Connect to an agent by its address**, each with its name, address and version, or **Updating…** or **Not reachable**. Choose the one your queries go through; **Refresh** looks for agents again.
 
@@ -30,14 +30,14 @@ Your AI provider, API key and model, and **Require a data source before chat**. 
 
 ## Downloads
 
-The newest **Desktop App**, Smart IDE, and the newest **Agent**, with their versions, for the computer you are using. Choose **Downloads for other computers** or **Install for everyone on a computer** to show more. On a Mac with an Intel processor, it says that neither runs there. See [Download the desktop app and the agent](../how-to/download-smart-ide-and-the-agent.md).
+The newest **Desktop App** and the newest **Agent**, with their versions, for the computer you are using. Choose **Downloads for other computers** or **Install for everyone on a computer** to show more. On a Mac with an Intel processor, it says that neither runs there. See [Download the desktop app and the agent](../how-to/download-smart-ide-and-the-agent.md).
 
 ## About
 
 | Line | Shows |
 |------|-------|
-| **MOCA Client** | The version you use, for example `2.0.44210`, and **Built**, when it was made |
-| **Desktop app** | The version of the desktop app, Smart IDE, in the desktop app only |
+| **Smart IDE** | The version you use, for example `2.0.44210`, and **Built**, when it was made |
+| **Desktop app** | The version of the desktop app, in the desktop app only |
 | **Local agent** | The agent's version in **Local Agent** mode, **Updating…** while it restarts with a new version, or **Not reachable** when it does not answer |
 
 Under them, **Release notes** shows what changed in the newest versions. **View all** opens **Release history**, every release by year, which you can narrow to **Web**, **Desktop** or **Agent**. See [The account menu](account-menu.md#whats-new).

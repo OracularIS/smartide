@@ -1,6 +1,6 @@
 # Smart IDE Docs
 
-The user guide for Smart IDE and MOCA Client, published at
+The user guide for Smart IDE, published at
 **https://oracularis.github.io/smartide/**. It is one of the Smart IS product guides, all listed
 at https://oracularis.github.io/.
 
@@ -183,7 +183,7 @@ Push to `main`, or commit on GitHub. The **Deploy Next.js site to Pages** workfl
 
 ## Links from Smart IDE
 
-**Help**, the **?** buttons and **What to try** in MOCA Client and Smart IDE open a page and heading
+**Help**, the **?** buttons and **What to try** in Smart IDE, in the browser and the desktop app, open a page and heading
 here directly: `https://oracularis.github.io/smartide/<section>/<page>/#<heading>`. The list of
 those links, and the check that they still work, belong to the product, not to this repository.
 

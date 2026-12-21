@@ -11,14 +11,14 @@ agent: true
 
 You see one of these:
 
-- In **Settings**, **Connection Mode**, **Local Agent**, your agent is not in the list under **Agents**, or MOCA Client says **The agent you chose is not answering**.
+- In **Settings**, **Connection Mode**, **Local Agent**, your agent is not in the list under **Agents**, or Smart IDE says **The agent you chose is not answering**.
 - A query ends with **Failed to fetch**, **NetworkError when attempting to fetch resource** or **Load failed**, and a **Connection error** message may appear.
 
 Your browser shows the same message for each of the causes below, so check them in order:
 
 1. Check that the agent is running and its dashboard shows **LISTENING**. If not, start it. See [Run the local agent](../how-to/run-the-local-agent.md).
-2. Check that MOCA Client may reach the agent. The first time, your browser asks whether MOCA Client may access apps and services on this device. If you chose **Block**, allow it again: select the icon at the left of the address bar, open the site settings, and set the permission for apps and services on this device (or the local network) to **Allow**. If your company manages your browser, your IT team can allow it for everyone: see [Install the agent for everyone](../how-to/install-the-agent-for-everyone.md#let-browsers-reach-the-agent-without-asking).
-3. Open **Settings** and choose **Connection Mode**. Check that the agent you chose under **Agents** has the address and port the dashboard shows under **Listening**. If you started the agent with a port outside 4700 to 4719, MOCA Client does not find it: add it under **Connect to an agent by its address**. For an agent on another computer, ask your administrator for its address.
+2. Check that Smart IDE may reach the agent. The first time, your browser asks whether Smart IDE may access apps and services on this device. If you chose **Block**, allow it again: select the icon at the left of the address bar, open the site settings, and set the permission for apps and services on this device (or the local network) to **Allow**. If your company manages your browser, your IT team can allow it for everyone: see [Install the agent for everyone](../how-to/install-the-agent-for-everyone.md#let-browsers-reach-the-agent-without-asking).
+3. Open **Settings** and choose **Connection Mode**. Check that the agent you chose under **Agents** has the address and port the dashboard shows under **Listening**. If you started the agent with a port outside 4700 to 4719, Smart IDE does not find it: add it under **Connect to an agent by its address**. For an agent on another computer, ask your administrator for its address.
 4. In Safari, trust the agent's certificate again: open the agent's address followed by `/health` in the browser, for example `https://localhost:4700/health`, and continue to the page. Safari uses only the secure connection, and the agent started with `--no-tls` has none. See [Trust the local agent's certificate](../how-to/trust-the-local-agent-certificate.md).
 
 ## The agent waits: the port is in use
@@ -28,7 +28,7 @@ You started the agent with `--port`, and it shows **Port 4700 cannot be used now
 Another program, or another copy of the agent, already uses that port. Do one of these:
 
 1. Close the other program, or the other copy of the agent.
-2. Or start the agent without `--port`: it then picks a free port by itself, from 4700 to 4719, and MOCA Client finds it there.
+2. Or start the agent without `--port`: it then picks a free port by itself, from 4700 to 4719, and Smart IDE finds it there.
 
 ## The agent will not start: an option is wrong
 
@@ -66,4 +66,4 @@ You see **Query statistics start again from zero**. The agent could not read its
 
 1. Stop the agent.
 2. Start it again with `--headless` added.
-3. Send the log file to your MOCA Client administrator. See [Local agent files and logs](local-agent-files-and-logs.md). The log holds no passwords or query text.
+3. Send the log file to your Smart IDE administrator. See [Local agent files and logs](local-agent-files-and-logs.md). The log holds no passwords or query text.

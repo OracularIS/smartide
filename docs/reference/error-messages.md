@@ -1,6 +1,6 @@
 ---
 title: Error messages
-summary: Every message MOCA Client shows when something goes wrong, what it means and what to do.
+summary: Every message Smart IDE shows when something goes wrong, what it means and what to do.
 section: reference
 order: 50
 keywords: error, message, failed, cannot reach, timeout, invalid username or password, session ended, what to try
@@ -22,7 +22,7 @@ You see these when you connect, choose **Validate and Save**, or run a query. In
 | **Connection timeout to** *server*. **Server may be slow or blocking connections.** | The server did not answer in time. Try again; if it keeps happening, ask your MOCA administrator. |
 | **Connection failed:** followed by details | Check the address and try again. The details say what failed. |
 | **Could not test connection** | In **Local Agent** mode, the agent was not reached: see [Local agent problems](local-agent-problems.md#moca-client-cannot-reach-the-agent). |
-| **Sign-in failed** followed by a number | In **Local Agent** mode, the agent refused MOCA Client. See [Local agent problems](local-agent-problems.md#moca-client-cannot-reach-the-agent). |
+| **Sign-in failed** followed by a number | In **Local Agent** mode, the agent refused Smart IDE. See [Local agent problems](local-agent-problems.md#moca-client-cannot-reach-the-agent). |
 
 ### Invalid username or password
 
@@ -37,7 +37,7 @@ You see these when you connect, choose **Validate and Save**, or run a query. In
 | Message | What to do |
 |---------|------------|
 | **MOCA server URL is required** | Type the server's address. |
-| **The MOCA server address is not a valid http or https URL. Check the connection's URL.** | Type the whole address, for example `https://wms.example.com/service`. Put the user name and password in their own fields, never in the address: MOCA Client takes them out of it and sends nothing to an address that has them. |
+| **The MOCA server address is not a valid http or https URL. Check the connection's URL.** | Type the whole address, for example `https://wms.example.com/service`. Put the user name and password in their own fields, never in the address: Smart IDE takes them out of it and sends nothing to an address that has them. |
 | **URL must be 255 characters or less** | Check the address: it is too long. |
 | **Please provide a connection name** or **Please provide a MOCA server URL** | Fill in the field. |
 | **Missing required fields:** followed by the fields | The connection has no user name or password. Choose **Edit**, add them, and choose **Validate and Save**. |
@@ -53,8 +53,8 @@ You see these when you connect, choose **Validate and Save**, or run a query. In
 
 | Message | What to do |
 |---------|------------|
-| **Connection error**, with one of the messages above under it | MOCA Client could not reach the MOCA server: see [Cannot reach the MOCA server](#cannot-reach-the-moca-server). |
-| **Failed to fetch**, **NetworkError when attempting to fetch resource** or **Load failed**, often with **Tip: Check your network connection and ensure the MOCA server is accessible.** | MOCA Client could not send the query. In **Local Agent** mode, the agent is not running, your browser is not allowed to reach it, or the agent is restarting with a new version: see [Local agent problems](local-agent-problems.md#moca-client-cannot-reach-the-agent). In **Direct** mode, check your internet connection and try again. |
+| **Connection error**, with one of the messages above under it | Smart IDE could not reach the MOCA server: see [Cannot reach the MOCA server](#cannot-reach-the-moca-server). |
+| **Failed to fetch**, **NetworkError when attempting to fetch resource** or **Load failed**, often with **Tip: Check your network connection and ensure the MOCA server is accessible.** | Smart IDE could not send the query. In **Local Agent** mode, the agent is not running, your browser is not allowed to reach it, or the agent is restarting with a new version: see [Local agent problems](local-agent-problems.md#moca-client-cannot-reach-the-agent). In **Direct** mode, check your internet connection and try again. |
 | **The Smart IDE Agent is installing an update. Try again in a few seconds.** | The local agent is restarting with a new version. Wait a few seconds and run your query again. See [Updates](../how-to/install-the-agent.md#updates). |
 | **Query cannot be empty** | Type a query to run. |
 | **Query is too long (max 1,000,000 characters)** | Run a shorter query, or part of it. |
@@ -78,7 +78,7 @@ These show next to the cursor when you run a query or use **Toggle Comment**, fr
 
 | Message | What to do |
 |---------|------------|
-| **Your session has ended. Please sign in again.** | Sign in again. MOCA Client usually does this for you. |
+| **Your session has ended. Please sign in again.** | Sign in again. Smart IDE usually does this for you. |
 | **Session expired** on the sign-in page | Choose **Sign In**. |
 | **Authentication failed** on the sign-in page | Choose **Sign In** again. If it keeps happening, ask your administrator. |
 | **No tenant is selected. Select a tenant to continue.** | Choose a tenant on the **Select tenant** page. |
@@ -90,12 +90,12 @@ These show next to the cursor when you run a query or use **Toggle Comment**, fr
 
 | Message | What to do |
 |---------|------------|
-| **Your saved connections could not be loaded right now.** | Nothing was deleted. Choose **Try again**, or wait: MOCA Client tries again when you come back to the window. |
-| **Your saved connections could not be read in this browser.** | Nothing was deleted. Open MOCA Client in an up-to-date browser, at its `https://` address, and choose **Try again**. |
+| **Your saved connections could not be loaded right now.** | Nothing was deleted. Choose **Try again**, or wait: Smart IDE tries again when you come back to the window. |
+| **Your saved connections could not be read in this browser.** | Nothing was deleted. Open Smart IDE in an up-to-date browser, at its `https://` address, and choose **Try again**. |
 | **Your saved connections were saved with a different key and cannot be read.** | They are kept and can come back. Try again later; if they still cannot be read, choose **Start over**, then **Delete and start over**, and add your connections again. |
-| **Your connections could not be saved** | MOCA Client saves them again by itself. If the message keeps coming back, reload the page. |
+| **Your connections could not be saved** | Smart IDE saves them again by itself. If the message keeps coming back, reload the page. |
 | **Not saved**, or **Not saved: your saved connections have not loaded yet** | Your saved connections had not loaded yet, or you are signed out. Wait, or sign in, and make the change again. |
-| **Not saved yet - it will be saved again automatically.** | Nothing to do: MOCA Client saves it by itself. |
+| **Not saved yet - it will be saved again automatically.** | Nothing to do: Smart IDE saves it by itself. |
 
 ## Copying and downloading results
 

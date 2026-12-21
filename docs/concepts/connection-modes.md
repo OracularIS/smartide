@@ -1,28 +1,28 @@
 ---
 title: Direct or Local agent
-summary: The two ways MOCA Client reaches your MOCA server, and when to use each.
+summary: The two ways Smart IDE reaches your MOCA server, and when to use each.
 section: concepts
 order: 10
 keywords: connection mode, direct, local agent, network, vpn, firewall, which mode, intel mac
 ---
 
-MOCA Client sends your queries to your MOCA server in one of two ways, called connection modes. You choose the mode in **Settings**, under **Connection Mode**, and it applies to all your connections.
+Smart IDE sends your queries to your MOCA server in one of two ways, called connection modes. You choose the mode in **Settings**, under **Connection Mode**, and it applies to all your connections.
 
 ## Direct
 
-MOCA Client's online service sends your queries straight to the MOCA server. You need nothing on your computer.
+Smart IDE's online service sends your queries straight to the MOCA server. You need nothing on your computer.
 
 Use **Direct** when your MOCA server can be reached from the internet, for example a MOCA server hosted in the cloud.
 
 ## Local agent
 
-A small program, the local agent, runs on your own computer. MOCA Client sends your queries to the agent, and the agent sends them to the MOCA server. Your MOCA password goes from your browser to the agent and the MOCA server only.
+A small program, the local agent, runs on your own computer. Smart IDE sends your queries to the agent, and the agent sends them to the MOCA server. Your MOCA password goes from your browser to the agent and the MOCA server only.
 
 Use **Local Agent** when your MOCA server can be reached only from your company network or VPN. The agent can reach it because your computer can.
 
-In the web app, when you choose **Local Agent** and no agent is running, MOCA Client shows the steps to download and start it, and to let your browser reach it. See [Install the agent](../how-to/install-the-agent.md). The agent runs on Windows and on Macs with Apple silicon (M1 or later), not on Macs with an Intel processor.
+In the web app, when you choose **Local Agent** and no agent is running, Smart IDE shows the steps to download and start it, and to let your browser reach it. See [Install the agent](../how-to/install-the-agent.md). The agent runs on Windows and on Macs with Apple silicon (M1 or later), not on Macs with an Intel processor.
 
-Smart IDE, the desktop app, starts in **Local Agent** mode with its own built-in agent, so there is nothing to set up.
+The desktop app starts in **Local Agent** mode with its own built-in agent, so there is nothing to set up.
 
 ## Which one to choose
 

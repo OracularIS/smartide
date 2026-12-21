@@ -2,7 +2,7 @@
 
 # The product, as the header, the browser tab and search engines show it.
 name: Smart IDE
-description: How to sign in, connect to your MOCA servers and run queries with Smart IDE and MOCA Client.
+description: How to sign in, connect to your MOCA servers and run queries with Smart IDE, in your browser or as a desktop app.
 
 # The accent colour: links, the current page, buttons. Hex. The build checks that each one has
 # at least 4.5:1 contrast (WCAG AA) on its background.

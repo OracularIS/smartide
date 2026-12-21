@@ -12,7 +12,7 @@ The button next to your initials shows the connection mode in use:
 
 | Shows | Means |
 |-------|-------|
-| **Direct** | Queries go from MOCA Client's online service to the MOCA server |
+| **Direct** | Queries go from Smart IDE's online service to the MOCA server |
 | **Local Agent**, with the agent's address, for example `localhost:4700` | Queries go through the local agent on your computer |
 | **Local Agent**, with **Updating…** | The local agent is restarting with a new version. It is back in a few seconds. See [Updates](../how-to/install-the-agent.md#updates) |
 
