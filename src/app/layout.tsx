@@ -14,7 +14,7 @@ const inter = localFont({
 });
 
 export const metadata: Metadata = {
-  title: { template: `%s - ${guide.name} Docs`, default: `${guide.name} Docs` },
+  title: { template: `%s | ${guide.name} Docs`, default: `${guide.name} Docs` },
   description: guide.description,
 };
 
