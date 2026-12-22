@@ -1,24 +1,37 @@
 ---
 title: Connection status
-summary: What the connection mode and connection indicators in the window show.
+summary: What the connection button, the connection picker and the status bar show.
 section: reference
 order: 25
-keywords: status, connected, disconnected, connecting, indicator, top bar, status bar, mode
+keywords: status, connected, not connected, disconnected, connecting, starting, updating, not running, indicator, top bar, status bar, direct, agent
 ---
 
-## Connection mode, at the top
+## The connection button, at the top right
 
-The button next to your initials shows the connection mode in use:
+The button next to your initials shows how your queries reach the MOCA server. Choose it to read what it means and what to do next.
+
+### In the web app
 
 | Shows | Means |
 |-------|-------|
-| **Direct** | Queries go from Smart IDE's online service to the MOCA server |
-| **Local Agent**, with the agent's address, for example `localhost:4700` | Queries go through the local agent on your computer |
-| **Local Agent**, with **Updating…** | The local agent is restarting with a new version. It is back in a few seconds. See [Updates](../how-to/install-the-agent.md#updates) |
+| **Direct** | Queries go to the MOCA server with no agent in between |
+| **Agent**, with **This computer** | Queries go through the local agent on your computer |
+| **Agent**, with a computer's name | Queries go through a local agent on that computer, on your network |
+| **Agent**, with **Updating…** | The agent is restarting with a newer version. It is back in a few seconds. See [Updates](../how-to/install-the-agent.md#updates) |
+| **Agent**, with **Not running**, in red | The agent does not answer. Start it, then choose the button and **Try again**. See [Local agent problems](local-agent-problems.md#moca-client-cannot-reach-the-agent) |
 
-Choose it to see the mode and to open **Connection settings**. On a narrow window it shows only an icon.
+To choose another way to connect, choose the button, then **Change**: **Settings** opens at **Connection**.
 
-**Local Agent** shows the mode you chose, not whether the agent is running. To check the agent, open **Settings**, **Connection Mode**: the agents under **Agents** show their version when they answer.
+On a narrow window the button shows less, down to only an icon.
+
+### In the desktop app
+
+| Shows | Means |
+|-------|-------|
+| **Connected** | Smart IDE is ready to run queries |
+| **Starting…** | Smart IDE is starting. This takes a few seconds after you open the app |
+| **Updating…** | Smart IDE is updating itself. It is back in a moment |
+| **Not connected**, in red | Smart IDE could not start its connection. Choose the button, then **Try again** |
 
 ## The connection, at the top
 

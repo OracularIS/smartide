@@ -16,7 +16,7 @@ keywords: data, retention, how long, 30 days, deleted, expire, privacy, kept, sa
 | Editor settings, theme, and which release notes you have seen | Your account, with a copy in this browser | Until you change them |
 | The connection you selected | This browser | Until you select another or delete it |
 | The connection you last used in each tenant, by its name | Your account | Until you choose another |
-| Connection mode and the local agent you chose | This browser | Until you change them |
+| Your choice of **Direct** or **Local agent**, the local agent you chose and the agents you added | This browser | Until you change them |
 | Which tenant you chose | This browser | Until you sign out |
 | The tenant you used last | Your account | Until you use another |
 | Autocomplete data: each MOCA server's commands and tables | This browser | Until you delete the last connection to that server |

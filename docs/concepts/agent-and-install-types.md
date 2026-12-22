@@ -9,21 +9,21 @@ agent: true
 
 ## What the agent is
 
-The agent is a small program, the **Smart IDE Agent**, that runs on your computer. In **Local Agent** mode, Smart IDE sends your queries to it, and it passes them on to your MOCA server. Use it when your MOCA server is on your company network or VPN and Smart IDE cannot reach it on its own.
+The agent is a small program, the **Smart IDE Agent**, that runs on your computer. When you choose **Local agent** in Smart IDE, your queries go to it, and it passes them on to your MOCA server. Use it when your MOCA server is on your organization's network or VPN and Smart IDE cannot reach it on its own.
 
 The agent works for Smart IDE on the same computer. An administrator can also start one that people on other computers use. See [Let other computers use an agent](../how-to/let-other-computers-use-an-agent.md).
 
-The agent runs on Windows and on Macs with Apple silicon (M1 or later), not on Macs with an Intel processor. You download it in Smart IDE: **Settings**, **Connection Mode**, **Local Agent** walks you through it, and **Settings**, **Downloads** has it too.
+The agent runs on Windows and on Macs with Apple silicon (M1 or later), not on Macs with an Intel processor. You download it in Smart IDE, in **Settings**, **Downloads**. See [Install the agent](../how-to/install-the-agent.md).
 
 ## Which one to use
 
 | You want | Use |
 |---|---|
-| To work on your own computer, with a MOCA server reached only from your company network or VPN | The desktop app: it has the agent built in. Or the web app with an agent installed for yourself |
-| The web app in **Local Agent** mode, on your own computer | The agent, installed for yourself |
+| To work on your own computer, with a MOCA server reached only from your organization's network or VPN | The desktop app: it has the agent built in. Or the web app with an agent installed for yourself |
+| The web app with **Local agent**, on your own computer | The agent, installed for yourself |
 | One install, kept by your IT team, for everyone who uses a computer | The agent or the desktop app installed for everyone, by an administrator |
 | People on other computers to use one agent, for example on a server close to your MOCA servers | An agent an administrator lets other computers use, with your organization's certificate. See [Let other computers use an agent](../how-to/let-other-computers-use-an-agent.md) |
-| Nothing installed, with a MOCA server that can be reached from the internet | The web app in **Direct** mode. See **Direct or Local agent** in Help |
+| Nothing installed, with a MOCA server that can be reached from the internet | The web app with **Direct**. See **Direct or Local agent** in Help |
 
 The agent and the desktop app keep themselves up to date, with no administrator rights and no questions. An administrator can turn that off for an install for everyone, and you can for an agent of your own with `--no-auto-update`. You download both in Smart IDE, under **Settings**, **Downloads**.
 
@@ -34,12 +34,12 @@ The agent and the desktop app keep themselves up to date, with no administrator 
 | Who installs it | You | An administrator of the computer |
 | Administrator rights | Not needed | Needed to install and remove it, not to use it |
 | Who starts the agent | You | No one: the agents the administrator adds start with the computer |
-| Who can use it | You | Everyone who uses that computer; and, when the administrator lets other computers use an agent, everyone in your company who can reach the computer |
+| Who can use it | You | Everyone who uses that computer; and, when the administrator lets other computers use an agent, everyone in your organization who can reach the computer |
 | Updates | Your agent updates itself, with no administrator rights and no questions | The computer updates it for everyone, with no administrator rights and no questions, unless the administrator turned that off |
 | How | [Install the agent](../how-to/install-the-agent.md) | [Install the agent for everyone on a computer](../how-to/install-the-agent-for-everyone.md) |
 | Removing it | You: [Uninstall the agent](../how-to/uninstall-the-agent.md) | An administrator: [Remove it](../how-to/install-the-agent-for-everyone.md#remove-it) |
 
-Either way, the agent works the same, and Smart IDE shows it the same way in **Settings**, **Connection Mode**, **Local Agent**.
+Either way, the agent works the same, and Smart IDE shows it the same way in **Settings**, **Connection**, when you choose **Local agent**.
 
 On a computer where the agent is installed for everyone, you cannot start it from there yourself: it says so. To run an agent of your own as well, install it for yourself.
 

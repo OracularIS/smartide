@@ -30,10 +30,10 @@ On a computer where the agent is installed for everyone, an administrator adds t
    - On a Mac: `"$HOME/Applications/Smart IDE Agent/Smart IDE Agent" --instance 2`
    - On Windows: `"%LOCALAPPDATA%\Programs\Smart IDE Agent\Smart IDE Agent.exe" --instance 2`
 4. Check that its dashboard shows **LISTENING** and its address, such as `https://localhost:4701`.
-5. In Smart IDE, open **Settings**, choose **Connection Mode**, then **Local Agent**. Under **Agents**, each agent is listed with its name, such as **Agent 2 on** and your computer's name, its address and its version. If one is not there yet, choose **Refresh** (or **Check again**, if Smart IDE shows the setup steps).
+5. In Smart IDE, open **Settings**, choose **Connection**, then **Local agent**. Under **Agents**, each agent on your computer is listed as **This computer** with its port: usually **Port 4700** is agent 1 and **Port 4701** is agent 2. Each agent's dashboard shows its port under **Listening**. If one is not there yet, choose **Look again**, the round arrow next to **Agents**.
 6. Choose the agent your queries should go through.
 
 ## If something goes wrong
 
-- An agent is not in the list: check that it is running and shows **LISTENING**. If you started it with `--port` and a port outside 4700 to 4719, add it under **Connect to an agent by its address**. See [Choose the agent](run-the-local-agent.md#choose-the-agent-in-moca-client).
+- An agent is not in the list: check that it is running and shows **LISTENING**. If you started it with `--port` and a port outside 4700 to 4719, add it with **Add agent**. See [Add an agent by its address](run-the-local-agent.md#add-an-agent-by-its-address).
 - An agent waits because its port is in use: see [Local agent problems](../reference/local-agent-problems.md#the-agent-waits-the-port-is-in-use).

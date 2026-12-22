@@ -4,7 +4,7 @@ summary: "For administrators: start a local agent that people on other computers
 section: how-to
 order: 86
 group: agent
-keywords: administrator, admin, network, other computers, server, shared agent, company, everyone, add-agent, change-agent, certificate, tls-cert, tls-key, allow-client, allow-moca-host, MOCA server, same computer, firewall
+keywords: administrator, admin, network, other computers, server, shared agent, organization, everyone, add-agent, change-agent, certificate, tls-cert, tls-key, allow-client, allow-moca-host, MOCA server, same computer, firewall
 agent: true
 ---
 
@@ -12,7 +12,7 @@ A local agent normally serves only the computer it runs on. An administrator can
 
 There are two ways:
 
-- Add it as one of the agents for everyone on the computer, so it starts with the computer, even when no one is signed in, and every Smart IDE user in your company who can reach the computer can use it. See [Add an agent for everyone that other computers use](#add-an-agent-for-everyone-that-other-computers-use).
+- Add it as one of the agents for everyone on the computer, so it starts with the computer, even when no one is signed in, and every Smart IDE user in your organization who can reach the computer can use it. See [Add an agent for everyone that other computers use](#add-an-agent-for-everyone-that-other-computers-use).
 - Start it yourself from an agent installed for yourself. It runs while you keep it running. See [Start the agent for other computers](#start-the-agent-for-other-computers).
 
 ## What you need
@@ -80,7 +80,17 @@ The agent keeps its own copy of the certificate and key, which only it and admin
 
 ## What each person does
 
-Each person adds the agent in Smart IDE by its address, such as `https://agent-host.example.com:4700`, and chooses it. See [Run the local agent](run-the-local-agent.md#choose-the-agent-in-moca-client). Their MOCA user name and password travel to the agent over the secure connection, and the agent keeps none of them.
+Give each person the agent's computer name and port, such as `agent-host.example.com:4700`. The name must be one of those on the certificate, and their computer must trust the certificate.
+
+They add the agent in Smart IDE:
+
+1. Open **Settings**, choose **Connection**, then **Local agent**.
+2. Choose **Add agent**, or **Add by address** when no agent was found.
+3. In **Agent address**, type the computer name and port, then choose **Add**. If the browser asks for permission, choose **Allow**.
+
+Smart IDE adds the agent once it answers, and chooses it. See [Add an agent by its address](run-the-local-agent.md#add-an-agent-by-its-address).
+
+Their MOCA user name and password travel to the agent over the secure connection, and the agent keeps none of them.
 
 ## If something goes wrong
 
@@ -101,4 +111,4 @@ Each person adds the agent in Smart IDE by its address, such as `https://agent-h
 
   An agent started with `--headless`, or added for everyone, also writes the full reason in its log, with the address it found for the server. With the dashboard, the full reason is not kept. See [Local agent files and logs](../reference/local-agent-files-and-logs.md).
 - Autocomplete from another computer says it **needs your MOCA user name and password**: the connection must have them saved, since the agent signs in to the MOCA server before it shares autocomplete data with another computer.
-- People cannot reach the agent: check that the firewall allows its port, that their computer's address is in `--allow-client` if you gave it (the agent writes **Refused a connection from** and the address), and that they typed one of the names on the certificate.
+- People cannot reach the agent, or adding it ends with **No secure answer from** its address: check that the firewall allows its port, that their computer's address is in `--allow-client` if you gave it (the agent writes **Refused a connection from** and the address), that their computer trusts the certificate, and that they typed one of the names on it.

@@ -37,11 +37,11 @@ To keep an agent on one port, add `--port` and the port at the end, for example 
 
 Each agent runs on its own, under an account of its own with no rights beyond its own files, which only administrators can open. Everyone who uses the computer can use it: Smart IDE finds it, and each person's browser asks once whether Smart IDE may access apps and services on this device. With more than one agent, each person chooses one in Smart IDE. In Safari, each person trusts its certificate once instead. See [Trust the local agent's certificate](trust-the-local-agent-certificate.md).
 
-An agent added for everyone can also serve people on other computers in your company, with your organization's certificate. See [Let other computers use an agent](let-other-computers-use-an-agent.md#add-an-agent-for-everyone-that-other-computers-use).
+An agent added for everyone can also serve people on other computers in your organization, with your organization's certificate. See [Let other computers use an agent](let-other-computers-use-an-agent.md#add-an-agent-for-everyone-that-other-computers-use).
 
 ### Let browsers reach the agent without asking
 
-Chrome, Edge and Firefox ask each person once whether Smart IDE may access apps and services on this device, the first time Smart IDE finds an agent. If your company manages its browsers, you can allow Smart IDE for everyone, so no one is asked:
+Chrome, Edge and Firefox ask each person once whether Smart IDE may access apps and services on this device, the first time Smart IDE finds an agent. If your organization manages its browsers, you can allow Smart IDE for everyone, so no one is asked:
 
 | Browser | Policy | Value |
 |---|---|---|

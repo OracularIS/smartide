@@ -12,11 +12,11 @@ In **Settings**, **Downloads** you find the newest **Desktop App** and the newes
 ## Download them
 
 1. Open **Settings** and choose **Downloads**.
-2. Choose **Download** under **Desktop App** or **Agent**. Your browser saves the file, usually in your computer's downloads folder.
+2. Choose **Download** next to **Desktop App** or **Agent**. Your browser saves the file, usually in your computer's downloads folder.
 
 The files for other computers are under **Downloads for other computers**. For installing on a computer for everyone who uses it, open **Install for everyone on a computer**.
 
-The desktop app and the agent run on Windows and on Macs with Apple silicon (M1 or later). On a Mac with an Intel processor, use the web app in **Direct** mode, which works when your MOCA server can be reached from the internet: see [Direct or Local agent](../concepts/connection-modes.md). If your server can be reached only from your company network, use a Windows computer or a Mac with Apple silicon.
+The desktop app and the agent run on Windows and on Macs with Apple silicon (M1 or later). On a Mac with an Intel processor, use the web app with **Direct**, which works when your MOCA server can be reached from the internet: see [Direct or Local agent](../concepts/connection-modes.md). If your server can be reached only from your organization's network, use a Windows computer or a Mac with Apple silicon.
 
 ## Install Smart IDE for yourself
 
@@ -35,7 +35,7 @@ An administrator can install Smart IDE once for every person who uses a Windows 
 
 ## Install the agent
 
-You need the agent only for the web app's **Local Agent** mode. Start it once and it installs itself for you: on a Mac, open the ZIP file and double-click the agent in it; on Windows, run the file from a terminal. See [Install the agent](install-the-agent.md#install-and-start-it). To install it once for everyone on a computer, see [Install the agent for everyone on a computer](install-the-agent-for-everyone.md).
+You need the agent only for the web app, when you use **Local agent**. Start it once and it installs itself for you: on a Mac, open the ZIP file and double-click the agent in it; on Windows, run the file from a terminal. See [Install the agent](install-the-agent.md#install-and-start-it). To install it once for everyone on a computer, see [Install the agent for everyone on a computer](install-the-agent-for-everyone.md).
 
 ## If something goes wrong
 

@@ -69,7 +69,7 @@ Markdown, so GitHub previews them too.
 
 ```markdown
 > [!NOTE]
-> Smart IDE starts in **Local Agent** mode, so there is nothing to set up.
+> Smart IDE starts with **Direct**, so there is nothing to set up.
 ```
 
 `[!NOTE]`, `[!TIP]`, `[!IMPORTANT]`, `[!WARNING]` and `[!CAUTION]` each get their own colour and
@@ -81,7 +81,7 @@ A numbered list on a page in a folder listed under `stepsIn` in `guide.yml` is s
 
 ```markdown
 1. Open **Settings**.
-2. Choose **Connection Mode**, then **Local Agent**.
+2. Choose **Connection**, then **Local agent**.
 ```
 
 ### Images

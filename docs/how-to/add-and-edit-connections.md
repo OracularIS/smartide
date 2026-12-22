@@ -50,7 +50,7 @@ Your connections are saved in this browser, for you only, and the passwords are 
 
 ## If something goes wrong
 
-- **Validation failed: Could not test connection**: in **Local Agent** mode, the agent is not running, or your browser is not allowed to reach it. See [Local agent problems](../reference/local-agent-problems.md#moca-client-cannot-reach-the-agent).
+- **Validation failed: Could not test connection**: with **Local agent**, the agent is not running, or your browser is not allowed to reach it. See [Local agent problems](../reference/local-agent-problems.md#moca-client-cannot-reach-the-agent).
 - **Connection failed** when you choose **Connect**: the message under it says why. See [Error messages](../reference/error-messages.md#connecting-to-a-moca-server).
 - **Validation failed** with another message: see [Error messages](../reference/error-messages.md#connecting-to-a-moca-server).
 - The URL is refused: type the full address, including `http://` or `https://` and the service path.

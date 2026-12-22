@@ -12,7 +12,7 @@ You add options after the command that starts the agent (see [Run the local agen
 | Option | What it does | If you leave it out |
 |--------|--------------|---------------------|
 | `--no-tls` | Uses only the connection that is not secure (HTTP). Safari cannot connect to the agent this way. You need it only when your administrator tells you to. | The agent answers both a secure (HTTPS) connection, with a certificate it makes, and, from this computer only, a connection that is not secure (HTTP). Safari needs the secure one. |
-| `--port <number>` | The port the agent listens on, always this one. Use a port from 4700 to 4719, so Smart IDE finds the agent; with another port, add the agent's address in Smart IDE (**Connect to an agent by its address**). | 4700 for the first agent, 4701 for `--instance 2`, and so on. If another program uses that port, the next free one up to 4719. |
+| `--port <number>` | The port the agent listens on, always this one. Use a port from 4700 to 4719, so Smart IDE finds the agent; with another port, add the agent by its address: see [Add an agent by its address](../how-to/run-the-local-agent.md#add-an-agent-by-its-address). | 4700 for the first agent, 4701 for `--instance 2`, and so on. If another program uses that port, the next free one up to 4719. |
 | `--dashboard` | Shows the dashboard in the terminal. | Shown when the agent runs in a terminal. |
 | `--headless` | No dashboard: the agent writes what it does to the terminal and to a log file. Use it when the agent runs without a terminal window, for example started by a script. | Used when the agent does not run in a terminal. |
 | `--log <file>` | With `--headless`, where the log file goes. | See [Local agent files and logs](local-agent-files-and-logs.md). |

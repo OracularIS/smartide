@@ -1,12 +1,12 @@
 ---
-title: Certificates and company networks
-summary: What to do when your company's network checks secure connections, and how certificates affect Smart IDE.
+title: Certificates and your organization's network
+summary: What to do when your organization's network checks secure connections, and how certificates affect Smart IDE.
 section: concepts
 order: 50
-keywords: certificate, proxy, company network, https, ssl, tls, untrusted, root certificate, it department
+keywords: certificate, proxy, organization network, https, ssl, tls, untrusted, root certificate, it department
 ---
 
-Many companies check secure (HTTPS) connections on their network with a proxy, which uses the company's own certificate. Your computer trusts that certificate when your IT team has installed it.
+Many organizations check secure (HTTPS) connections on their network with a proxy, which uses the organization's own certificate. Your computer trusts that certificate when your IT team has installed it.
 
 ## In the browser
 
@@ -18,7 +18,7 @@ With the local agent, Chrome, Edge and Firefox need no certificate: they reach t
 
 The desktop app, and the agent built into it, trust the certificates your computer trusts: the **Keychain** on a Mac, or the **Trusted Root Certification Authorities** store on Windows. You cannot accept an untrusted certificate in the app itself.
 
-If the desktop app cannot sign in, or cannot reach a MOCA server, on your company's network, ask your IT team to install the company's root certificate in that store.
+If the desktop app cannot sign in, or cannot reach a MOCA server, on your organization's network, ask your IT team to install the organization's root certificate in that store.
 
 ## With the local agent
 

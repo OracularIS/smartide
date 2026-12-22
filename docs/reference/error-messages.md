@@ -16,13 +16,13 @@ You see these when you connect, choose **Validate and Save**, or run a query. In
 
 | Message | What to do |
 |---------|------------|
-| **Cannot reach MOCA server at** *server*. **Check that the host/port is reachable (VPN, firewall, DNS) and that the server is running.** | Check the server address. In **Direct** mode the server must be reachable from the internet: if it is reachable only from your company network or VPN, use **Local Agent** mode (see [Direct or Local agent](../concepts/connection-modes.md)). In **Local Agent** mode, check that you are on the right network or VPN. |
+| **Cannot reach MOCA server at** *server*. **Check that the host/port is reachable (VPN, firewall, DNS) and that the server is running.** | Check the server address. With **Direct**, the server must be reachable from the internet: if it is reachable only from your organization's network or VPN, use **Local agent** (see [Direct or Local agent](../concepts/connection-modes.md)). With **Local agent**, check that you are on the right network or VPN. |
 | **Cannot connect to MOCA server at** *server*. **Server may be down or not accessible from this network.** | The server refused the connection. Check the port in the address, and ask your MOCA administrator whether the server is running. |
-| **Cannot resolve hostname:** *server*, followed by a tip | The server's name is not known on this network. Check its spelling, try its IP address, or use **Local Agent** mode. |
+| **Cannot resolve hostname:** *server*, followed by a tip | The server's name is not known on this network. Check its spelling, try its IP address, or use **Local agent**. |
 | **Connection timeout to** *server*. **Server may be slow or blocking connections.** | The server did not answer in time. Try again; if it keeps happening, ask your MOCA administrator. |
 | **Connection failed:** followed by details | Check the address and try again. The details say what failed. |
-| **Could not test connection** | In **Local Agent** mode, the agent was not reached: see [Local agent problems](local-agent-problems.md#moca-client-cannot-reach-the-agent). |
-| **Sign-in failed** followed by a number | In **Local Agent** mode, the agent refused Smart IDE. See [Local agent problems](local-agent-problems.md#moca-client-cannot-reach-the-agent). |
+| **Could not test connection** | With **Local agent**, the agent was not reached: see [Local agent problems](local-agent-problems.md#moca-client-cannot-reach-the-agent). |
+| **Sign-in failed** followed by a number | With **Local agent**, the agent refused Smart IDE. See [Local agent problems](local-agent-problems.md#moca-client-cannot-reach-the-agent). |
 
 ### Invalid username or password
 
@@ -54,7 +54,7 @@ You see these when you connect, choose **Validate and Save**, or run a query. In
 | Message | What to do |
 |---------|------------|
 | **Connection error**, with one of the messages above under it | Smart IDE could not reach the MOCA server: see [Cannot reach the MOCA server](#cannot-reach-the-moca-server). |
-| **Failed to fetch**, **NetworkError when attempting to fetch resource** or **Load failed**, often with **Tip: Check your network connection and ensure the MOCA server is accessible.** | Smart IDE could not send the query. In **Local Agent** mode, the agent is not running, your browser is not allowed to reach it, or the agent is restarting with a new version: see [Local agent problems](local-agent-problems.md#moca-client-cannot-reach-the-agent). In **Direct** mode, check your internet connection and try again. |
+| **Failed to fetch**, **NetworkError when attempting to fetch resource** or **Load failed**, often with **Tip: Check your network connection and ensure the MOCA server is accessible.** | Smart IDE could not send the query. With **Local agent**, the agent is not running, your browser is not allowed to reach it, or the agent is restarting with a new version: see [Local agent problems](local-agent-problems.md#moca-client-cannot-reach-the-agent). With **Direct**, check your internet connection and try again. |
 | **The Smart IDE Agent is installing an update. Try again in a few seconds.** | The local agent is restarting with a new version. Wait a few seconds and run your query again. See [Updates](../how-to/install-the-agent.md#updates). |
 | **Query cannot be empty** | Type a query to run. |
 | **Query is too long (max 1,000,000 characters)** | Run a shorter query, or part of it. |
@@ -111,4 +111,23 @@ These show next to the cursor when you run a query or use **Toggle Comment**, fr
 
 ## Local agent
 
-For the messages the local agent shows, see [Local agent problems](local-agent-problems.md).
+You see these in **Settings**, **Connection**, with **Local agent** chosen.
+
+| Message | What to do |
+|---------|------------|
+| **No agent found on this computer** | Install or start the agent, then choose **Check again**. See [If no agent is found](../how-to/choose-a-connection-mode.md#if-no-agent-is-found). |
+| **The agent you chose is not answering. Check that it is running, or choose another one.** | Start the agent, or choose another in the list. See [Local agent problems](local-agent-problems.md#moca-client-cannot-reach-the-agent). |
+
+### Adding an agent
+
+You see these under **Agent address**. The address you typed is written here as *address*.
+
+| Message | What to do |
+|---------|------------|
+| **Enter the computer name and port, such as build-pc:4700.** | Type only the computer name, a colon and the port. |
+| **Leave out any user name or password: the agent's address has none.** | Type only the computer name and port. |
+| **An agent on another computer needs a secure address: leave out http://.** | Type the computer name and port without `http://`. |
+| **No agent answers at** *address*. **Check the port and that the agent is running.** | Start the agent on your computer, and type the port its dashboard shows under **Listening**. If your browser asks for permission, choose **Allow**. |
+| **No secure answer from** *address*. **Check the name and port, that the agent there accepts other computers, and that this computer trusts its certificate.** | Check the name and port with your administrator, and that you are on your organization's network or VPN. To check the certificate, open the agent's address in your browser, for example `https://agent-host.example.com:4700/health`. If the browser warns about the certificate, do not continue: ask your IT team to make your computer trust it. See [Let other computers use an agent](../how-to/let-other-computers-use-an-agent.md). |
+
+For the messages the local agent shows in its own window, see [Local agent problems](local-agent-problems.md).

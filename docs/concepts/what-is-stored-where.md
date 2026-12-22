@@ -10,7 +10,7 @@ keywords: storage, privacy, security, password, encrypted, where, browser, accou
 
 Your saved connections, with their MOCA passwords, and your AI API key are kept in this browser. They are encrypted, and only you, signed in to Smart IDE, can open them. Another person using the same browser cannot read them, and neither can you after signing out, until you sign in again.
 
-Your connection mode, the local agent you chose and your chosen tenant are kept in this browser too. They hold nothing secret.
+Your choice of **Direct** or **Local agent**, the local agent you chose, the agents you added and your chosen tenant are kept in this browser too. They hold nothing secret.
 
 Your query tabs and the AI chat are not kept: they are gone when you reload the page.
 
@@ -29,10 +29,10 @@ This browser keeps a copy of your settings too, so they apply at once and still 
 
 ## Your MOCA password on its way
 
-| Mode | Your MOCA password goes |
+| You use | Your MOCA password goes |
 |------|-------------------------|
 | **Direct** | From your browser, through Smart IDE's online service, to the MOCA server. The online service uses it for that one request and never keeps it |
-| **Local Agent** | From your browser to the local agent on your computer, and on to the MOCA server. It never leaves your company's network for Smart IDE's online service |
+| **Local agent** | From your browser to the local agent, and on to the MOCA server. It never leaves your organization's network for Smart IDE's online service |
 
 ## In the desktop app
 

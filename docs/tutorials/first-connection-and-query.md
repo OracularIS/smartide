@@ -10,11 +10,11 @@ This walk-through takes about five minutes. You need the address of your MOCA se
 
 ## 1. Check how Smart IDE reaches your server
 
-In the web app, Smart IDE starts in **Direct** mode, which works when your MOCA server can be reached from the internet. If your MOCA server can be reached only from your company network or VPN (virtual private network), you need the local agent:
+In the web app, Smart IDE starts with **Direct**, which works when your MOCA server can be reached from the internet. If your MOCA server can be reached only from your organization's network or VPN (virtual private network), you need the local agent:
 
 1. Open **Settings**: choose the gear button at the bottom left of the window.
-2. Choose **Connection Mode**, then **Local Agent**.
-3. Follow the steps under **Set up the agent on this computer**. See [Install the agent](../how-to/install-the-agent.md).
+2. Choose **Connection**, then **Local agent**.
+3. If Smart IDE says **No agent found on this computer**, choose **Install the agent** and follow [Install the agent](../how-to/install-the-agent.md).
 
 The desktop app uses its own built-in agent, so there is nothing to set up. See [Direct or Local agent](../concepts/connection-modes.md) if you are not sure which you need.
 

@@ -11,9 +11,10 @@ Until you choose a theme, Smart IDE follows your computer's light or dark settin
 
 ## Steps
 
-1. Choose the theme button near the bottom of the bar on the left (a sun, a moon or a screen).
-2. Choose it again to go on to the next theme: light, then dark, then **system**, which follows your computer's setting.
+1. Open **Settings** (the gear button at the bottom left).
+2. Choose **Appearance**.
+3. Under **Theme**, choose **Light**, **Dark** or **System**. **System** follows your computer's setting. The change applies at once.
 
 The theme you choose is saved to your account, so it is the same in every browser you sign in to. The desktop app keeps it on your computer.
 
-Point at the button to see the theme in use. The editor and the results follow the theme. This guide follows your computer's setting, or the theme you choose in the guide itself.
+The editor and the results follow the theme. This guide follows your computer's setting, or the theme you choose in the guide itself.

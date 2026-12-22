@@ -1,32 +1,54 @@
 ---
 title: Settings
-summary: Every section of Settings and what you can see or change in it.
+summary: Every page of Settings and what you can see or change in it.
 section: reference
 order: 10
-keywords: settings, preferences, security, connection mode, editor, downloads, about, ai assistant, version
+keywords: settings, preferences, appearance, theme, connection, connection mode, editor, shortcuts, downloads, about, ai assistant, version
 ---
 
-Open **Settings** with the gear button at the bottom of the bar on the left. Changes apply at once; there is nothing to save. **Appearance** is greyed out: change the theme with the theme button instead, see [Change the theme](../how-to/change-the-theme.md).
+Open **Settings** with the gear button at the bottom of the bar on the left. On a phone, open the menu at the top left first.
 
-![The Settings window](../images/settings.png)
+The pages are in a menu on the left, in two groups: **Preferences** and **App**. On a phone, the menu is a list: choose a page to open it, and **Settings** at its top to go back. Changes apply at once; there is nothing to save.
 
-## Security
+![The Settings window, with its menu and the Editor page](../images/settings.png)
 
-Shows your sign-in: **SSO Session** says **Signed in** and your tenant. Choose **Re-check** to check it again. You sign in with your organization account, so there is no password to change here.
+## Appearance
 
-## Connection Mode
+**Theme**: **Light**, **Dark** or **System**, which follows your computer's setting. See [Change the theme](../how-to/change-the-theme.md).
 
-In the web app only. Chooses how Smart IDE reaches your MOCA servers: **Direct** or **Local Agent**. See [Choose a connection mode](../how-to/choose-a-connection-mode.md).
+## Editor
 
-For **Local Agent**, until an agent is running it shows **Set up the agent on this computer**: the steps to download and start the agent and let your browser reach it, then **Check again**. See [Install the agent](../how-to/install-the-agent.md). Once an agent answers, **Agents** lists the agents running on your computer and those you added under **Connect to an agent by its address**, each with its name, address and version, or **Updating…** or **Not reachable**. Choose the one your queries go through; **Refresh** looks for agents again.
+**Run query with**: the key that runs your query, **Enter** or **Cmd+Enter** (**Ctrl+Enter** on Windows). See [Choose the run key](../how-to/choose-the-run-key.md).
+
+## Shortcuts
+
+The keys that run a query or a selection, comment lines and open the AI assistant. To change the key that runs a query, go to **Editor**. See [Keyboard shortcuts](keyboard-shortcuts.md).
 
 ## AI Assistant
 
 Your AI provider, API key and model, and **Require a data source before chat**. See [Set up the AI assistant](../how-to/set-up-the-ai-assistant.md).
 
-## Editor
+## Connection
 
-**Run query with**: the key that runs your query, **Enter** or **Cmd+Enter** (**Ctrl+Enter** on Windows). See [Choose the run key](../how-to/choose-the-run-key.md).
+In the web app only. How Smart IDE reaches your MOCA servers:
+
+| Choice | Means |
+|--------|-------|
+| **Direct** | No agent needed |
+| **Local agent** | An agent on your computer or your network |
+
+See [Choose Direct or Local agent](../how-to/choose-a-connection-mode.md).
+
+With **Local agent**, the page lists your agents under **Agents**. Choose the one your queries go through. Each agent shows its computer, its port, its version and one of these:
+
+| Shows | Means |
+|-------|-------|
+| **Connected** | The agent answers |
+| **Updating…** | The agent is restarting with a newer version |
+| **Checking…** | Smart IDE is asking the agent |
+| **Not running** | The agent does not answer. See [Local agent problems](local-agent-problems.md#moca-client-cannot-reach-the-agent) |
+
+The round arrow, **Look again**, looks for agents again, and **Add agent** adds one by its address. When there is no agent, the page says **No agent found on this computer** and offers **Install the agent**, **Check again** and **Add by address**. See [If no agent is found](../how-to/choose-a-connection-mode.md#if-no-agent-is-found).
 
 ## Downloads
 
@@ -36,8 +58,9 @@ In the web app only. The newest **Desktop App** and the newest **Agent**, with t
 
 | Line | Shows |
 |------|-------|
-| **Smart IDE** | The version you use, for example `2.0.44210`, and **Built**, when it was made |
 | **Desktop app** | The version of the desktop app, in the desktop app only |
-| **Local agent** | The agent's version in **Local Agent** mode, **Updating…** while it restarts with a new version, or **Not reachable** when it does not answer |
+| **Version** | The version of Smart IDE you use, for example `2.0.44210` |
+| **Built** | When that version was made |
+| **Local agent** | The version of the agent you use, **Updating…** while it restarts with a newer version, or **Not reachable** when it does not answer. Not shown with **Direct** |
 
-Under them, **Release notes** shows what changed in the newest versions. **View all** opens **Release history**, every release by year, which you can narrow to **Web**, **Desktop** or **Agent**. See [The account menu](account-menu.md#whats-new).
+Under them, **Release notes** shows what changed in the newest versions. **View all**, with the number of releases, opens **Release history**, every release by year, which you can narrow to **Web**, **Desktop** or **Agent**. See [The account menu](account-menu.md#whats-new).

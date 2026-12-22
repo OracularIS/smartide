@@ -11,15 +11,17 @@ agent: true
 
 You see one of these:
 
-- In **Settings**, **Connection Mode**, **Local Agent**, your agent is not in the list under **Agents**, or Smart IDE says **The agent you chose is not answering**.
+- In **Settings**, **Connection**, with **Local agent** chosen, Smart IDE says **No agent found on this computer** or **The agent you chose is not answering**, or your agent shows **Not running** or is not in the list.
+- The connection button at the top right is red and says **Not running**.
 - A query ends with **Failed to fetch**, **NetworkError when attempting to fetch resource** or **Load failed**, and a **Connection error** message may appear.
 
 Your browser shows the same message for each of the causes below, so check them in order:
 
 1. Check that the agent is running and its dashboard shows **LISTENING**. If not, start it. See [Run the local agent](../how-to/run-the-local-agent.md).
-2. Check that Smart IDE may reach the agent. The first time, your browser asks whether Smart IDE may access apps and services on this device. If you chose **Block**, allow it again: select the icon at the left of the address bar, open the site settings, and set the permission for apps and services on this device (or the local network) to **Allow**. If your company manages your browser, your IT team can allow it for everyone: see [Install the agent for everyone](../how-to/install-the-agent-for-everyone.md#let-browsers-reach-the-agent-without-asking).
-3. Open **Settings** and choose **Connection Mode**. Check that the agent you chose under **Agents** has the address and port the dashboard shows under **Listening**. If you started the agent with a port outside 4700 to 4719, Smart IDE does not find it: add it under **Connect to an agent by its address**. For an agent on another computer, ask your administrator for its address.
-4. In Safari, trust the agent's certificate again: open the agent's address followed by `/health` in the browser, for example `https://localhost:4700/health`, and continue to the page. Safari uses only the secure connection, and the agent started with `--no-tls` has none. See [Trust the local agent's certificate](../how-to/trust-the-local-agent-certificate.md).
+2. Check that Smart IDE may reach the agent. The first time, your browser asks whether Smart IDE may access apps and services on this device. If you chose **Block**, allow it again: select the icon at the left of the address bar, open the site settings, and set the permission for apps and services on this device (or the local network) to **Allow**. If your organization manages your browser, your IT team can allow it for everyone: see [Install the agent for everyone](../how-to/install-the-agent-for-everyone.md#let-browsers-reach-the-agent-without-asking).
+3. Open **Settings** and choose **Connection**. Check that the agent you chose under **Agents** has the port the dashboard shows under **Listening**. If you started the agent with a port outside 4700 to 4719, Smart IDE does not find it: add it by its address. For an agent on another computer, ask your administrator for its name and port. See [Add an agent by its address](../how-to/run-the-local-agent.md#add-an-agent-by-its-address).
+4. In Safari, for an agent on your own computer, trust its certificate again: open `https://localhost:4700/health`, with the port the dashboard shows, and continue to the page. For an agent on another computer, never continue past a certificate warning: ask your IT team. Safari uses only the secure connection, and the agent started with `--no-tls` has none. See [Trust the local agent's certificate](../how-to/trust-the-local-agent-certificate.md).
+5. Choose **Check again** or **Look again** on the **Connection** page, or **Try again** on the connection button.
 
 ## The agent waits: the port is in use
 
