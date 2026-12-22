@@ -16,7 +16,7 @@ Shows your sign-in: **SSO Session** says **Signed in** and your tenant. Choose *
 
 ## Connection Mode
 
-Chooses how Smart IDE reaches your MOCA servers: **Direct** or **Local Agent**. See [Choose a connection mode](../how-to/choose-a-connection-mode.md).
+In the web app only. Chooses how Smart IDE reaches your MOCA servers: **Direct** or **Local Agent**. See [Choose a connection mode](../how-to/choose-a-connection-mode.md).
 
 For **Local Agent**, until an agent is running it shows **Set up the agent on this computer**: the steps to download and start the agent and let your browser reach it, then **Check again**. See [Install the agent](../how-to/install-the-agent.md). Once an agent answers, **Agents** lists the agents running on your computer and those you added under **Connect to an agent by its address**, each with its name, address and version, or **Updating…** or **Not reachable**. Choose the one your queries go through; **Refresh** looks for agents again.
 
@@ -30,7 +30,7 @@ Your AI provider, API key and model, and **Require a data source before chat**. 
 
 ## Downloads
 
-The newest **Desktop App** and the newest **Agent**, with their versions, for the computer you are using. Choose **Downloads for other computers** or **Install for everyone on a computer** to show more. On a Mac with an Intel processor, it says that neither runs there. See [Download the desktop app and the agent](../how-to/download-smart-ide-and-the-agent.md).
+In the web app only. The newest **Desktop App** and the newest **Agent**, with their versions, for the computer you are using. Choose **Downloads for other computers** or **Install for everyone on a computer** to show more. On a Mac with an Intel processor, it says that neither runs there. See [Download the desktop app and the agent](../how-to/download-smart-ide-and-the-agent.md).
 
 ## About
 

@@ -22,7 +22,7 @@ Use **Local Agent** when your MOCA server can be reached only from your company 
 
 In the web app, when you choose **Local Agent** and no agent is running, Smart IDE shows the steps to download and start it, and to let your browser reach it. See [Install the agent](../how-to/install-the-agent.md). The agent runs on Windows and on Macs with Apple silicon (M1 or later), not on Macs with an Intel processor.
 
-The desktop app starts in **Local Agent** mode with its own built-in agent, so there is nothing to set up.
+The desktop app always uses its own built-in agent, so there is nothing to choose or set up. The button at the top right says **Connected** when it is ready. If it says **Not connected**, choose it, then **Try again**.
 
 ## Which one to choose
 

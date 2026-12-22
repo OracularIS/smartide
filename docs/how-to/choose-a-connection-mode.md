@@ -18,12 +18,12 @@ Not sure which mode you need? See [Direct or Local agent](../concepts/connection
 5. For **Local Agent**, Smart IDE finds the agent on your computer. The first time, your browser asks whether Smart IDE may access apps and services on this device: choose **Allow**. The first time, if only one agent answers, Smart IDE selects it; if more than one, choose yours under **Agents**. After that, Smart IDE keeps your choice: if your agent stops answering, it says so, and you choose again. See [Choose the agent](run-the-local-agent.md#choose-the-agent-in-moca-client).
 6. Close **Settings** and run a query to check that it works.
 
-The mode is saved for you in this browser and applies to all your connections. The connection status at the top of the window shows the mode in use. Choose it, then **Connection settings**, to come back to this page of **Settings**.
+The mode is saved for you in this browser and applies to all your connections. The connection button at the top right shows the mode in use: **Direct** or **Agent**. Choose it, then **Change**, to come back to this page of **Settings**. If your agent stops, the button turns red: start the agent, then choose **Try again**.
 
 ![Settings, Connection Mode, with Direct chosen](../images/connection-mode.png)
 
 > [!NOTE]
-> The desktop app starts in **Local Agent** mode with its own built-in agent, so there is nothing to set up.
+> The desktop app always uses its own built-in agent, so there is nothing to set up and no **Connection Mode** in its **Settings**.
 
 ## If something goes wrong
 

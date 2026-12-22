@@ -32,7 +32,7 @@ Each line gets its own `/* ... */` comment. Do the same again to remove them.
 
 ## While a query runs
 
-The **Run** button shows **Running...**, and the tab shows a spinner. You can work in other tabs. When the query finishes, the tab shows a green check, or a red mark if it failed.
+The **Run** button shows **Running…** and how long the query has been running, and the tab shows a spinner. You can work in other tabs. When the query finishes, the tab shows a green check, or a red mark if it failed.
 
 ## Find a command
 
