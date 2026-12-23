@@ -1,10 +1,10 @@
 ---
 title: Run a query
-summary: Run everything in the editor or just a selection, and comment lines in and out.
+summary: Run everything in the editor or just a selection, cancel a running query, and comment lines in and out.
 section: how-to
 order: 50
 group: queries
-keywords: run, execute, query, selection, command, comment, uncomment, enter, f1, command palette
+keywords: run, execute, cancel, stop, query, selection, command, comment, uncomment, enter, f1, command palette
 ---
 
 You need a connection selected at the top of the window. See [Add and edit connections](add-and-edit-connections.md).
@@ -32,7 +32,16 @@ Each line gets its own `/* ... */` comment. Do the same again to remove them.
 
 ## While a query runs
 
-The **Run** button shows **Running…** and how long the query has been running, and the tab shows a spinner. You can work in other tabs. When the query finishes, the tab shows a green check, or a red mark if it failed.
+The bar at the bottom shows **Running…** and how long the query has been running, and the tab shows a spinner. You can work in other tabs. When the query finishes, the tab shows a green check, or a red mark if it failed, and the bar shows how long it took.
+
+## Cancel a query
+
+1. Open the tab whose query is running.
+2. Choose **Cancel**, next to **Run**, or press **Cmd+.** (Mac) or **Ctrl+.** (Windows).
+
+The results show **Stopped waiting.** and you can use the tab again at once. Queries in other tabs go on.
+
+Cancel stops the waiting, not the work on the server: MOCA may still finish the command. If the command changes data, check the data before you choose **Run again**.
 
 ## Find a command
 
@@ -41,6 +50,6 @@ Press **F1** in the editor to open the **Command Palette**: it lists every edito
 ## If something goes wrong
 
 - **Select a connection to run a query.**: choose a connection at the top of the window.
-- **A query is already running.**: wait for it to finish, or use another tab.
+- **A query is already running.**: wait for it to finish, [cancel it](#cancel-a-query), or use another tab.
 - **A selected line already has a /\* \*/ comment in it.**: remove that comment first; MOCA comments cannot be inside each other.
 - The query shows an error: see [Error messages](../reference/error-messages.md#running-a-query).

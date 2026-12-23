@@ -14,6 +14,7 @@ These are the query editor's own commands and the keys that run them. The same c
 | **Run selection**, when **Run query with** is **Cmd+Enter** or **Ctrl+Enter** | **Cmd+Enter** or **Ctrl+Enter**, or **F5** |
 | **Run query**, when **Run query with** is **Enter** | **Enter**, or **F5** |
 | **Run query**, when **Run query with** is **Cmd+Enter** or **Ctrl+Enter** | **Cmd+Enter** or **Ctrl+Enter**, or **F5** |
+| **Cancel command**, while the tab's query runs | **Cmd+.** or **Ctrl+.** |
 | **Toggle Comment** | **Cmd+/** or **Ctrl+/**, or **Shift+Option+A** or **Shift+Alt+A** |
 | **Toggle AI Assistant** | **Cmd+Shift+A** or **Ctrl+Shift+A** |
 
