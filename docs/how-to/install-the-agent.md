@@ -17,7 +17,7 @@ The agent runs on Windows and on Macs with Apple silicon (M1 or later). It does 
 1. In Smart IDE, open **Settings** and choose **Downloads**. **Install the agent**, in **Settings**, **Connection**, opens the same page.
 2. Choose **Download** next to **Agent**. Your browser saves the file, usually in your **Downloads** folder. On Windows, if your browser says the file is not commonly downloaded, choose to keep it: in Edge, choose **Keep**, then **Keep anyway**.
 
-The files for other computers are under **Downloads for other computers**. If Smart IDE cannot tell which computer you use, it lists every file.
+The files for other computers are under **Other downloads**. If Smart IDE cannot tell which computer you use, it lists every file.
 
 | Computer | File |
 |----------|------|

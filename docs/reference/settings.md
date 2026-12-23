@@ -52,7 +52,7 @@ The round arrow, **Check again**, looks for agents again, and **Add agent** adds
 
 ## Downloads
 
-In the web app only. The newest **Desktop App** and the newest **Agent**, with their versions, for the computer you are using. Choose **Downloads for other computers** or **Install for everyone on a computer** to show more. On a Mac with an Intel processor, it says that neither runs there. See [Download the desktop app and the agent](../how-to/download-smart-ide-and-the-agent.md).
+In the web app only. The newest **Desktop App** and the newest **Agent**, with their versions, for the computer you are using. The files for other computers are below, under **Other downloads**. On a Mac with an Intel processor, it says that neither runs there. See [Download the desktop app and the agent](../how-to/download-smart-ide-and-the-agent.md).
 
 ## About
 

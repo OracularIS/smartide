@@ -27,7 +27,7 @@ If you started the setup file without administrator rights, Windows asks for the
 
 ## Install it on a Mac
 
-You need the installer package, `Smart IDE-<version>-arm64.pkg`. In **Settings**, **Downloads**, it is under **Install for everyone on a computer**.
+You need the installer package, `Smart IDE-<version>-arm64.pkg`. In **Settings**, **Downloads**, it is **Mac, for all users**, in the **Desktop App** box.
 
 - Open the package and follow its steps. It asks for an administrator's name and password.
 - Or, with no questions, run this in **Terminal**, in the folder that holds the package: `sudo installer -pkg "Smart IDE-<version>-arm64.pkg" -target /`

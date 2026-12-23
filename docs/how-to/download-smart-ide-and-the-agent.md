@@ -14,7 +14,7 @@ In **Settings**, **Downloads** you find the newest **Desktop App** and the newes
 1. Open **Settings** and choose **Downloads**.
 2. Choose **Download** next to **Desktop App** or **Agent**. Your browser saves the file, usually in your computer's downloads folder.
 
-The files for other computers are under **Downloads for other computers**. For installing on a computer for everyone who uses it, open **Install for everyone on a computer**.
+The files for other computers are under **Other downloads**, in one box for the **Desktop App** and one for the **Agent**. To set up a computer for all its users, see [below](#install-smart-ide-for-everyone-on-a-computer).
 
 The desktop app and the agent run on Windows and on Macs with Apple silicon (M1 or later). On a Mac with an Intel processor, use the web app with **Direct**, which works when your MOCA server can be reached from the internet: see [Direct or Local agent](../concepts/connection-modes.md). If your server can be reached only from your organization's network, use a Windows computer or a Mac with Apple silicon.
 
@@ -31,7 +31,13 @@ On a Mac, keep your own copy in your home folder. The **Applications** folder in
 
 ## Install Smart IDE for everyone on a computer
 
-An administrator can install Smart IDE once for every person who uses a Windows computer or a Mac. On Windows it uses the same setup file, with `/allusers`; on a Mac it uses the installer package under **Install for everyone on a computer**. Each person's data stays their own, and the computer keeps Smart IDE up to date with no administrator rights. See [Install the desktop app for everyone on a computer](install-the-desktop-app-for-everyone.md).
+An administrator can install Smart IDE once for every person who uses a computer. Each person's data stays their own, and the computer keeps Smart IDE up to date with no administrator rights.
+
+| To install | Use this download | Steps |
+|---|---|---|
+| The desktop app on Windows | The same setup file, run with `/allusers` | [Install the desktop app for everyone](install-the-desktop-app-for-everyone.md) |
+| The desktop app on a Mac | **Mac, for all users**, an installer package | [Install the desktop app for everyone](install-the-desktop-app-for-everyone.md) |
+| The agent, on Windows or a Mac | The same agent download, with an install option | [Install the agent for everyone](install-the-agent-for-everyone.md) |
 
 ## Install the agent
 
