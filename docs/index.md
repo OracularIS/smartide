@@ -7,11 +7,11 @@ order: 0
 
 Open Smart IDE in your browser, or start the Smart IDE desktop app. This guide covers both: sign in, connect to your MOCA servers, run queries and read their results, and set up the agent.
 
-## What's new in version 2.9.46948
+## What's new in version 2.10.46994
 
-Released 22 December 2026. Agent version 2.2.46950. Desktop app version 1.2.46985, released 23 December 2026. Every release, newest first, is under [Release notes](release-notes/2-9-46948.md).
+Released 23 December 2026. Agent version 2.2.46950. Desktop app version 1.2.46985. Every release, newest first, is under [Release notes](release-notes/2-10-46994.md).
 
-- Cancel a running query: choose **Cancel**, next to **Run**, or press **Cmd+.** (Mac) or **Ctrl+.** (Windows). Smart IDE stops waiting, but MOCA may still finish the command. See [Cancel a query](how-to/run-a-query.md#cancel-a-query).
-- The bar at the bottom shows how long a query has been running, and how long it took.
-- Fixed: after you changed a connection's address, user name or password, Smart IDE could sign in once more than needed or show an old connection status.
-- Fixed: when the agent started slowly, autocomplete could stay empty until the first query had run.
+- Search policies from the query editor: type `/pol` and part of a policy's code, then run it.
+- Search the command files on a Windows MOCA server: type `/cmd` and part of a command's name.
+
+Both work in the browser now, and come to the desktop app with its next version. See [Find policies and commands](how-to/find-policies-and-commands.md).
