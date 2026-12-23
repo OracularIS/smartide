@@ -48,7 +48,7 @@ With **Local agent**, the page lists your agents under **Agents**. Choose the on
 | **Checking…** | Smart IDE is asking the agent |
 | **Not running** | The agent does not answer. See [Local agent problems](local-agent-problems.md#moca-client-cannot-reach-the-agent) |
 
-The round arrow, **Look again**, looks for agents again, and **Add agent** adds one by its address. When there is no agent, the page says **No agent found on this computer** and offers **Install the agent**, **Check again** and **Add by address**. See [If no agent is found](../how-to/choose-a-connection-mode.md#if-no-agent-is-found).
+The round arrow, **Check again**, looks for agents again, and **Add agent** adds one by its address. When there is no agent, the page says **No agent found on this computer** and offers **Install the agent**, **Check again** and **Add agent**. See [If no agent is found](../how-to/choose-a-connection-mode.md#if-no-agent-is-found).
 
 ## Downloads
 
@@ -61,6 +61,6 @@ In the web app only. The newest **Desktop App** and the newest **Agent**, with t
 | **Desktop app** | The version of the desktop app, in the desktop app only |
 | **Version** | The version of Smart IDE you use, for example `2.0.44210` |
 | **Built** | When that version was made |
-| **Local agent** | The version of the agent you use, **Updating…** while it restarts with a newer version, or **Not reachable** when it does not answer. Not shown with **Direct** |
+| **Local agent** | The version of the agent you use, **Updating…** while it restarts with a newer version, or **Not running** when it does not answer. Not shown with **Direct** |
 
 Under them, **Release notes** shows what changed in the newest versions. **View all**, with the number of releases, opens **Release history**, every release by year, which you can narrow to **Web**, **Desktop** or **Agent**. See [The account menu](account-menu.md#whats-new).

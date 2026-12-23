@@ -24,7 +24,7 @@ Chrome, Edge and Firefox reach the local agent on your computer without a certif
    - Safari: choose **Show Details**, then **visit this website**, and confirm. Safari may ask for your Mac password.
 4. Check that the page shows a line starting with `{"status":"healthy"`. The browser now trusts the agent.
 5. Go back to Smart IDE, open **Settings** and choose **Connection**.
-6. Choose **Local agent**, then **Check again**. If you already see a list of agents, choose **Look again** instead, the round arrow next to **Agents**. Your agent shows in the list as **Connected**, with its version.
+6. Choose **Local agent**, then **Check again**. If you already see a list of agents, it is the round arrow next to **Agents**. Your agent shows in the list as **Connected**, with its version.
 
 These steps are only for the agent on your own computer (`localhost`). An agent on another computer uses your organization's certificate, which your computer must trust. If your browser warns about it, do not continue: ask your IT team. See [Add an agent by its address](run-the-local-agent.md#add-an-agent-by-its-address).
 

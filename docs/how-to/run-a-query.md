@@ -19,7 +19,7 @@ Press **Shift+Enter** for a new line. To run with **Cmd+Enter** or **Ctrl+Enter*
 ## Run a selection
 
 1. Select the part of the query to run.
-2. Press the run key or **F5**, or right-click and choose **Execute Selection**.
+2. Press the run key or **F5**, or right-click and choose **Run selection**.
 
 Only the selected text runs. If you select several pieces of text, only the first one runs.
 

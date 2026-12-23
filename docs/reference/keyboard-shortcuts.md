@@ -6,14 +6,14 @@ order: 30
 keywords: keys, keyboard, shortcut, run, enter, comment, command palette
 ---
 
-These are the query editor's own commands and the keys that run them. The same commands are in the editor's right-click menu, and **Settings**, **Shortcuts** shows the most used ones with the keys that work on your computer. There, **Execute Query** is called **Run query** and **Execute Selection** is called **Run selection**. On this page, **Cmd** and **Option** are for macOS, **Ctrl** and **Alt** for Windows.
+These are the query editor's own commands and the keys that run them. The same commands are in the editor's right-click menu, and **Settings**, **Shortcuts** shows the most used ones with the keys that work on your computer. On this page, **Cmd** and **Option** are for macOS, **Ctrl** and **Alt** for Windows.
 
 | Command | Keys |
 |---------|------|
-| **Execute Selection**, when **Run query with** is **Enter** | **Enter**, or **F5** |
-| **Execute Selection**, when **Run query with** is **Cmd+Enter** or **Ctrl+Enter** | **Cmd+Enter** or **Ctrl+Enter**, or **F5** |
-| **Execute Query**, when **Run query with** is **Enter** | **Enter**, or **F5** |
-| **Execute Query**, when **Run query with** is **Cmd+Enter** or **Ctrl+Enter** | **Cmd+Enter** or **Ctrl+Enter**, or **F5** |
+| **Run selection**, when **Run query with** is **Enter** | **Enter**, or **F5** |
+| **Run selection**, when **Run query with** is **Cmd+Enter** or **Ctrl+Enter** | **Cmd+Enter** or **Ctrl+Enter**, or **F5** |
+| **Run query**, when **Run query with** is **Enter** | **Enter**, or **F5** |
+| **Run query**, when **Run query with** is **Cmd+Enter** or **Ctrl+Enter** | **Cmd+Enter** or **Ctrl+Enter**, or **F5** |
 | **Toggle Comment** | **Cmd+/** or **Ctrl+/**, or **Shift+Option+A** or **Shift+Alt+A** |
 | **Toggle AI Assistant** | **Cmd+Shift+A** or **Ctrl+Shift+A** |
 

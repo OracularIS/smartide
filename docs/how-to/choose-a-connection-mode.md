@@ -30,7 +30,7 @@ The page offers three buttons:
 
 - **Install the agent** opens **Downloads**, where you get the agent. See [Install the agent](install-the-agent.md).
 - **Check again** looks for an agent again. Use it after you start the agent. See [Run the local agent](run-the-local-agent.md).
-- **Add by address** adds an agent on another computer. See [Add an agent by its address](run-the-local-agent.md#add-an-agent-by-its-address).
+- **Add agent** adds an agent on another computer. See [Add an agent by its address](run-the-local-agent.md#add-an-agent-by-its-address).
 
 If the agent is running and still not found, your browser is not allowed to reach it. In Chrome, Edge or Firefox, choose **Allow** when it asks. Safari does not ask: it needs the agent's certificate instead. See [Trust the local agent's certificate](trust-the-local-agent-certificate.md).
 

@@ -30,7 +30,7 @@ On a computer where the agent is installed for everyone, an administrator adds t
    - On a Mac: `"$HOME/Applications/Smart IDE Agent/Smart IDE Agent" --instance 2`
    - On Windows: `"%LOCALAPPDATA%\Programs\Smart IDE Agent\Smart IDE Agent.exe" --instance 2`
 4. Check that its dashboard shows **LISTENING** and its address, such as `https://localhost:4701`.
-5. In Smart IDE, open **Settings**, choose **Connection**, then **Local agent**. Under **Agents**, each agent on your computer is listed as **This computer** with its port: usually **Port 4700** is agent 1 and **Port 4701** is agent 2. Each agent's dashboard shows its port under **Listening**. If one is not there yet, choose **Look again**, the round arrow next to **Agents**.
+5. In Smart IDE, open **Settings**, choose **Connection**, then **Local agent**. Under **Agents**, each agent on your computer is listed as **This computer** with its port: usually **Port 4700** is agent 1 and **Port 4701** is agent 2. Each agent's dashboard shows its port under **Listening**. If one is not there yet, choose **Check again**, the round arrow next to **Agents**.
 6. Choose the agent your queries should go through.
 
 ## If something goes wrong

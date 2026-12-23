@@ -85,7 +85,7 @@ Give each person the agent's computer name and port, such as `agent-host.example
 They add the agent in Smart IDE:
 
 1. Open **Settings**, choose **Connection**, then **Local agent**.
-2. Choose **Add agent**, or **Add by address** when no agent was found.
+2. Choose **Add agent**.
 3. In **Agent address**, type the computer name and port, then choose **Add**. If the browser asks for permission, choose **Allow**.
 
 Smart IDE adds the agent once it answers, and chooses it. See [Add an agent by its address](run-the-local-agent.md#add-an-agent-by-its-address).

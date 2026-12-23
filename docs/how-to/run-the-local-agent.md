@@ -30,7 +30,7 @@ Keep the terminal open while you work. The agent stops when you close it. To run
 2. Choose **Local agent**. Your browser may ask whether Smart IDE may access apps and services on this device: choose **Allow**. In Safari, trust the agent's certificate instead: see [Trust the local agent's certificate](trust-the-local-agent-certificate.md).
 3. Under **Agents**, choose your agent. An agent on your computer is listed as **This computer** with its port, such as **Port 4700**, and its version. If it is the only one, Smart IDE chooses it for you the first time.
 
-If your agent is not in the list yet, choose **Look again**, the round arrow next to **Agents**. If Smart IDE says **No agent found on this computer**, choose **Check again**.
+If your agent is not in the list yet, choose **Check again**: the round arrow next to **Agents**, or the button under **No agent found on this computer**.
 
 Your queries go through the agent you chose. The connection button at the top right shows **Agent** and **This computer**. Smart IDE keeps your choice, even when that agent stops answering.
 
@@ -41,7 +41,7 @@ Smart IDE finds the agents on your computer that use ports 4700 to 4719. Add any
 For an agent on another computer, ask your administrator for its name and port. Your computer must trust the agent's certificate, which your IT team usually takes care of.
 
 1. In **Settings**, **Connection**, choose **Local agent**.
-2. Choose **Add agent**, or **Add by address** when no agent was found.
+2. Choose **Add agent**.
 3. In **Agent address**, type the computer name and port, such as `build-pc:4700`. For another port on your own computer, type `localhost` and the port, such as `localhost:4720`.
 4. Choose **Add**. If your browser asks for permission, choose **Allow**.
 
