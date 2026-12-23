@@ -7,11 +7,11 @@ order: 0
 
 Open Smart IDE in your browser, or start the Smart IDE desktop app. This guide covers both: sign in, connect to your MOCA servers, run queries and read their results, and set up the agent.
 
-## What's new in version 2.11.47003
+## What's new in version 2.11.47015
 
-Released 23 December 2026. Agent version 2.2.46950. Desktop app version 1.2.47004. Every release, newest first, is under [Release notes](release-notes/2-11-47003.md).
+Released 23 December 2026. Agent version 2.2.46950. Desktop app version 1.2.47004. Every release, newest first, is under [Release notes](release-notes/2-11-47015.md).
 
-- Server files: browse, open, edit, compare, upload, download and search the files on your MOCA server, in a view beside your queries. Choose **Server files** at the left.
-- If someone else changed a file while you had it open, Smart IDE tells you when you save, and you can compare both versions.
+- Fixed: in Server files, the save shortcut now only saves the file you are working in. Before, with several files or connections open, it could save another one.
+- Fixed: in Server files, a version someone else saved is replaced only when you choose to replace it, also after you cancel the question or while a large file is being saved.
 
-It works in the browser and, from version 1.2.47004, in the desktop app. See [Work with server files](how-to/work-with-server-files.md).
+The fixes are in the browser now. The desktop app gets them with its next version.
