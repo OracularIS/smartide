@@ -7,11 +7,11 @@ order: 0
 
 Open Smart IDE in your browser, or start the Smart IDE desktop app. This guide covers both: sign in, connect to your MOCA servers, run queries and read their results, and set up the agent.
 
-## What's new in version 2.10.46994
+## What's new in version 2.11.47003
 
-Released 23 December 2026. Agent version 2.2.46950. Desktop app version 1.2.46985. Every release, newest first, is under [Release notes](release-notes/2-10-46994.md).
+Released 23 December 2026. Agent version 2.2.46950. Desktop app version 1.2.46985. Every release, newest first, is under [Release notes](release-notes/2-11-47003.md).
 
-- Search policies from the query editor: type `/pol` and part of a policy's code, then run it.
-- Search the command files on a Windows MOCA server: type `/cmd` and part of a command's name.
+- Server files: browse, open, edit, compare, upload, download and search the files on your MOCA server, in a view beside your queries. Choose **Server files** at the left.
+- If someone else changed a file while you had it open, Smart IDE tells you when you save, and you can compare both versions.
 
-Both work in the browser now, and come to the desktop app with its next version. See [Find policies and commands](how-to/find-policies-and-commands.md).
+It works in the browser now, and comes to the desktop app with its next version. See [Work with server files](how-to/work-with-server-files.md).

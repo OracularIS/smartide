@@ -27,7 +27,7 @@ Capital and small letters are the same.
 1. Type `/cmd` and words from the command's name, for example `/cmd list warehouse`.
 2. Run it.
 
-The results list the command files on the server with those words in their name, in that order. Write the words without quotes.
+The results list the command files on the server with those words in their name, in that order. Write the words without quotes. To open a file you found, see [Work with server files](work-with-server-files.md).
 
 This search looks in Windows folders, so it finds nothing on a MOCA server that runs on Linux or Unix.
 

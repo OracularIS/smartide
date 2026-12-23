@@ -1,10 +1,10 @@
 ---
 title: Resize and hide panels
-summary: Give the editor, the results or the sidebar more room.
+summary: Give the editor, the results or the file list more room.
 section: how-to
 order: 62
 group: queries
-keywords: resize, panel, layout, sidebar, split, bigger, smaller, hide, pin
+keywords: resize, panel, layout, files, split, bigger, smaller, hide
 ---
 
 ## Editor and results
@@ -13,12 +13,12 @@ keywords: resize, panel, layout, sidebar, split, bigger, smaller, hide, pin
 
 With the keyboard, move to the bar (**Resize editor panel**) and press **Up arrow** or **Down arrow**.
 
-## Sidebar
+## The list of server files
 
-- Drag the sidebar's right edge to make it wider or narrower.
-- Choose **Hide sidebar** to close it, and **Show sidebar** at the top left to open it again.
+- Drag the list's right edge to make it wider or narrower.
+- Choose **Hide panel** to close it, and **Show file list** at the top left to open it again.
 
-On a small screen, or a narrow window, the sidebar opens over the editor instead.
+On a phone, the list and the open file take turns. See [Work with server files](work-with-server-files.md).
 
 ## AI assistant
 

@@ -49,3 +49,13 @@ The editor also has the keys most code editors have, for example:
 | **Enter** or **Space** on a column header | Sort by the column; **Shift+Enter** adds it to the sort |
 | **Alt+Left**, **Alt+Right** on a column header (**Option** on macOS) | Make the column narrower or wider |
 | **Alt+Enter** on a column header | Fit the column to its values |
+
+## In server files
+
+| Keys | Does |
+|------|------|
+| **Up**, **Down** | Move in the list |
+| **Right**, **Left** | Open or close the folder |
+| **Return** (Mac) or **F2** (Windows) | Rename |
+| **Cmd+S** or **Ctrl+S** | Save the open file |
+| **F5** | Read the list again |
