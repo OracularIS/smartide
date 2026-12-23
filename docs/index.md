@@ -9,7 +9,7 @@ Open Smart IDE in your browser, or start the Smart IDE desktop app. This guide c
 
 ## What's new in version 2.9.46948
 
-Released 22 December 2026. Agent version 2.2.46950. Desktop app version 1.2.46913. The desktop app gets these changes with its next update. Every release, newest first, is under [Release notes](release-notes/2-9-46948.md).
+Released 22 December 2026. Agent version 2.2.46950. Desktop app version 1.2.46985, released 23 December 2026. Every release, newest first, is under [Release notes](release-notes/2-9-46948.md).
 
 - Cancel a running query: choose **Cancel**, next to **Run**, or press **Cmd+.** (Mac) or **Ctrl+.** (Windows). Smart IDE stops waiting, but MOCA may still finish the command. See [Cancel a query](how-to/run-a-query.md#cancel-a-query).
 - The bar at the bottom shows how long a query has been running, and how long it took.
