@@ -9,9 +9,9 @@ Open Smart IDE in your browser, or start the Smart IDE desktop app. This guide c
 
 ## What's new in version 2.11.47015
 
-Released 23 December 2026. Agent version 2.2.46950. Desktop app version 1.2.47004. Every release, newest first, is under [Release notes](release-notes/2-11-47015.md).
+Released 23 December 2026. Agent version 2.2.46950. Desktop app version 1.2.47021. Every release, newest first, is under [Release notes](release-notes/2-11-47015.md).
 
 - Fixed: in Server files, the save shortcut now only saves the file you are working in. Before, with several files or connections open, it could save another one.
 - Fixed: in Server files, a version someone else saved is replaced only when you choose to replace it, also after you cancel the question or while a large file is being saved.
 
-The fixes are in the browser now. The desktop app gets them with its next version.
+The fixes are in the browser and, from version 1.2.47021, in the desktop app.
