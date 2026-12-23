@@ -55,6 +55,7 @@ You see these when you connect, choose **Validate and Save**, or run a query. In
 |---------|------------|
 | **Connection error**, with one of the messages above under it | Smart IDE could not reach the MOCA server: see [Cannot reach the MOCA server](#cannot-reach-the-moca-server). |
 | **Failed to fetch**, **NetworkError when attempting to fetch resource** or **Load failed**, often with **Tip: Check your network connection and ensure the MOCA server is accessible.** | Smart IDE could not send the query. With **Local agent**, the agent is not running, your browser is not allowed to reach it, or the agent is restarting with a new version: see [Local agent problems](local-agent-problems.md#moca-client-cannot-reach-the-agent). With **Direct**, check your internet connection and try again. |
+| **Connection lost. Your command may not have finished.** | The connection dropped after the command was sent, so Smart IDE cannot tell whether MOCA finished it. If the command changes data, check first whether the change was made. Then choose **Run again** to run the same command on the same connection. |
 | **The Smart IDE Agent is installing an update. Try again in a few seconds.** | The local agent is restarting with a new version. Wait a few seconds and run your query again. See [Updates](../how-to/install-the-agent.md#updates). |
 | **Query cannot be empty** | Type a query to run. |
 | **Query is too long (max 1,000,000 characters)** | Run a shorter query, or part of it. |
