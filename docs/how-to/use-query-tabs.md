@@ -15,11 +15,11 @@ keywords: tabs, new tab, close tab, several queries, multiple
 
 ## What a tab keeps
 
-Each tab has its own query, results, filter, sort and column widths. A tab is named after the first 15 characters of the last query you ran in it.
+Each tab has its own query, results, filter, sort and column widths. A tab is named after the first 15 characters of the last query you ran in it. A tab you opened from **Scripts** has the script's name.
 
 The tab shows a spinner while its query runs, a green check when it worked, and a red mark when it failed. A tab with text that has not been run yet shows a dot.
 
 > [!WARNING]
-> Tabs are not saved. When you reload the page or close Smart IDE, the tabs and their queries are gone. Keep queries you need somewhere else.
+> Tabs are not saved. When you reload the page or close Smart IDE, the tabs and their queries are gone. To keep a query, save it as a script: see [Use scripts](use-scripts.md#save-a-query-as-a-script).
 
 When there are more tabs than fit, use the arrows at either end to scroll through them.

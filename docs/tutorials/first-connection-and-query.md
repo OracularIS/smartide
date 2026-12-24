@@ -45,6 +45,7 @@ The results appear under the editor, and the status bar at the bottom shows how 
 - [Run a query](../how-to/run-a-query.md): run part of a query, comment lines, choose the run key.
 - [Filter, sort and read results](../how-to/filter-sort-and-read-results.md).
 - [Copy and download results](../how-to/copy-and-download-results.md).
+- [Use scripts](../how-to/use-scripts.md): run ready-made MOCA scripts, or type `/` for short commands.
 
 ## If something goes wrong
 

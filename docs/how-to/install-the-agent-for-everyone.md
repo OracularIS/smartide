@@ -70,7 +70,7 @@ No one starts the agent from the program installed for everyone: started by anyo
 
 ## Updates
 
-The computer checks for a new version when it starts and every 6 hours, and installs it for everyone, with no administrator and nothing for anyone to do: no one is asked anything, and it happens whether or not anyone is signed in. Before installing a new version it tries it, and installs it only if it starts. The agents added for everyone are then restarted on it together, so they are unavailable for a few seconds; if any of them does not start on the new version, they all go back to the version before.
+The computer checks for a new version when it starts and every 6 hours, and installs it for everyone, with no administrator and nothing for anyone to do: no one is asked anything, and it happens whether or not anyone is signed in. Before installing a new version it tries it, and installs it only if it starts. It then waits until nobody is using the agents added for everyone, for up to 17 minutes, so running queries are not cut off. The agents are then restarted on it together, so they are unavailable for a few seconds; if any of them does not start on the new version, they all go back to the version before.
 
 To install new versions yourself instead, for example to test each one first, turn automatic updates off when you install:
 

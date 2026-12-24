@@ -42,3 +42,5 @@ The connection picker shows the selected connection's name. In its list, an icon
 | Left | Right |
 |------|-------|
 | **Ready**, **Running…** with the time so far, **Stopped waiting after** or **Connection lost after** a time, or the number of rows the last query returned and how long it took, or the query's error | The selected connection's name, with a coloured dot for its status (point at it to see the status in words). Not shown on a narrow window |
+
+In **Server files**, the left shows what is being done, such as **Saving…** or an upload with **Stop**, or the open file's size and when it was changed.

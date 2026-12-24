@@ -18,6 +18,8 @@ With the local agent, Chrome, Edge and Firefox need no certificate: they reach t
 
 The desktop app, and the agent built into it, trust the certificates your computer trusts: the **Keychain** on a Mac, or the **Trusted Root Certification Authorities** store on Windows. You cannot accept an untrusted certificate in the app itself.
 
+If your IT team sets a proxy server for the computer with `HTTPS_PROXY` or `HTTP_PROXY`, the desktop app uses it, for example to sign in and for the AI assistant.
+
 If the desktop app cannot sign in, or cannot reach a MOCA server, on your organization's network, ask your IT team to install the organization's root certificate in that store.
 
 ## With the local agent

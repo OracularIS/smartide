@@ -7,7 +7,7 @@ group: queries
 keywords: policy, policies, poldat, command, mcmd, search, find, slash, pol, cmd
 ---
 
-Smart IDE has two searches you type in the query editor, like the Java client's **#pol** and **#cmd**. They only read.
+You can search for policies and command files with two short commands you type in the query editor, like the Java client's **#pol** and **#cmd**. They only read. Type `/` to see these and all other commands: see [Use scripts](use-scripts.md#type-a--command).
 
 ## Find a policy
 
@@ -20,7 +20,7 @@ The results list every policy with that text in its code. You can add more parts
 - `/pol ALLOCATE "" Y` leaves the variable out: write `""` for a part you skip.
 - `/pol "PICK LIST"` puts quotes around text with a space in it.
 
-Capital and small letters are the same.
+Capital and small letters are the same, except in the first text: type that as it is in the policy.
 
 ## Find a command
 
@@ -29,10 +29,9 @@ Capital and small letters are the same.
 
 The results list the command files on the server with those words in their name, in that order. Write the words without quotes. To open a file you found, see [Work with server files](work-with-server-files.md).
 
-This search looks in Windows folders, so it finds nothing on a MOCA server that runs on Linux or Unix.
-
 ## If something goes wrong
 
-- **There is no command /...**: check the name. Only `/pol` and `/cmd` start with a slash.
-- **/pol takes up to 4 values**: put double quotes around text with spaces, or remove what is not needed.
-- **/pol runs on its own.**: select its line, then run the selection.
+- **There is no command /...**: check the name. Type `/` to see every command.
+- **Too many values.**: put double quotes around text with spaces, or remove what is not needed.
+- **/pol runs on its own.**: the tab has other text below the command. Select the command's line, then press your run key, or right-click and choose **Run selection**.
+- The results are not what is described here: a command of your own may replace `/pol` or `/cmd`. The list you get when you type `/` says so. See [Make a command of your own](use-scripts.md#make-a-command-of-your-own).

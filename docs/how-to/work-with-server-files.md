@@ -22,10 +22,12 @@ Text files, pictures and CSV files open. You can download other files. Of a text
 ## Change a file
 
 1. Open the file and make your changes. A dot on its tab shows that they are not saved.
-2. Choose **Changes** to see what you changed.
-3. Choose **Save**, or press **Cmd+S** (Mac) or **Ctrl+S** (Windows).
+2. To see what you changed, choose **Changes**. Choose **Edit**, beside it, to go on editing. The two buttons show while the file has changes that are not saved.
+3. Choose **Save**. With the cursor in the file, you can also press **Cmd+S** (Mac) or **Ctrl+S** (Windows). The key saves only the file you are working in, and does nothing elsewhere.
 
 Saving replaces the file on the server at once.
+
+If you close a file with changes, Smart IDE asks **Save your changes?** It also asks before you close the page or the desktop app.
 
 ## If someone else changed the file
 
@@ -33,14 +35,14 @@ If the file changed on the server after you opened it, Smart IDE does not save o
 
 1. Choose **Compare** to see both versions side by side.
 2. Bring over what you need into your version.
-3. Choose **Replace server version**, or **Back to editing** to go on.
+3. Choose **Replace server version** to save yours over it, or **Edit** to go on editing first.
 
-Compare before you go on: after this message, saving again replaces the version on the server.
+The version on the server is replaced only when you choose **Replace server version**. Until then, **Save** asks again.
 
 ## Add, rename and delete
 
 - Choose **+**, or right-click a folder, for **New file**, **New folder** and **Upload files**. A new file never replaces one that is there.
-- To rename, right-click and choose **Rename**, or press **Return** (Mac) or **F2** (Windows).
+- To rename, right-click and choose **Rename**, or press **Return** (Mac) or **F2** (Windows). Type the new name in the list and press **Enter**; **Esc** keeps the old name. For an open file, **Rename** is also in its **More** menu (the three dots).
 - To delete, right-click and choose **Delete**. You can't undo it. A folder must be empty first.
 
 The main folders in `$LESDIR` keep their names and can't be deleted, because MOCA needs them.
@@ -51,7 +53,7 @@ The main folders in `$LESDIR` keep their names and can't be deleted, because MOC
 2. Choose **Search**, type what you look for, and choose **Text in files** or **File names**.
 3. Choose **Search this folder**. It looks in the folders inside it too.
 
-A large folder can take a while. Choose **Stop** when you have what you need.
+A large folder can take a while. Choose **Stop** when you have what you need: the search ends, and the files found so far stay in the list.
 
 ## If something goes wrong
 

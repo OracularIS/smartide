@@ -7,7 +7,7 @@ group: desktop
 keywords: desktop, update, new version, restart, restart now, check for updates, saved data, keychain, start over
 ---
 
-The desktop app, **Smart IDE**, keeps itself up to date: you are never asked to install anything. Your connections and settings are kept through an update. Text in open query tabs is lost whenever Smart IDE closes, including for an update.
+The desktop app, **Smart IDE**, keeps itself up to date: you are never asked to install anything. Your connections and settings are kept through an update. Text in open query tabs is lost whenever Smart IDE closes, including for an update. So are changes to server files that you have not saved: Smart IDE asks before you close it, but not before it restarts to update.
 
 On a Mac, the desktop app runs on Macs with Apple silicon (M1 or later).
 
@@ -24,7 +24,7 @@ If an administrator installed Smart IDE for everyone on the computer, the comput
 
 - **when you open Smart IDE** and nobody else on the computer has it open. A small **Updating Smart IDE...** window appears, Smart IDE closes while the new version installs, then opens again by itself on it. You do not click anything. On a Mac this includes opening it again from the Dock after closing its window. If someone else has Smart IDE open, it opens at once on the version you have;
 - once nobody has Smart IDE open; or
-- if someone always has it open, once every open copy has been left unused (no typing or mouse) for 4 hours. A blue bar then says **Smart IDE will restart to update in 10 minutes**. Choose **Restart Now** to restart at once, or just carry on working: any typing or mouse use puts the restart off, and the bar says it is postponed. When the restart happens, Smart IDE closes, the new version is installed, and Smart IDE opens again by itself. Text in open query tabs is lost; save anything you need when the warning appears.
+- if someone always has it open, once every open copy has been left unused (no typing or mouse) for 4 hours. A blue bar then says **Smart IDE will restart to update in 10 minutes**. Choose **Restart Now** to restart at once, or just carry on working: any typing or mouse use puts the restart off, and the bar says it is postponed. When the restart happens, Smart IDE closes, the new version is installed, and Smart IDE opens again by itself. Text in open query tabs and unsaved changes to server files are lost; save anything you need when the warning appears.
 
 **Check for Updates...** then says **Smart IDE is installed for all users of this computer.** and which of these applies. See [Install the desktop app for everyone on a computer](install-the-desktop-app-for-everyone.md#keep-it-up-to-date).
 

@@ -43,6 +43,10 @@ The results show **Stopped waiting.** and you can use the tab again at once. Que
 
 Cancel stops the waiting, not the work on the server: MOCA may still finish the command. If the command changes data, check the data before you choose **Run again**.
 
+## Ready-made scripts and short commands
+
+You do not have to write every query yourself. The **Scripts** menu has more than 100 ready-made MOCA scripts, and typing `/` in the editor lists short commands, such as `/ol` for the lines of an order. See [Use scripts](use-scripts.md).
+
 ## Find a command
 
 Press **F1** in the editor to open the **Command Palette**: it lists every editor command with its keys. See [Keyboard shortcuts](../reference/keyboard-shortcuts.md).

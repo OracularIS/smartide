@@ -5,7 +5,7 @@ section: tutorials
 order: 0
 ---
 
-Open Smart IDE in your browser, or start the Smart IDE desktop app. This guide covers both: sign in, connect to your MOCA servers, run queries and read their results, and set up the agent.
+Open Smart IDE in your browser, or start the Smart IDE desktop app. This guide covers both: sign in, connect to your MOCA servers, run queries and read their results, use ready-made scripts, work with the files on your MOCA server, and set up the agent.
 
 ## What's new in version 2.11.47015
 

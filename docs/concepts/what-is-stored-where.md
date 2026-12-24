@@ -3,16 +3,18 @@ title: What is stored where
 summary: Where Smart IDE keeps your connections, passwords and settings, and how they are protected.
 section: concepts
 order: 40
-keywords: storage, privacy, security, password, encrypted, where, browser, account, settings, sync, desktop, local agent
+keywords: storage, privacy, security, password, token, github, scripts, encrypted, where, browser, account, settings, sync, desktop, local agent
 ---
 
 ## In your browser
 
 Your saved connections, with their MOCA passwords, and your AI API key are kept in this browser. They are encrypted, and only you, signed in to Smart IDE, can open them. Another person using the same browser cannot read them, and neither can you after signing out, until you sign in again.
 
+If you connect a GitHub repo in **Scripts**, its address and your access token are kept in this browser too, encrypted in the same way. The scripts themselves stay in the repo. Smart IDE reads them again each time you open it.
+
 Your choice of **Direct** or **Local agent**, the local agent you chose, the agents you added and your chosen tenant are kept in this browser too. They hold nothing secret.
 
-Your query tabs and the AI chat are not kept: they are gone when you reload the page.
+Your query tabs, the server files you have open and the AI chat are not kept: they are gone when you reload the page.
 
 ## In your account
 
@@ -33,6 +35,10 @@ This browser keeps a copy of your settings too, so they apply at once and still 
 |------|-------------------------|
 | **Direct** | From your browser, through Smart IDE's online service, to the MOCA server. The online service uses it for that one request and never keeps it |
 | **Local agent** | From your browser to the local agent, and on to the MOCA server. It never leaves your organization's network for Smart IDE's online service |
+
+## Your GitHub token on its way
+
+In the web app, your access token goes from your browser, through Smart IDE's online service, to GitHub, each time Smart IDE reads or saves your scripts. The online service uses it for that one request and never keeps it, nor your scripts. The desktop app sends it from your computer to GitHub. See [Use scripts](../how-to/use-scripts.md#connect-your-github-repo).
 
 ## In the desktop app
 

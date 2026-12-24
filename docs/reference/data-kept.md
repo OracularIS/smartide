@@ -11,6 +11,8 @@ keywords: data, retention, how long, 30 days, deleted, expire, privacy, kept, sa
 | Your saved connections, with their passwords | This browser, encrypted, for you only | Until you delete them, or 30 days without using them |
 | Your sign-in to a MOCA server | This browser, encrypted | 8 hours, then Smart IDE signs in again; removed when you sign out |
 | Your AI API key | This browser, encrypted | Until you clear it, or 30 days without using it |
+| The GitHub repo you connected in **Scripts**: its address and your access token | This browser, encrypted, for you only | Until you disconnect it, or 30 days without using it |
+| Your own scripts | Your GitHub repo. Smart IDE holds a copy only while it is open | Until you delete them in the repo |
 | Your AI provider and model, and **Require a data source before chat** | Your account, with a copy in this browser | Until you change them |
 | Your sign-in to Smart IDE | This browser | Up to 30 days; removed when you sign out |
 | Editor settings, theme, and which release notes you have seen | Your account, with a copy in this browser | Until you change them |
@@ -21,6 +23,7 @@ keywords: data, retention, how long, 30 days, deleted, expire, privacy, kept, sa
 | The tenant you used last | Your account | Until you use another |
 | Autocomplete data: each MOCA server's commands and tables | This browser | Until you delete the last connection to that server |
 | Query tabs, their queries and results | Nowhere | Gone when you reload or close Smart IDE |
+| Server files you have open, with changes you have not saved | Nowhere | Gone when you reload or close Smart IDE, which asks first |
 | The AI assistant's chat | Nowhere | Gone when you reload or clear it |
 | Data uploaded for the AI assistant | Smart IDE's online service, for your tenant | Until you delete it |
 

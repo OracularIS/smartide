@@ -1,26 +1,26 @@
 ---
 title: Keyboard shortcuts
-summary: The keys that run queries and edit text in the query editor.
+summary: The keys for queries, results and server files, and the ones that work everywhere.
 section: reference
 order: 30
-keywords: keys, keyboard, shortcut, run, enter, comment, command palette
+keywords: keys, keyboard, shortcut, run, enter, comment, command palette, save, rename, refresh, server files
 ---
 
-These are the query editor's own commands and the keys that run them. The same commands are in the editor's right-click menu, and **Settings**, **Shortcuts** shows the most used ones with the keys that work on your computer. On this page, **Cmd** and **Option** are for macOS, **Ctrl** and **Alt** for Windows.
+The keys are listed by where they work, as in **Settings**, **Shortcuts**, which shows the most used ones with the keys that work on your computer. On this page, **Cmd** and **Option** are for macOS, **Ctrl** and **Alt** for Windows.
+
+## Queries
+
+These are the query editor's own commands. They are in its **Command Palette** too, and most are in its right-click menu.
 
 | Command | Keys |
 |---------|------|
-| **Run selection**, when **Run query with** is **Enter** | **Enter**, or **F5** |
-| **Run selection**, when **Run query with** is **Cmd+Enter** or **Ctrl+Enter** | **Cmd+Enter** or **Ctrl+Enter**, or **F5** |
-| **Run query**, when **Run query with** is **Enter** | **Enter**, or **F5** |
-| **Run query**, when **Run query with** is **Cmd+Enter** or **Ctrl+Enter** | **Cmd+Enter** or **Ctrl+Enter**, or **F5** |
+| **Run query**, or **Run selection** when text is selected | Your run key (**Enter**, or **Cmd+Enter** or **Ctrl+Enter**), or **F5** |
 | **Cancel command**, while the tab's query runs | **Cmd+.** or **Ctrl+.** |
 | **Toggle Comment** | **Cmd+/** or **Ctrl+/**, or **Shift+Option+A** or **Shift+Alt+A** |
-| **Toggle AI Assistant** | **Cmd+Shift+A** or **Ctrl+Shift+A** |
 
-Which key runs a query is up to you: open **Settings**, choose **Editor**, and pick **Run query with**. With text selected, only the selection runs.
+Which key runs a query is up to you: open **Settings**, choose **Editor**, and pick **Run query with**. With text selected, only the selection runs. **F5** and **Cancel command** also work outside the editor, while your queries are shown; there, **F5** runs the whole query.
 
-## More keys in the editor
+### More keys in the editor
 
 The editor also has the keys most code editors have, for example:
 
@@ -30,8 +30,9 @@ The editor also has the keys most code editors have, for example:
 | **Cmd+F** or **Ctrl+F** | Find in the query |
 | **Cmd+Z** or **Ctrl+Z** | Undo |
 | **Shift+Enter** | A new line, when **Enter** runs the query |
+| **/** at the start of a line | Lists the short commands. See [Use scripts](../how-to/use-scripts.md#type-a--command) |
 
-## In the results
+### In the results
 
 | Keys | Does |
 |------|------|
@@ -50,12 +51,27 @@ The editor also has the keys most code editors have, for example:
 | **Alt+Left**, **Alt+Right** on a column header (**Option** on macOS) | Make the column narrower or wider |
 | **Alt+Enter** on a column header | Fit the column to its values |
 
-## In server files
+## Server files
 
 | Keys | Does |
 |------|------|
-| **Up**, **Down** | Move in the list |
+| **Cmd+S** or **Ctrl+S** | Save the open file. Works only while you are in that file: its text, its tab or the bar above it |
+| **Return** (Mac) or **F2** (Windows) | Rename the file or folder chosen in the list |
+| **F5** | Refresh the list |
+
+### In the list of files
+
+| Keys | Does |
+|------|------|
+| **Up**, **Down** | Move in the list; **Home** and **End** go to the first and last |
 | **Right**, **Left** | Open or close the folder |
-| **Return** (Mac) or **F2** (Windows) | Rename |
-| **Cmd+S** or **Ctrl+S** | Save the open file |
-| **F5** | Read the list again |
+| **Cmd+Down** (Mac) or **Enter** (Windows) | Open the file, or go into the folder |
+| **Cmd+Up** (Mac) or **Alt+Up** (Windows) | Go up one folder |
+| **Delete** | Delete the file or folder; Smart IDE asks first |
+| **Shift+F10** or the **Menu** key | Open the menu of the file or folder |
+
+## Everywhere
+
+| Command | Keys |
+|---------|------|
+| **Toggle AI Assistant** | **Cmd+Shift+A** or **Ctrl+Shift+A** |

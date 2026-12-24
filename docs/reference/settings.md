@@ -22,7 +22,7 @@ The pages are in a menu on the left, in two groups: **Preferences** and **App**.
 
 ## Shortcuts
 
-The keys that run a query or a selection, comment lines and open the AI assistant. To change the key that runs a query, go to **Editor**. See [Keyboard shortcuts](keyboard-shortcuts.md).
+The most used keys, in three groups: **Queries**, **Server files** and **Everywhere**. To change the key that runs a query, go to **Editor**. See [Keyboard shortcuts](keyboard-shortcuts.md).
 
 ## AI Assistant
 

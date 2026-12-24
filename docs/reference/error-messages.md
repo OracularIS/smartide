@@ -3,7 +3,7 @@ title: Error messages
 summary: Every message Smart IDE shows when something goes wrong, what it means and what to do.
 section: reference
 order: 50
-keywords: error, message, failed, cannot reach, timeout, invalid username or password, session ended, what to try
+keywords: error, message, failed, scripts, github, token, server files, cannot reach, timeout, invalid username or password, session ended, what to try
 ---
 
 Messages are listed by where you meet them. Where a message names your server, it shows the server's name and port, for example `wms.example.com:4500`; here that part is written as *server*.
@@ -70,16 +70,68 @@ These show next to the cursor when you run a query or use **Toggle Comment**, fr
 |---------|------------|
 | **Select a connection to run a query.** | Choose a connection at the top of the window. |
 | **A query is already running.** | Wait for it to finish. |
+| **Go to Queries to run a query.** | **Server files** is shown. Choose **Queries** at the left. |
 | **There is nothing to run.** | Type a query first. |
 | **Nothing is selected to run.** | Only blank space is selected. Select the text to run, or click in the editor to clear the selection and run the whole query. |
 | **Only the first selection was run.** | You selected several pieces of text; only the first ran. Run the others one at a time. |
 | **A selected line already has a /\* \*/ comment in it. MOCA comments cannot be nested, so nothing was changed.** | Remove the comment on that line first, or select fewer lines. |
+
+## Scripts and / commands
+
+### Running a / command
+
+These show in the results. Nothing was sent to the MOCA server.
+
+| Message | What to do |
+|---------|------------|
+| **There is no command** followed by what you typed. **Type / to see them all.** | Check the name, or type `/` and choose from the list. |
+| **Too many values. Use** followed by how to type the command | Put double quotes around a value that has spaces, or remove what is not needed. |
+| *Command* **takes no values.** | Type the command alone. |
+| *Command* **runs on its own. Select its line, then right-click and choose Run selection.** | The tab has other text below the command. Select the command's line, then press your run key, or right-click and choose **Run selection**. |
+| **The list of commands could not be read. Try again.** | Check your internet connection and run the command again. |
+
+### Your own scripts
+
+These show in the **Scripts** list, or when you connect a repo or save a script. See [Use scripts](../how-to/use-scripts.md).
+
+| Message | What to do |
+|---------|------------|
+| **The scripts could not be read.** | Choose **Try again**. |
+| **Enter the address of a repo on github.com.** | Type the repo's address, for example `https://github.com/your-organization/scripts`. |
+| **Enter an access token, without spaces.** | Paste the token again, with nothing before or after it. |
+| **GitHub did not accept the access token. It may have expired.** | Create a new token and [change it](../how-to/use-scripts.md#change-the-token-or-disconnect). |
+| **There is no such repo, or the access token has no access to it.** | Check the address, and that the token is for this repo. In an organization, an administrator may have to approve the token first. |
+| **The access token may not read this repo.** | Give the token read and write access to the repo's contents. |
+| **The access token may not save to this repo. It needs to read and write its contents.** or **The script could not be saved. The access token needs to read and write the repo's contents.** | Give the token read and write access to the repo's contents, on GitHub. |
+| **This script is in the repo already, or was changed there meanwhile. Open it from the list to see that version.** | Copy your text, open the script from the list, and make your change there. For a new script, choose another name or folder. |
+| **GitHub has had too many requests with this token. Try again later.** | Wait, then try again. |
+| **GitHub could not be reached, or its answer could not be read. Try again.** | Check your internet connection and try again. |
+| **Your connected repo could not be read on this device. Try again.** | Choose **Try again**. If it keeps happening, choose the **Your Git repo** button and connect the repo again. |
+| **The script can't be saved:** followed by the reason | Correct what it names. A script cannot have Groovy (`[[ ]]`) in it. |
+| **Your script** followed by its name **is** a command **already.** | Another script of yours has this command. Choose another name. |
+
+## Server files
+
+See [Work with server files](../how-to/work-with-server-files.md).
+
+| Message | What to do |
+|---------|------------|
+| **Could not open the server's files.** | Read the reason under it, check the connection, and choose **Try again**. |
+| **This folder was not found.** | Check the path. You can start it with `$LESDIR`. |
+| **This file changed on the server** | Someone else saved the file after you opened it. Choose **Compare**. See [If someone else changed the file](../how-to/work-with-server-files.md#if-someone-else-changed-the-file). |
+| **Not saved.** followed by the reason | Your changes are still in the tab. Correct what it names and choose **Try again**. |
+| **View only. Your server does not let you change this file.** | Your organization limits who can change files on this server. Ask the person who manages it. |
+| **This name is already used in this folder.** | Choose another name: a file is never replaced this way. |
+| **This folder is not empty** | Delete what is in the folder first. |
+| **Programs can't be opened here.** or **Programs can't be added here.** | Programs, such as `.exe` files, cannot be used in **Server files**. |
+| **1 file was not uploaded**, or more files | The reason is under it, for example a name that is already used. |
 
 ## Your session and tenant
 
 | Message | What to do |
 |---------|------------|
 | **Your session has ended. Please sign in again.** | Sign in again. Smart IDE usually does this for you. |
+| **Could not reach the sign-in service. Try again in a moment.** | You stay signed in. Check your internet connection and try again. |
 | **Session expired** on the sign-in page | Choose **Sign In**. |
 | **Authentication failed** on the sign-in page | Choose **Sign In** again. If it keeps happening, ask your administrator. |
 | **No tenant is selected. Select a tenant to continue.** | Choose a tenant on the **Select tenant** page. |

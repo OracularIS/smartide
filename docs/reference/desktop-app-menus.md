@@ -22,3 +22,5 @@ Everything else is in the app itself: **Settings** with the gear button, and the
 > **Reload** and **Force Reload** start the app's page again, which closes your query tabs.
 
 On a Mac, closing the window keeps the app running; choose its icon in the Dock to open it again. Use **Quit** to stop it.
+
+If you changed server files and did not save them, the app asks **Leave without saving?** before it closes, quits or reloads. Choose **Stay** to go back and save them.
