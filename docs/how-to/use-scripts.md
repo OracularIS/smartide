@@ -1,32 +1,64 @@
 ---
 title: Use scripts
-summary: Open and run ready-made MOCA scripts, type / for short commands, and keep your own scripts in your GitHub repo.
+summary: Find and run ready-made MOCA scripts, type / for short commands, and keep your own scripts in your GitHub repo.
 section: how-to
 order: 53
 group: queries
-keywords: script, scripts, menu, slash, command, commands, msql, github, git, repo, repository, token, access token, connect, save query, copy, customer, ready-made
+keywords: script, scripts, find a script, recent, new script, folder, rename, delete, menu, slash, command, commands, msql, github, git, repo, repository, token, access token, connect, save query, copy, customer, ready-made
 ---
 
-A script is a saved piece of MOCA text with a name and a description. The **Scripts** menu lists them in two sections:
+A script is a saved piece of MOCA text with a name and a description. **Scripts** lists them beside your query tabs:
 
-- **Smart IS**: more than 100 ready-made scripts, the same for everyone. You can run them and save copies, but not change them.
+- **Recent**: the scripts you used last.
 - **Customer**: your own scripts, from a GitHub repo you connect. Only you see them in your Smart IDE. Others can see them in theirs by connecting the same repo.
+- **Smart IS**: more than 100 ready-made scripts, the same for everyone. You can run them and save copies, but not change them.
 
 Many scripts only read data. Smart IDE asks before it runs one that is marked as changing data.
 
+## Find a script
+
+1. Choose **Find a script** in the **Scripts** list, or press **Cmd+P** (Mac) or **Ctrl+P** (Windows). A window opens with the scripts you used last.
+2. Type part of a name, a description or a / command. Or choose a category at the left, for example **Shipping**, to see all its scripts with what they do.
+3. Move with **Up** and **Down**, and press **Enter**, or choose the script. It opens in a tab.
+
+**Esc** closes the window. You can also open the folders in the **Scripts** list and choose a script there.
+
 ## Open and run a script
 
-1. Choose **Scripts** in the bar on the left. On a phone, open the menu at the top left first. The list opens beside your query tabs.
-2. Open a folder, or type in **Search scripts**. The search looks at names, descriptions, commands and folders.
-3. Choose a script. It opens in a new tab, with its name and what it does above the text. It does not run yet.
-4. If the script takes values, fill them in at the top, between the single quotes, for example `where ordnum = 'ORD1001'`.
-5. Check the connection at the top of the window, then choose **Run**.
+1. Choose **Scripts** in the bar at the left. On a phone, the bar is at the bottom. The list opens beside your query tabs.
+2. Choose a script, or [find one](#find-a-script). It opens in a tab, with its folder and name above the text. It does not run yet.
+3. If the script takes values, fill them in at the top, between the single quotes, for example `where ordnum = 'ORD1001'`.
+4. Check the connection at the top of the window, then choose **Run**.
 
-The results appear under the editor, as for any query. You can change the text in the tab before you run it: the script in the list stays as it is.
+The results appear under the script, as for any query. You can change the text of a ready-made script in its tab before you run it: the script in the list stays as it is.
 
 If the script changes data, Smart IDE first asks **This changes data on the server** and names the script and the connection. Choose **Run** to go on, or **Cancel**.
 
-To close the list, choose **Hide panel**, or **Scripts** again.
+To close or open the list, press **Cmd+B** (Mac) or **Ctrl+B** (Windows), or choose **Scripts** again.
+
+### Use the menu of a script
+
+Right-click a script, or choose the three dots at the end of its row. The dots show when you point at the row, and always on a phone.
+
+| Menu of | Items |
+|---------|-------|
+| A script of your own | **Open**, **Download**, **Copy command**, **Rename**, **Delete** |
+| A Smart IS script | **Open**, **Download**, **Copy command**, **Save a copy** |
+| A folder of your own | **New script here**, **New folder**, **Rename**, **Delete** |
+
+## Scripts that create or copy data
+
+These ready-made scripts add data to your server. Each asks before it runs. Try them on a test server first.
+
+| Script | What it does | Values you need |
+|--------|--------------|-----------------|
+| **Create footprint details** | Adds the each, case and pallet levels to a part footprint that has no levels yet | Part, footprint, units per case, units per pallet, warehouse |
+| **Create test truck** | Creates a trailer, a receive truck and an invoice with one line, all with the same number | Truck, part, supplier, warehouse, invoice type |
+| **Copy order** | Copies one order with its lines to a new order number, with nothing picked or shipped | The order to copy, the new order number |
+| **Copy EO columns** | Copies the columns another EO segment does not have yet | Both EOs with version and segment, and the implementation to copy (`%` for all) |
+| **Copy EO fields to IFD** | Adds the fields of an EO segment to an IFD segment. A field that is there is never replaced | The EO and the IFD, each with version and segment |
+| **Map IFD fields to EO fields** | Maps the fields of an IFD segment that have no mapping to the EO fields with the same name | The EO and the IFD, each with version and segment |
+| **Restore parent segments** | Gives the segments of an IFD that have no parent the parent they have in another IFD | The IFD to read and the IFD to change, each with its version |
 
 ## Type a / command
 
@@ -59,7 +91,7 @@ A value in `< >` is needed. One in `[ ]` can be left out. Do not type the bracke
 
 A command runs on its own. If the tab has other text below it, select the command's line and press your run key, or right-click and choose **Run selection**.
 
-For more about `/pol` and `/cmd`, see [Find policies and commands](find-policies-and-commands.md).
+In `/pol`, `%` stands for any text and `_` for any one character. For more about `/pol` and `/cmd`, see [Find policies and commands](find-policies-and-commands.md).
 
 ## Connect your GitHub repo
 
@@ -80,54 +112,81 @@ If the repo belongs to an organization, its administrator may have to approve th
 
 ### Connect the repo
 
-1. Choose **Scripts**. In the **Customer** section, choose **Connect a repo**.
+1. Choose **Scripts**. Under **Customer**, choose **Connect GitHub to add your own**.
 2. In **Repo address**, type the repo's address, for example `https://github.com/your-organization/scripts`.
 3. In **Access token**, paste the token.
 4. Choose **Connect**.
 
-Smart IDE reads the repo first and connects it only when that works. Your scripts then show under **Customer**. An empty repo shows **No scripts yet.**
+Smart IDE reads the repo first and connects it only when that works. Your scripts then show under **Customer**, and **New script** shows at the top of the list.
 
 The repo's address and the token are encrypted and stay in this browser, or in the desktop app on your computer. In another browser, connect the repo again. See [What is stored where](../concepts/what-is-stored-where.md).
 
-## Save a query as a script
+## Create a script
 
-1. Copy the query from its tab.
-2. In **Scripts**, choose **+** (**New file**). If no repo is connected yet, Smart IDE asks you to connect one first.
-3. Type a **Name**, and choose a **Folder**, or **New folder...** to add one.
-4. Type a **Description**: it shows above the script and in the list of commands.
-5. In **Script**, paste the query.
-6. If it adds, changes or deletes anything, tick **Changes data on the server**. Smart IDE then asks before it runs.
-7. Choose **Save to my repo**.
+You need a connected repo. Until then, **New script** and **Save a copy** are not shown.
 
-The script opens in a new tab, which says **Saved to your repo.**, and shows under **Customer**.
+1. Choose **New script** at the top of the **Scripts** list. A tab opens, with **New script, not saved yet** above the text and **Script details** at the right.
+2. Type or paste the MOCA text. The editor is the one you use for queries.
+3. In **Name**, type a name.
+4. In **Folder**, choose where the script goes. See [Choose or add a folder](#choose-or-add-a-folder).
+5. In **Description**, say what the script does and which values it takes. It shows in the list, in **Find a script** and when you type `/`.
+6. If the script adds, changes or deletes anything, tick **Changes data on the server**. Smart IDE then asks before it runs.
+7. To try the script, choose **Run**. It runs on the connection at the top of the window. The script does not have to be saved first.
+8. Choose **Save**. The script is saved to your repo and shows under **Customer**.
+
+**Discard** drops a script you do not want to keep. If you close the tab before you save, Smart IDE asks whether to save it. The button at the right, **Hide details**, gives the text more room.
 
 > [!NOTE]
 > Everyone who can open the repo can read its scripts. Do not put passwords in a script.
 
+### Choose or add a folder
+
+1. Under **Script details**, choose **Folder**. You see the folders of your repo.
+2. Choose a folder, or type in **Find a folder**.
+3. To add one, point at the folder it goes in and choose the plus (**New folder in** that folder). Type its name and press **Enter**. The new folder is chosen.
+
+GitHub keeps no empty folders, so a new folder is made when you save the script.
+
+## Save a query as a script
+
+1. Copy the query from its tab.
+2. Choose **New script** and paste it.
+3. Fill in the details and choose **Save**, as in [Create a script](#create-a-script).
+
 ## Save a copy of a ready-made script
 
-1. Open the script and change its text if you want to.
-2. Choose **Save a copy**, next to **Run**.
-3. Check the name, the folder and the description. If the script has a command and you do not want yours to replace it, clear **Also a / command** or type another name.
-4. Choose **Save to my repo**.
+1. Open the script, and choose **Save a copy** above its text. It is also in the script's menu. The copy opens as a new script.
+2. Check the name, the folder and the description, and change the text if you want to. If the script has a command and you do not want yours to replace it, clear **Also a / command** or type another name.
+3. Choose **Save**.
 
-The tab now holds your copy. The ready-made script stays as it is.
+The ready-made script stays as it is.
 
 ## Change your own script
 
-1. Open the script under **Customer** and change its text.
-2. Choose **Save**, next to **Run**.
-3. Change its name, description or command if you want to, then choose **Save to my repo**.
+1. Open the script under **Customer**.
+2. Change its text, or its name, folder, description or command under **Script details**. **Unsaved changes** shows above the text.
+3. To see what you changed in the text, choose **Changes**. It shows the version **On GitHub** and **Yours**, **Side by side** or **Inline**. Choose **Back to edit** to go on.
+4. Choose **Save**, or **Discard** to go back to the saved version.
 
-Each save is a commit in the repo's default branch, so GitHub keeps the earlier versions. If someone changed the script in the repo after you opened it, Smart IDE does not save over their version. To delete a script or move it to another folder, do that on GitHub.
+Each save is a commit in the repo's default branch, so GitHub keeps the earlier versions. If someone changed the script in the repo after you opened it, Smart IDE does not save over their version.
+
+## Rename or delete your own script
+
+- **Rename**: choose **Rename** in the script's menu, or press **Return** (Mac) or **F2** (Windows). Type the new name and press **Enter**.
+- **Move**: open the script, choose another **Folder** under **Script details**, and choose **Save**.
+- **Delete**: choose **Delete** in the script's menu, or press **Cmd+Delete** (Mac) or **Delete** (Windows). Then choose **Delete script**.
+
+A script you delete is gone for everyone who uses the repo, and its / command stops working. GitHub keeps it in the repo's history.
+
+Your folders have **Rename** and **Delete** in their menu too.
 
 ## Make a command of your own
 
-1. Create a script, or open one of yours and choose **Save**.
-2. Tick **Also a / command**.
+1. [Create a script](#create-a-script), or open one of yours.
+2. Under **Script details**, tick **Also a / command**.
 3. In **Command**, type its name, for example `/late_orders`. Use letters, numbers and `_`, and start with a letter.
 4. In **Values, in order**, type the names of the MOCA variables it takes, with commas between them, for example `ordnum, wh_id`. In the script, use them as `@ordnum` and `@wh_id`. To let the last value take the rest of the line, end the list with `...`.
-5. Choose **Save to my repo**.
+5. Choose **Save**.
 
 Type `/` in the editor to find it. A value that is left out when you type the command is null in the script.
 
@@ -135,7 +194,7 @@ To replace one of the ready-made commands with your own, give yours the same nam
 
 ## Change the token or disconnect
 
-1. In **Scripts**, choose the branch button (**Your Git repo**) next to **Customer**.
+1. In **Scripts**, choose the three dots next to **Customer**. From here you can also open the repo on GitHub and read it again.
 2. Do one of these:
    - To use a new token, for example because the old one expired, paste it in **Access token** and choose **Connect**.
    - To connect another repo, change **Repo address**, paste its token and choose **Connect**.
@@ -145,7 +204,7 @@ If you do not need a token any more, delete it on GitHub too.
 
 ## Add script files on GitHub
 
-You can also add files to the repo without Smart IDE. A script is a file in a folder inside `scripts`, for example `scripts/shipping/late-orders.msql`. File and folder names have only small letters, numbers and hyphens. The file starts with a header, followed by the MOCA text:
+You can also add files to the repo without Smart IDE. A script is a file in a folder inside `scripts`, which can have folders of its own, for example `scripts/shipping/late-orders.msql`. File and folder names have only small letters, numbers and hyphens. The file starts with a header, followed by the MOCA text:
 
 ```
 /*
@@ -167,5 +226,5 @@ Leave out `command` and `syntax` for a script without a command, and `values` fo
 - **GitHub did not accept the access token. It may have expired.**: create a new token and [change it](#change-the-token-or-disconnect).
 - **There is no such repo, or the access token has no access to it.**: check the address, and that the token is for this repo.
 - **1 file can't be shown**, or more files: open the line to see which file and why. Usually its header or its name is not as described in [Add script files on GitHub](#add-script-files-on-github).
-- **This changes data on the server** appears for a command of yours that only reads: **Changes data on the server** is ticked for your script. Open it, choose **Save**, clear the tick and save it.
+- **This changes data on the server** appears for a command of yours that only reads: **Changes data on the server** is ticked for your script. Open it, clear the tick under **Script details** and choose **Save**.
 - For other messages, see [Error messages](../reference/error-messages.md#scripts-and--commands).

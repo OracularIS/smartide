@@ -4,7 +4,7 @@ summary: Type /pol or /cmd in the query editor to search policies, or the comman
 section: how-to
 order: 52
 group: queries
-keywords: policy, policies, poldat, command, mcmd, search, find, slash, pol, cmd
+keywords: wildcard, percent, underscore, policy, policies, poldat, command, mcmd, search, find, slash, pol, cmd
 ---
 
 You can search for policies and command files with two short commands you type in the query editor, like the Java client's **#pol** and **#cmd**. They only read. Type `/` to see these and all other commands: see [Use scripts](use-scripts.md#type-a--command).
@@ -19,6 +19,11 @@ The results list every policy with that text in its code. You can add more parts
 - `/pol ALLOCATE INV` finds policies with **ALLOCATE** in the code and **INV** in the variable.
 - `/pol ALLOCATE "" Y` leaves the variable out: write `""` for a part you skip.
 - `/pol "PICK LIST"` puts quotes around text with a space in it.
+
+Two characters are wildcards in every part:
+
+- `%` stands for any text, or none. `/pol PICK%ZONE` finds **PICK-ZONE** and **PICK-TO-ZONE**.
+- `_` stands for any one character. `/pol PICK_ZONE` finds **PICK_ZONE** and also **PICK-ZONE**.
 
 Capital and small letters are the same, except in the first text: type that as it is in the policy.
 

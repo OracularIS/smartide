@@ -3,7 +3,7 @@ title: Settings
 summary: Every page of Settings and what you can see or change in it.
 section: reference
 order: 10
-keywords: settings, preferences, appearance, theme, connection, connection mode, editor, shortcuts, downloads, about, ai assistant, version
+keywords: settings, preferences, appearance, theme, connection, connection mode, editor, changes, diff, side by side, inline, shortcuts, downloads, about, ai assistant, version
 ---
 
 Open **Settings** with the gear button at the bottom of the bar on the left. On a phone, open the menu at the top left first.
@@ -20,9 +20,18 @@ The pages are in a menu on the left, in two groups: **Preferences** and **App**.
 
 **Run query with**: the key that runs your query, **Enter** or **Cmd+Enter** (**Ctrl+Enter** on Windows). See [Choose the run key](../how-to/choose-the-run-key.md).
 
+Under **Changes**, for server files and scripts:
+
+| Setting | What it does |
+|---------|--------------|
+| **Layout** | How changes to a file or script are shown: **Side by side**, in two columns, or **Inline**, in one. A phone always uses one column |
+| **Mark changed lines while editing** | Shows a blue mark beside each line that is not saved. Choose a mark to see the old line or undo that change |
+
+See [See your changes](../how-to/work-with-server-files.md#see-your-changes). These settings are saved to your account, so they are the same in every browser you sign in to. The desktop app keeps them on your computer.
+
 ## Shortcuts
 
-The most used keys, in three groups: **Queries**, **Server files** and **Everywhere**. To change the key that runs a query, go to **Editor**. See [Keyboard shortcuts](keyboard-shortcuts.md).
+The most used keys, grouped by where they work. To change the key that runs a query, go to **Editor**. See [Keyboard shortcuts](keyboard-shortcuts.md).
 
 ## AI Assistant
 

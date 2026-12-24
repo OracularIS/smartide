@@ -4,7 +4,7 @@ summary: Save the MOCA servers you work with as connections, and change, connect
 section: how-to
 order: 10
 group: connections
-keywords: connection, server, url, add, new, edit, delete, reconnect, username, password, validate
+keywords: connection, server, url, address, add, new, edit, delete, reconnect, username, password, validate
 ---
 
 A connection is a MOCA server with the user name and password you sign in to it with. You pick the connection to run queries against at the top of the window.
@@ -36,6 +36,8 @@ If a connection shows as disconnected, choose its **Connect** button (the circul
 
 A connection marked **Sign-in details in the address: edit and save this connection** was saved with a user name or password in its address. Edit it and choose **Save**: the address is saved without them. Check that its **Username** and **Password** fields hold them.
 
+If you change the server address while files of this connection are open in **Server files**, those files are closed. When some have changes that are not saved, Smart IDE asks **Change the server address?** first. Choose **Cancel** to go back and save them, or **Change and close files** to lose those changes.
+
 ## Delete a connection
 
 1. Choose the connection picker at the top of the window.
@@ -43,6 +45,8 @@ A connection marked **Sign-in details in the address: edit and save this connect
 3. In **Delete Connection**, choose **Delete**. This cannot be undone.
 
 You can also delete a connection from **Edit Connection**, under **Danger Zone**.
+
+If the connection has server files with changes that are not saved, Smart IDE names how many. Choose **Show files**, save or close them, and delete the connection after that.
 
 ## Where connections are kept
 

@@ -20,7 +20,7 @@ Your query tabs, the server files you have open and the AI chat are not kept: th
 
 Your settings are saved to your account, so they are the same in every browser you sign in to:
 
-- your editor settings, such as the key that runs a query
+- your editor settings, such as the key that runs a query and how changes are shown
 - your theme
 - your AI assistant choices: the AI provider, the model and **Require a data source before chat**, but never your API key
 - which release notes you have seen, for **What's new**

@@ -45,7 +45,7 @@ Cancel stops the waiting, not the work on the server: MOCA may still finish the 
 
 ## Ready-made scripts and short commands
 
-You do not have to write every query yourself. The **Scripts** menu has more than 100 ready-made MOCA scripts, and typing `/` in the editor lists short commands, such as `/ol` for the lines of an order. See [Use scripts](use-scripts.md).
+You do not have to write every query yourself. **Scripts** has more than 100 ready-made MOCA scripts, and typing `/` in the editor lists short commands, such as `/ol` for the lines of an order. Press **Cmd+P** (Mac) or **Ctrl+P** (Windows) to find a script. See [Use scripts](use-scripts.md).
 
 ## Find a command
 

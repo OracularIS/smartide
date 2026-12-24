@@ -12,6 +12,8 @@ As you type, the editor suggests what fits:
 - Tables and SQL functions, inside `[ ]`, where you write SQL.
 - Short commands, such as `/ol`, when you type `/` at the start of a line. See [Use scripts](../how-to/use-scripts.md#type-a--command).
 
+You get the same suggestions in a script, and in the MOCA command inside a command file (`.mcmd`) or trigger file (`.mtrg`) you open in **Server files**.
+
 Point at a command to see what it does, its type and its triggers. Commands your MOCA server knows are highlighted.
 
 ## Where the suggestions come from

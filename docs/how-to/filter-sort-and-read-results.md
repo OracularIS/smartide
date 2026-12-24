@@ -11,6 +11,8 @@ The results show each value exactly as MOCA sent it. An empty cell is a null val
 
 ![The results with a filter and a sorted column](../images/results-grid.png)
 
+A CSV file you open in **Server files** shows in the same grid. See [Work with server files](work-with-server-files.md#open-a-csv-file).
+
 ## Filter
 
 1. Type in **Filter results...** above the results.

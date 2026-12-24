@@ -70,7 +70,7 @@ These show next to the cursor when you run a query or use **Toggle Comment**, fr
 |---------|------------|
 | **Select a connection to run a query.** | Choose a connection at the top of the window. |
 | **A query is already running.** | Wait for it to finish. |
-| **Go to Queries to run a query.** | **Server files** is shown. Choose **Queries** at the left. |
+| **Go to Queries to run a query.** | **Server files** is shown. Choose **Queries** in the bar at the left. |
 | **There is nothing to run.** | Type a query first. |
 | **Nothing is selected to run.** | Only blank space is selected. Select the text to run, or click in the editor to clear the selection and run the whole query. |
 | **Only the first selection was run.** | You selected several pieces of text; only the first ran. Run the others one at a time. |
@@ -88,6 +88,7 @@ These show in the results. Nothing was sent to the MOCA server.
 | **Too many values. Use** followed by how to type the command | Put double quotes around a value that has spaces, or remove what is not needed. |
 | *Command* **takes no values.** | Type the command alone. |
 | *Command* **runs on its own. Select its line, then right-click and choose Run selection.** | The tab has other text below the command. Select the command's line, then press your run key, or right-click and choose **Run selection**. |
+| *Command* **was not run. Your own scripts can't be read, and it may be one of them. The Scripts panel says why.** | Open **Scripts**, read the message under **Customer** and choose **Try again**. |
 | **The list of commands could not be read. Try again.** | Check your internet connection and run the command again. |
 
 ### Your own scripts
@@ -106,7 +107,9 @@ These show in the **Scripts** list, or when you connect a repo or save a script.
 | **This script is in the repo already, or was changed there meanwhile. Open it from the list to see that version.** | Copy your text, open the script from the list, and make your change there. For a new script, choose another name or folder. |
 | **GitHub has had too many requests with this token. Try again later.** | Wait, then try again. |
 | **GitHub could not be reached, or its answer could not be read. Try again.** | Check your internet connection and try again. |
-| **Your connected repo could not be read on this device. Try again.** | Choose **Try again**. If it keeps happening, choose the **Your Git repo** button and connect the repo again. |
+| **Your connected repo could not be read on this device. Try again.** | Choose **Try again**. If it keeps happening, choose the three dots next to **Customer** and connect the repo again. |
+| **GitHub refused to save to the repo's default branch. The branch may be protected, so that changes need a pull request.** | Ask the repo's administrator to let you save to the default branch, or connect another repo. |
+| **This repo was renamed or moved on GitHub. Connect it again with its new address.** | Copy the new address from GitHub and [connect the repo again](../how-to/use-scripts.md#change-the-token-or-disconnect). |
 | **The script can't be saved:** followed by the reason | Correct what it names. A script cannot have Groovy (`[[ ]]`) in it. |
 | **Your script** followed by its name **is** a command **already.** | Another script of yours has this command. Choose another name. |
 
@@ -118,13 +121,20 @@ See [Work with server files](../how-to/work-with-server-files.md).
 |---------|------------|
 | **Could not open the server's files.** | Read the reason under it, check the connection, and choose **Try again**. |
 | **This folder was not found.** | Check the path. You can start it with `$LESDIR`. |
+| A folder **can't be opened on this server.** | Your server may not have this folder, or has it under another name. Choose **Open a path** and type where it is. |
+| **Common folders only** or **Common folders searched** | The server does not share the full list of its main folder, so some folders may be missing. Choose **Open a path** to go to another one. See [If you see Common folders only](../how-to/work-with-server-files.md#if-you-see-common-folders-only). |
+| **Some folders or files could not be read.** | The server refused some of them. The rest is shown. Ask the person who manages the server if you need them. |
+| **Showing the last 1,000 lines.** | The file is over 5 MB. Choose **Download** to see all of it. See [Open a large file](../how-to/work-with-server-files.md#open-a-large-file). |
+| **The file is** followed by its size, **over the limit of** and a size | The file is too large to open, download or upload here. With **Direct**, try **Local agent**, which takes larger files. |
+| **The search stopped after** a size **of files** | One search with **Direct** looks inside up to 50 MB. Search a smaller folder, or use **Local agent**. |
 | **This file changed on the server** | Someone else saved the file after you opened it. Choose **Compare**. See [If someone else changed the file](../how-to/work-with-server-files.md#if-someone-else-changed-the-file). |
 | **Not saved.** followed by the reason | Your changes are still in the tab. Correct what it names and choose **Try again**. |
 | **View only. Your server does not let you change this file.** | Your organization limits who can change files on this server. Ask the person who manages it. |
-| **This name is already used in this folder.** | Choose another name: a file is never replaced this way. |
+| **This name is already used in this folder.** | Choose another name. A new file or a rename never replaces a file. |
+| A file **is already in** a folder, when you upload | Choose **Replace**, **Skip** or **Stop upload**. See [If a name is already in use](../how-to/work-with-server-files.md#if-a-name-is-already-in-use). |
 | **This folder is not empty** | Delete what is in the folder first. |
 | **Programs can't be opened here.** or **Programs can't be added here.** | Programs, such as `.exe` files, cannot be used in **Server files**. |
-| **1 file was not uploaded**, or more files | The reason is under it, for example a name that is already used. |
+| **1 file was not uploaded**, or more files | The reason is under it, for example a file that is too large. |
 
 ## Your session and tenant
 
