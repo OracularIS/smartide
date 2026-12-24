@@ -15,7 +15,7 @@ With the keyboard, move to the bar (**Resize editor panel**) and press **Up arro
 
 ## Hide or show the list at the left
 
-Press **Cmd+B** (Mac) or **Ctrl+B** (Windows) to hide the list of server files or scripts, and again to show it.
+In **Server files** or **Scripts**, press **Cmd+B** (Mac) or **Ctrl+B** (Windows) to hide the list, and again to show it.
 
 ## The list of server files
 

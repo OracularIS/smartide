@@ -9,7 +9,7 @@ keywords: script, scripts, find a script, recent, new script, folder, rename, de
 
 A script is a saved piece of MOCA text with a name and a description. **Scripts** lists them beside your query tabs:
 
-- **Recent**: the scripts you used last.
+- **Recent**: the last five scripts you opened.
 - **Customer**: your own scripts, from a GitHub repo you connect. Only you see them in your Smart IDE. Others can see them in theirs by connecting the same repo.
 - **Smart IS**: more than 100 ready-made scripts, the same for everyone. You can run them and save copies, but not change them.
 
@@ -17,7 +17,7 @@ Many scripts only read data. Smart IDE asks before it runs one that is marked as
 
 ## Find a script
 
-1. Choose **Find a script** in the **Scripts** list, or press **Cmd+P** (Mac) or **Ctrl+P** (Windows). A window opens with the scripts you used last.
+1. Choose **Find a script** in the **Scripts** list, or press **Cmd+P** (Mac) or **Ctrl+P** (Windows). A window opens with the last 10 scripts you opened.
 2. Type part of a name, a description or a / command. Or choose a category at the left, for example **Shipping**, to see all its scripts with what they do.
 3. Move with **Up** and **Down**, and press **Enter**, or choose the script. It opens in a tab.
 
@@ -25,7 +25,7 @@ Many scripts only read data. Smart IDE asks before it runs one that is marked as
 
 ## Open and run a script
 
-1. Choose **Scripts** in the bar at the left. On a phone, the bar is at the bottom. The list opens beside your query tabs.
+1. Choose **Scripts** in the bar at the left. On a phone, the bar is at the bottom. The list opens beside your query tabs. On a phone it covers them until you choose a script.
 2. Choose a script, or [find one](#find-a-script). It opens in a tab, with its folder and name above the text. It does not run yet.
 3. If the script takes values, fill them in at the top, between the single quotes, for example `where ordnum = 'ORD1001'`.
 4. Check the connection at the top of the window, then choose **Run**.
@@ -34,7 +34,7 @@ The results appear under the script, as for any query. You can change the text o
 
 If the script changes data, Smart IDE first asks **This changes data on the server** and names the script and the connection. Choose **Run** to go on, or **Cancel**.
 
-To close or open the list, press **Cmd+B** (Mac) or **Ctrl+B** (Windows), or choose **Scripts** again.
+To close the list, choose **Queries** or **Scripts**. To hide it for a moment and show it again, press **Cmd+B** (Mac) or **Ctrl+B** (Windows).
 
 ### Use the menu of a script
 
@@ -45,6 +45,8 @@ Right-click a script, or choose the three dots at the end of its row. The dots s
 | A script of your own | **Open**, **Download**, **Copy command**, **Rename**, **Delete** |
 | A Smart IS script | **Open**, **Download**, **Copy command**, **Save a copy** |
 | A folder of your own | **New script here**, **New folder**, **Rename**, **Delete** |
+
+**Copy command** is there when the script has a / command, and **Save a copy** when you have connected a repo. **New folder** starts a new script and asks for the name of the folder it goes in.
 
 ## Scripts that create or copy data
 
@@ -129,12 +131,12 @@ You need a connected repo. Until then, **New script** and **Save a copy** are no
 2. Type or paste the MOCA text. The editor is the one you use for queries.
 3. In **Name**, type a name.
 4. In **Folder**, choose where the script goes. See [Choose or add a folder](#choose-or-add-a-folder).
-5. In **Description**, say what the script does and which values it takes. It shows in the list, in **Find a script** and when you type `/`.
+5. In **Description**, say what the script does and which values it takes. It shows in **Find a script**, when you type `/`, and when you point at the script in the list.
 6. If the script adds, changes or deletes anything, tick **Changes data on the server**. Smart IDE then asks before it runs.
-7. To try the script, choose **Run**. It runs on the connection at the top of the window. The script does not have to be saved first.
-8. Choose **Save**. The script is saved to your repo and shows under **Customer**.
+7. To try the script, choose **Run**. It runs on the connection at the top of the window. The script does not have to be saved first. The results open under it.
+8. Choose **Save**, or press **Cmd+S** (Mac) or **Ctrl+S** (Windows). The script is saved to your repo and shows under **Customer**.
 
-**Discard** drops a script you do not want to keep. If you close the tab before you save, Smart IDE asks whether to save it. The button at the right, **Hide details**, gives the text more room.
+**Discard** drops a script you do not want to keep. It asks first. If you close the tab, the page or the desktop app before you save, Smart IDE asks too. **Hide details**, above the text, gives the text more room.
 
 > [!NOTE]
 > Everyone who can open the repo can read its scripts. Do not put passwords in a script.
@@ -143,7 +145,7 @@ You need a connected repo. Until then, **New script** and **Save a copy** are no
 
 1. Under **Script details**, choose **Folder**. You see the folders of your repo.
 2. Choose a folder, or type in **Find a folder**.
-3. To add one, point at the folder it goes in and choose the plus (**New folder in** that folder). Type its name and press **Enter**. The new folder is chosen.
+3. To add one, point at the folder it goes in and choose the button at the end of its row, **New folder in** that folder. For the chosen folder, the button is also at the bottom. Type a name and press **Enter**. The new folder is chosen.
 
 GitHub keeps no empty folders, so a new folder is made when you save the script.
 
@@ -165,10 +167,14 @@ The ready-made script stays as it is.
 
 1. Open the script under **Customer**.
 2. Change its text, or its name, folder, description or command under **Script details**. **Unsaved changes** shows above the text.
-3. To see what you changed in the text, choose **Changes**. It shows the version **On GitHub** and **Yours**, **Side by side** or **Inline**. Choose **Back to edit** to go on.
+3. To see what you changed in the text, choose **Changes**. It shows the version **On GitHub** and **Yours**, **Side by side** or **Inline**, and names the details that changed. Choose **Back to edit** to go on.
 4. Choose **Save**, or **Discard** to go back to the saved version.
 
-Each save is a commit in the repo's default branch, so GitHub keeps the earlier versions. If someone changed the script in the repo after you opened it, Smart IDE does not save over their version.
+If the script takes values, they are at the top of the tab for you to fill in. They are only for this run and are never saved with the script.
+
+Each save is a commit in the repo's default branch, so GitHub keeps the earlier versions.
+
+If someone changed the script in the repo after you opened it, Smart IDE says **This script changed on GitHub** and saves nothing. Choose **Changes** to see both versions, then **Replace GitHub version** to save yours over theirs, or **Back to edit**. If they renamed, moved or deleted the script, you can choose **Save as a new script**.
 
 ## Rename or delete your own script
 
@@ -176,9 +182,9 @@ Each save is a commit in the repo's default branch, so GitHub keeps the earlier 
 - **Move**: open the script, choose another **Folder** under **Script details**, and choose **Save**.
 - **Delete**: choose **Delete** in the script's menu, or press **Cmd+Delete** (Mac) or **Delete** (Windows). Then choose **Delete script**.
 
-A script you delete is gone for everyone who uses the repo, and its / command stops working. GitHub keeps it in the repo's history.
+A new name also renames the script's file in the repo. A script you delete is gone for everyone who uses the repo, and its / command stops working. GitHub keeps it in the repo's history.
 
-Your folders have **Rename** and **Delete** in their menu too.
+Your folders have **Rename** and **Delete** in their menu too. **Delete folder** deletes every file in the folder.
 
 ## Make a command of your own
 
@@ -194,13 +200,15 @@ To replace one of the ready-made commands with your own, give yours the same nam
 
 ## Change the token or disconnect
 
-1. In **Scripts**, choose the three dots next to **Customer**. From here you can also open the repo on GitHub and read it again.
+1. In **Scripts**, choose the three dots next to **Customer**.
 2. Do one of these:
-   - To use a new token, for example because the old one expired, paste it in **Access token** and choose **Connect**.
-   - To connect another repo, change **Repo address**, paste its token and choose **Connect**.
-   - To disconnect, choose **Disconnect**. Smart IDE forgets the address and the token. The repo and its scripts stay on GitHub.
+   - To use a new token, for example because the old one expired, choose **Change**, paste it in **Access token** and choose **Connect**.
+   - To connect another repo, choose **Change**, type its **Repo address**, paste its token and choose **Connect**.
+   - To disconnect, choose **Disconnect**, and **Disconnect** again. Smart IDE forgets the address and the token. The repo and its scripts stay on GitHub.
 
 If you do not need a token any more, delete it on GitHub too.
+
+The same menu has **Open on GitHub**, and **Refresh**, which reads the repo again.
 
 ## Add script files on GitHub
 
@@ -218,7 +226,7 @@ changes data: no
 [select * from ord where wh_id = @wh_id]
 ```
 
-Leave out `command` and `syntax` for a script without a command, and `values` for one that takes none. A file you add or change on GitHub shows in Smart IDE when you use the scripts more than 5 minutes after it last read the repo, or when you reload the page.
+Leave out `command` and `syntax` for a script without a command, and `values` for one that takes none. A file you add or change on GitHub shows in Smart IDE when you use the scripts more than 5 minutes after it last read the repo, or at once when you choose **Refresh** in the menu next to **Customer**.
 
 ## If something goes wrong
 

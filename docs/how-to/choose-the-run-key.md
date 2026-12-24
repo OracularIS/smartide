@@ -11,8 +11,8 @@ keywords: run key, enter, ctrl+enter, cmd+enter, new line, editor settings
 
 1. Open **Settings** (the gear button at the bottom left) and choose **Editor**.
 2. In **Run query with**, choose:
-   - **Enter**: **Enter** runs the query; **Shift+Enter** starts a new line. This is the default.
-   - **Cmd+Enter** on a Mac, or **Ctrl+Enter** on Windows: that key runs the query; **Enter** starts a new line.
+   - **Enter** (**Return** on a Mac): **Enter** runs the query; **Shift+Enter** starts a new line. This is the default.
+   - **Cmd+Enter** (**⌘↵** in the list) on a Mac, or **Ctrl+Enter** on Windows: that key runs the query; **Enter** starts a new line.
 3. Close **Settings**. The change applies at once.
 
 The setting is saved to your account, so it is the same in every browser you sign in to. The desktop app keeps it on your computer. **F5** runs the query too, whichever key you choose, and the **Run** button shows the keys that work. With text selected, only the selection runs. **Settings**, **Shortcuts** shows the most used keys. For all of them, see [Keyboard shortcuts](../reference/keyboard-shortcuts.md).

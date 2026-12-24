@@ -6,7 +6,7 @@ order: 30
 keywords: keys, keyboard, shortcut, run, enter, comment, command palette, save, rename, refresh, delete, search, find a script, side panel, server files
 ---
 
-The keys are listed by where they work, as in **Settings**, **Shortcuts**, which shows the most used ones with the keys that work on your computer. On this page, **Cmd** and **Option** are for macOS, **Ctrl** and **Alt** for Windows. On a Mac, the app shows them as symbols: **⌘** is Cmd, **⌥** is Option and **⇧** is Shift.
+The keys are listed by where they work, as in **Settings**, **Shortcuts**, which shows the most used ones with the keys that work on your computer. On this page, **Cmd** and **Option** are for macOS, **Ctrl** and **Alt** for Windows. On a Mac, the app shows them as symbols: **⌘** is Cmd, **⌥** is Option, **⇧** is Shift, **↵** is Enter and **⌫** is Delete.
 
 ## Queries
 
@@ -51,26 +51,15 @@ The editor also has the keys most code editors have, for example:
 | **Alt+Left**, **Alt+Right** on a column header (**Option** on macOS) | Make the column narrower or wider |
 | **Alt+Enter** on a column header | Fit the column to its values |
 
-## Scripts
+## Server files and scripts
 
 | Keys | Does |
 |------|------|
-| **Cmd+P** or **Ctrl+P** | Find a script |
-| **Cmd+S** or **Ctrl+S** | Save the script of your own you are working in |
-| **Return** (Mac) or **F2** (Windows) | Rename the script or folder of your own chosen in the list |
-| **Cmd+Delete** (Mac) or **Delete** (Windows) | Delete the script or folder of your own chosen in the list. Smart IDE asks first |
-| **Shift+F10** or the **Menu** key | Open the menu of the script or folder |
-
-**Cmd+P** and **Ctrl+P** do not print the page in Smart IDE. To print, use your browser's menu.
-
-## Server files
-
-| Keys | Does |
-|------|------|
-| **Cmd+S** or **Ctrl+S** | Save the open file. Works only while you are in that file: its text, its tab or the bar above it |
-| **Return** (Mac) or **F2** (Windows) | Rename the file or folder chosen in the list |
-| **Cmd+Shift+F** or **Ctrl+Shift+F** | Search the server files |
-| **F5** | Refresh the list |
+| **Cmd+S** or **Ctrl+S** | Save the open file, or your own script. Works only while you are in it: its text, its tab or the bar above it |
+| **Return** (Mac) or **F2** (Windows) | Rename the file, folder or script of your own chosen in the list |
+| **Cmd+Delete** (Mac) or **Delete** (Windows) | Delete it. Smart IDE asks first |
+| **Shift+F10** or the **Menu** key | Open its menu |
+| **F5** | Refresh the list of server files. In **Scripts**, it runs the script |
 
 ### In the list of files
 
@@ -80,12 +69,14 @@ The editor also has the keys most code editors have, for example:
 | **Right**, **Left** | Open or close the folder |
 | **Cmd+Down** (Mac) or **Enter** (Windows) | Open the file, or go into the folder |
 | **Cmd+Up** (Mac) or **Alt+Up** (Windows) | Go up one folder |
-| **Cmd+Delete** (Mac) or **Delete** (Windows) | Delete the file or folder. Smart IDE asks first |
-| **Shift+F10** or the **Menu** key | Open the menu of the file or folder |
 
 ## Everywhere
 
 | Command | Keys |
 |---------|------|
-| Hide or show the list at the left | **Cmd+B** or **Ctrl+B** |
+| **Find a script** | **Cmd+P** or **Ctrl+P** |
+| **Search server files** | **Cmd+Shift+F** or **Ctrl+Shift+F** |
+| **Show or hide the side panel**: the list of server files or scripts | **Cmd+B** or **Ctrl+B** |
 | **Toggle AI Assistant** | **Cmd+Shift+A** or **Ctrl+Shift+A** |
+
+**Cmd+P** and **Ctrl+P** do not print the page in Smart IDE. To print, use your browser's menu.

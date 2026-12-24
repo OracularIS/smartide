@@ -18,7 +18,7 @@ The pages are in a menu on the left, in two groups: **Preferences** and **App**.
 
 ## Editor
 
-**Run query with**: the key that runs your query, **Enter** or **Cmd+Enter** (**Ctrl+Enter** on Windows). See [Choose the run key](../how-to/choose-the-run-key.md).
+**Run query with**: the key that runs your query, **Enter** or **Ctrl+Enter** on Windows, **Return** or **⌘↵** (Cmd+Enter) on a Mac. See [Choose the run key](../how-to/choose-the-run-key.md).
 
 Under **Changes**, for server files and scripts:
 
@@ -31,7 +31,7 @@ See [See your changes](../how-to/work-with-server-files.md#see-your-changes). Th
 
 ## Shortcuts
 
-The most used keys, grouped by where they work. To change the key that runs a query, go to **Editor**. See [Keyboard shortcuts](keyboard-shortcuts.md).
+The most used keys, in three groups: **Queries**, **Server files and scripts** and **Everywhere**. To change the key that runs a query, go to **Editor**. See [Keyboard shortcuts](keyboard-shortcuts.md).
 
 ## AI Assistant
 

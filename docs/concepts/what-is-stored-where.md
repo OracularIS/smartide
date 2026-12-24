@@ -14,6 +14,8 @@ If you connect a GitHub repo in **Scripts**, its address and your access token a
 
 Your choice of **Direct** or **Local agent**, the local agent you chose, the agents you added and your chosen tenant are kept in this browser too. They hold nothing secret.
 
+So are the names of the scripts you opened last and, on servers with **Common folders only**, the paths of the folders you opened yourself. Smart IDE keeps only where they are, not what is in them.
+
 Your query tabs, the server files you have open and the AI chat are not kept: they are gone when you reload the page.
 
 ## In your account

@@ -103,8 +103,13 @@ These show in the **Scripts** list, or when you connect a repo or save a script.
 | **GitHub did not accept the access token. It may have expired.** | Create a new token and [change it](../how-to/use-scripts.md#change-the-token-or-disconnect). |
 | **There is no such repo, or the access token has no access to it.** | Check the address, and that the token is for this repo. In an organization, an administrator may have to approve the token first. |
 | **The access token may not read this repo.** | Give the token read and write access to the repo's contents. |
-| **The access token may not save to this repo. It needs to read and write its contents.** or **The script could not be saved. The access token needs to read and write the repo's contents.** | Give the token read and write access to the repo's contents, on GitHub. |
-| **This script is in the repo already, or was changed there meanwhile. Open it from the list to see that version.** | Copy your text, open the script from the list, and make your change there. For a new script, choose another name or folder. |
+| **The access token may not save to this repo. It needs to read and write its contents.** or **This could not be saved. The access token needs to read and write the repo's contents.** | Give the token read and write access to the repo's contents, on GitHub. |
+| **This script changed on GitHub** | Someone else saved it after you opened it. Choose **Changes** to see both versions. See [Change your own script](../how-to/use-scripts.md#change-your-own-script). |
+| **This script is not on GitHub anymore** | Someone else renamed, moved or deleted it. Choose **Save as a new script** to keep yours. |
+| **It was changed on GitHub meanwhile. The list has the version that is there now.** | Look at the script or folder in the list, then try again. |
+| **That name is taken in this folder. Choose another one.** | Type another name, or choose another folder. |
+| **GitHub did not confirm this change. Look at the list before you try again.** | The change may have been made. Choose **Refresh** in the menu next to **Customer** and look before you repeat it. |
+| **Choose a folder, or add one.**, **Enter a description.** or **The name needs at least one letter or number.** | Fill in what is missing under **Script details**. |
 | **GitHub has had too many requests with this token. Try again later.** | Wait, then try again. |
 | **GitHub could not be reached, or its answer could not be read. Try again.** | Check your internet connection and try again. |
 | **Your connected repo could not be read on this device. Try again.** | Choose **Try again**. If it keeps happening, choose the three dots next to **Customer** and connect the repo again. |
@@ -124,11 +129,15 @@ See [Work with server files](../how-to/work-with-server-files.md).
 | A folder **can't be opened on this server.** | Your server may not have this folder, or has it under another name. Choose **Open a path** and type where it is. |
 | **Common folders only** or **Common folders searched** | The server does not share the full list of its main folder, so some folders may be missing. Choose **Open a path** to go to another one. See [If you see Common folders only](../how-to/work-with-server-files.md#if-you-see-common-folders-only). |
 | **Some folders or files could not be read.** | The server refused some of them. The rest is shown. Ask the person who manages the server if you need them. |
-| **Showing the last 1,000 lines.** | The file is over 5 MB. Choose **Download** to see all of it. See [Open a large file](../how-to/work-with-server-files.md#open-a-large-file). |
+| **Showing the last 1,000 lines.** | The file is too large to open whole. Choose **Download**, when it is there, to see all of it. See [Open a large file](../how-to/work-with-server-files.md#open-a-large-file). |
 | **The file is** followed by its size, **over the limit of** and a size | The file is too large to open, download or upload here. With **Direct**, try **Local agent**, which takes larger files. |
-| **The search stopped after** a size **of files** | One search with **Direct** looks inside up to 50 MB. Search a smaller folder, or use **Local agent**. |
+| **Stopped: one search reads up to** and a size | One search with **Direct** looks inside up to 50 MB. Search a smaller folder, or use **Local agent**. |
 | **This file changed on the server** | Someone else saved the file after you opened it. Choose **Compare**. See [If someone else changed the file](../how-to/work-with-server-files.md#if-someone-else-changed-the-file). |
 | **Not saved.** followed by the reason | Your changes are still in the tab. Correct what it names and choose **Try again**. |
+| **The open files of** a connection **were closed** | The connection's address was changed, or the connection was deleted, in another browser tab or window. Changes that were not saved are lost. See [When you change or delete the connection](../how-to/work-with-server-files.md#when-you-change-or-delete-the-connection). |
+| **The address of this connection was changed.** | Nothing was saved or changed. Open the file again, at the new address. |
+| **Shown as text. A table has up to 5,000 columns.** | The CSV file has more columns than a table can show. You can still read and change it as text. |
+| **Folders can't be uploaded** | Drop files only. To upload a folder's files, make the folder with **New** first. |
 | **View only. Your server does not let you change this file.** | Your organization limits who can change files on this server. Ask the person who manages it. |
 | **This name is already used in this folder.** | Choose another name. A new file or a rename never replaces a file. |
 | A file **is already in** a folder, when you upload | Choose **Replace**, **Skip** or **Stop upload**. See [If a name is already in use](../how-to/work-with-server-files.md#if-a-name-is-already-in-use). |

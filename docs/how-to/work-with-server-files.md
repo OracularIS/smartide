@@ -19,11 +19,11 @@ You can:
 
 ## Open a file
 
-1. Choose **Files** in the bar at the left. On a phone, the bar is at the bottom. You see the main folder, `$LESDIR`, and the **Places**.
+1. Choose **Server files** in the bar at the left. On a phone, choose **Files** in the bar at the bottom. You see the main folder, `$LESDIR`, and the **Places**.
 2. Open a folder with the arrow beside it, or double-click it to go inside. **Up, one folder** goes back.
-3. Choose a file. It opens in a tab, with its full path above it. Choose a part of the path to go to that folder.
+3. Choose a file. It opens in a tab, with its full path above it. Choose a part of the path to go to that folder. A phone shows only the name.
 
-**Show as list** shows sizes and dates. **Refresh** reads the folder again.
+**Show as list** shows sizes and dates, and lets you sort by them. **Refresh** reads the folders again.
 
 Text files, pictures and CSV files open. You can download other files. Programs, such as `.exe` files, can't be opened, uploaded or downloaded.
 
@@ -51,18 +51,18 @@ Text files, pictures and CSV files open. You can download other files. Programs,
 
 To go to any other folder:
 
-1. Choose the path above the list.
+1. Choose the field with the folder's name, above the list. It shows the whole path.
 2. Type the folder's path. It can start with `$LESDIR`.
 3. Press **Enter**. The list shows that folder.
 
-Not every server has every place. If one can't be opened, Smart IDE says so, for example **src/rfsrc can't be opened on this server.**, and the place turns gray. Choose **Open a path** to type where the folder is on your server.
+Not every server has every place. If one can't be opened, Smart IDE says so, for example **src/rfsrc can't be opened on this server.**, and the place turns gray until you choose **Refresh**. Choose **Open a path** to type where the folder is on your server.
 
 ### If you see Common folders only
 
 Some servers do not share the full list of their main folder. Smart IDE then shows the usual folders it can open, with **Common folders only** above them. Other folders can be there too.
 
 1. Choose **Open a path**.
-2. Type the path of the folder and press **Enter**. The folder opens, and stays in the list for this connection.
+2. Type the path of the folder and press **Enter**. The folder opens, and stays in the list for this connection in this browser.
 
 ## Change a file
 
@@ -74,7 +74,7 @@ Saving replaces the file on the server at once.
 
 The editor is the one you use for queries, with the same settings. In a command file (`.mcmd`) or a trigger file (`.mtrg`), the MOCA command inside has the same colors, suggestions and help as in a query tab.
 
-If you close a file with changes, Smart IDE asks whether to save them. It also asks before you close the page or the desktop app.
+If you close a file with changes, Smart IDE asks **Save your changes?** It also asks before you close the page or the desktop app.
 
 ### See your changes
 
@@ -85,7 +85,7 @@ If you close a file with changes, Smart IDE asks whether to save them. It also a
 
 Smart IDE remembers your choice of layout and uses it for scripts too. You can also set it in **Settings**, **Editor**.
 
-To undo a single change, choose the blue mark beside the line. You see the old line. Choose **Undo this change** to bring it back. You can turn the marks off in **Settings**, **Editor**.
+To undo a single change, choose the blue mark beside the line, or right-click the line and choose **Show this change**. You see the old line. Choose **Undo this change** to bring it back. You can turn the marks off in **Settings**, **Editor**.
 
 ## If someone else changed the file
 
@@ -93,7 +93,7 @@ If the file changed on the server after you opened it, Smart IDE does not save o
 
 1. Choose **Compare** to see both versions.
 2. Bring over what you need into your version.
-3. Choose **Replace server version** to save yours over it, or **Back to edit** to go on editing first.
+3. Choose **Replace server version** (**Replace** on a phone) to save yours over it, or **Back to edit** to go on editing first.
 
 The version on the server is replaced only when you choose **Replace server version**. Until then, **Save** asks again.
 
@@ -106,22 +106,22 @@ Right-click a file or folder, or choose the three dots at the end of its row. Th
 | A file | **Open**, **Download**, **Copy path**, **Rename**, **Delete** |
 | A folder | **New file**, **New folder**, **Upload here**, **Search in this folder**, **Copy path**, **Rename**, **Delete** |
 
-An open file has the same menu in the three dots beside **Save**.
+An open file has the same menu, without **Open**, in the three dots above it. If you can't change a file or folder, its menu has only the items that change nothing.
 
 ## Add, rename and delete
 
-- **Add**: choose **New**, then **New file** or **New folder**. A new file never replaces one that is there.
+- **Add**: choose a folder in the list, then **New**, and **New file** or **New folder**. Type a name and choose **Create**. A new file never replaces one that is there.
 - **Rename**: choose **Rename** in the menu, or press **Return** (Mac) or **F2** (Windows). Type the new name in the list and press **Enter**. **Esc** keeps the old name.
-- **Delete**: choose **Delete** in the menu, or press **Cmd+Delete** (Mac) or **Delete** (Windows). Smart IDE names the file, the connection and the folder. Choose **Delete file** to go on. You can't undo it. A folder must be empty first.
+- **Delete**: choose **Delete** in the menu, or press **Cmd+Delete** (Mac) or **Delete** (Windows). Smart IDE names the file, the connection and the folder. Choose **Delete file** or **Delete folder** to go on. You can't undo it. A folder must be empty first.
 
 The main folders in `$LESDIR` keep their names and can't be deleted, because MOCA needs them.
 
 ## Upload files
 
-1. Drag the files from your computer onto a folder in the list. The folder lights up, and you see how many files go there.
+1. Drag the files from your computer onto a folder in the list. The folder lights up, and you see how many files go there. Below the last row, they go to the folder you are in.
 2. Drop them. The bottom of the list shows how far the upload is, for example **Uploading 2 of 3 to cmdsrc**.
 
-You can also open the folder and choose **Upload**, or choose **Upload here** in a folder's menu. **Stop** ends the upload. Files that are already on the server stay there.
+You can also choose a folder in the list and then **Upload**, or **Upload here** in its menu. **Stop** ends the upload. Files that are already on the server stay there. Folders can't be uploaded, only files.
 
 ### If a name is already in use
 
@@ -148,9 +148,9 @@ Choose **Download** to see all of the file. If the button is not there, the file
 
 ## Open a CSV file
 
-A CSV file opens as a table, in the same grid as query results, however many columns it has. You can filter, sort, select and copy rows as you do there. See [Filter, sort and read results](filter-sort-and-read-results.md).
+A CSV file opens as a table, in the same grid as query results. Its first row is the headings. You can filter, sort, copy and download it as you do there. See [Filter, sort and read results](filter-sort-and-read-results.md).
 
-To change the file, choose **Text** above it. Choose **Table** to go back to the table.
+To change the file, choose **Text** above it. Choose **Table** to go back to the table. A file with more than 5,000 columns opens as text only.
 
 ## Search
 
@@ -163,7 +163,7 @@ A search looks in the folder you are in and in every folder inside it. File name
 
 While it looks inside files, you see how many files are done and, after a few seconds, about how much time is left. **Stop** ends the search at once and keeps what was found.
 
-Choose the **X** in the search field, or press **Esc**, to clear the search and see the folders again.
+Choose the **X** in the search field, or press **Esc**, to clear the search and see the folders again. A list of results shows up to 500 files, and files over 2 MB are not searched inside.
 
 On a server with **Common folders only**, a search of the main folder says **Common folders searched**. To search another folder, choose **Open a path** and open it first.
 
@@ -174,13 +174,14 @@ With **Direct**, one search looks inside up to 50 MB of files. If it stops there
 Open files belong to the server they came from.
 
 - **You change the connection's server address**: all open files of that connection are closed. If some have changes that are not saved, Smart IDE asks first. Choose **Change and close files** to go on and lose those changes, or **Cancel** to keep the old address and save the files.
-- **You delete the connection**: if it has files that are not saved, choose **Show files**, then save or close them. You can delete the connection after that.
+- **The address is changed in another browser tab or window**: the open files of that connection close here too, without a question. Changes that are not saved are lost, and Smart IDE tells you that the files were closed. Save your files before you change the address in another tab.
+- **You delete the connection**: if it has files that are not saved, choose **Show files**, then save or close them. You can delete the connection after that. If it is deleted in another tab, its files close here, and changes that are not saved are lost.
 
 A file is never saved to another server than the one it was opened from.
 
 ## If something goes wrong
 
-- **Save** is not available for a file you changed: your organization limits who can change files on this server. Ask the person who manages it.
+- **View only. Your server does not let you change this file.**: your organization limits who can change files on this server. Ask the person who manages it.
 - **Not saved.** with a reason: your changes are still in the tab. Choose **Try again**.
 - **This folder was not found.**: check the path. You can start it with `$LESDIR`.
 - **No file names match** what you typed: check the spelling, or search inside the files.
