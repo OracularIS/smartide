@@ -9,6 +9,8 @@ keywords: files, server, edit, lesdir, mcmd, places, upload, drag, drop, downloa
 
 **Server files** shows the files on the MOCA server of the connection at the top. The folders and your files are at the left, and the file you open is beside them. Your query tabs stay as they are while you use it.
 
+![Server files, with the folders at the left and the Places beside them](../images/server-files.png)
+
 You can:
 
 - [open files](#open-a-file) from the list, a path or a place
@@ -85,7 +87,11 @@ If you close a file with changes, Smart IDE asks **Save your changes?** It also 
 
 Smart IDE remembers your choice of layout and uses it for scripts too. You can also set it in **Settings**, **Editor**.
 
+![The changes of a file side by side, On the server and Yours](../images/server-files-changes.png)
+
 To undo a single change, choose the blue mark beside the line, or right-click the line and choose **Show this change**. You see the old line. Choose **Undo this change** to bring it back. You can turn the marks off in **Settings**, **Editor**.
+
+![A changed line with its mark open, the old line and Undo this change](../images/server-files-mark.png)
 
 ## If someone else changed the file
 
@@ -133,6 +139,8 @@ Smart IDE never replaces a file by itself. It says that the name is already in t
 
 To give the same answer for the rest, tick **Do the same for the other 2 files** first. The number is that of your files.
 
+![The question when order_types.csv is already in the folder, with Stop upload, Skip and Replace](../images/server-files-name-in-use.png)
+
 ## Download a file
 
 1. Open the menu of the file.
@@ -162,6 +170,8 @@ A search looks in the folder you are in and in every folder inside it. File name
 4. Choose a result to open it.
 
 While it looks inside files, you see how many files are done and, after a few seconds, about how much time is left. **Stop** ends the search at once and keeps what was found.
+
+![A search for order looking inside files, with the time left and the files found so far](../images/server-files-search.png)
 
 Choose the **X** in the search field, or press **Esc**, to clear the search and see the folders again. A list of results shows up to 500 files, and files over 2 MB are not searched inside.
 

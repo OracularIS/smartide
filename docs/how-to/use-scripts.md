@@ -23,6 +23,8 @@ Many scripts only read data. Smart IDE asks before it runs one that is marked as
 
 **Esc** closes the window. You can also open the folders in the **Scripts** list and choose a script there.
 
+![Find a script, with the category Shipping chosen](../images/find-a-script.png)
+
 ## Open and run a script
 
 1. Choose **Scripts** in the bar at the left. On a phone, the bar is at the bottom. The list opens beside your query tabs. On a phone it covers them until you choose a script.
@@ -146,6 +148,8 @@ You need a connected repo. Until then, **New script** and **Save a copy** are no
 1. Under **Script details**, choose **Folder**. You see the folders of your repo.
 2. Choose a folder, or type in **Find a folder**.
 3. To add one, point at the folder it goes in and choose the button at the end of its row, **New folder in** that folder. For the chosen folder, the button is also at the bottom. Type a name and press **Enter**. The new folder is chosen.
+
+![A new script with its details filled in and the folders open](../images/new-script.png)
 
 GitHub keeps no empty folders, so a new folder is made when you save the script.
 
