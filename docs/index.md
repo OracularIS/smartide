@@ -7,11 +7,18 @@ order: 0
 
 Open Smart IDE in your browser, or start the Smart IDE desktop app. This guide covers both: sign in, connect to your MOCA servers, run queries and read their results, use ready-made scripts, work with the files on your MOCA server, and set up the agent.
 
-## What's new in version 2.11.47015
+## What's new in version 2.12.47027
 
-Released 23 December 2026. Agent version 2.2.46950. Desktop app version 1.2.47021. Every release, newest first, is under [Release notes](release-notes/2-11-47015.md).
+Released 23 December 2026. Agent version 2.2.46950. Desktop app version 1.2.47028. Every release, newest first, is under [Release notes](release-notes/2-12-47027.md).
 
-- Fixed: in Server files, the save shortcut now only saves the file you are working in. Before, with several files or connections open, it could save another one.
-- Fixed: in Server files, a version someone else saved is replaced only when you choose to replace it, also after you cancel the question or while a large file is being saved.
+- New: the Scripts menu, beside your queries. Open one of more than 100 ready-made MOCA scripts in a tab, look at it and run it. See [Use scripts](how-to/use-scripts.md).
+- New: connect your own GitHub repo to the Scripts menu to keep your scripts there. Add one with **+**, or change one and choose **Save**.
+- New: type `/` in the editor to list every short command with what it does, such as `/ol` for the lines of an order. A command of your own can take the place of ours.
+- Changed: **Settings**, **Shortcuts** groups the keys by where they work, and the save key saves a server file only while you are working in it.
+- Fixed: **Stop** in the file search stops the search.
+- Fixed: **Rename** in the menu of a file or folder keeps its field open.
+- Fixed: in an open file, **Edit** and **Changes** are two buttons side by side, so a second click no longer takes you back.
+- Fixed: suggestions in the query editor are listed once, however many tabs you open.
 
-The fixes are in the browser and, from version 1.2.47021, in the desktop app.
+All of this is in the browser and, from version 1.2.47028, in the desktop app.
+
